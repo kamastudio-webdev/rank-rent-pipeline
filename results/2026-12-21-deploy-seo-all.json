@@ -1,0 +1,1068 @@
+{
+  "job": "2026-12-21-deploy-seo-all.json",
+  "action": "deploy-sites",
+  "ranAt": "2026-12-21T21:14:46.266Z",
+  "ok": true,
+  "steps": [
+    {
+      "name": "craneservicemidland.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "craneservicemidland.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "craneservicemidland.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "craneservicemidland.com: netlify site",
+      "ok": true,
+      "result": "rr-crane-service-midland-tx"
+    },
+    {
+      "name": "craneservicemidland.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "craneservicemidland.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "craneservicemidland.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://craneservicemidland.com"
+      }
+    },
+    {
+      "name": "craneservicemidland.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "craneservicemidland.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "craneservicemidland.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: netlify site",
+      "ok": true,
+      "result": "rr-crawl-space-encapsulation-huntsville-al"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://crawlspaceencapsulationhuntsvilleal.com"
+      }
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: netlify site",
+      "ok": true,
+      "result": "rr-crawl-space-repair-chattanooga-tn"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://crawlspacerepairchattanooga.com"
+      }
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: netlify site",
+      "ok": true,
+      "result": "rr-crawl-space-repair-greenville-sc"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://crawlspacerepairgreenvillesc.com"
+      }
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: netlify site",
+      "ok": true,
+      "result": "rr-crawl-space-repair-knoxville-tn"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://crawlspacerepairknoxville.com"
+      }
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: netlify site",
+      "ok": true,
+      "result": "rr-foundation-repair-huntsville-al"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://foundationrepairhuntsvillealabama.com"
+      }
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "foundationrepairmobileal.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairmobileal.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "foundationrepairmobileal.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairmobileal.com: netlify site",
+      "ok": true,
+      "result": "rr-foundation-repair-mobile-al"
+    },
+    {
+      "name": "foundationrepairmobileal.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "foundationrepairmobileal.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairmobileal.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://foundationrepairmobileal.com"
+      }
+    },
+    {
+      "name": "foundationrepairmobileal.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "foundationrepairmobileal.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "foundationrepairmobileal.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: netlify site",
+      "ok": true,
+      "result": "rr-foundation-repair-tulsa-ok"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://foundationrepairtulsaoklahoma.com"
+      }
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: netlify site",
+      "ok": true,
+      "result": "rr-hurricane-shutters-mobile-al"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://hurricaneshuttersmobileal.com"
+      }
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: netlify site",
+      "ok": true,
+      "result": "rr-mobile-home-movers-greenville-sc"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://mobilehomemoversgreenvillesc.com"
+      }
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "moldremediationmobile.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "moldremediationmobile.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "moldremediationmobile.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "moldremediationmobile.com: netlify site",
+      "ok": true,
+      "result": "rr-mold-remediation-mobile-al"
+    },
+    {
+      "name": "moldremediationmobile.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "moldremediationmobile.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "moldremediationmobile.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://moldremediationmobile.com"
+      }
+    },
+    {
+      "name": "moldremediationmobile.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "moldremediationmobile.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "moldremediationmobile.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: netlify site",
+      "ok": true,
+      "result": "rr-pensacola-hurricane-shutters"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://pensacolahurricaneshutters.com"
+      }
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "septicpumpingboiseid.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpingboiseid.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "septicpumpingboiseid.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpingboiseid.com: netlify site",
+      "ok": true,
+      "result": "rr-septic-pumping-boise-id"
+    },
+    {
+      "name": "septicpumpingboiseid.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "septicpumpingboiseid.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpingboiseid.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://septicpumpingboiseid.com"
+      }
+    },
+    {
+      "name": "septicpumpingboiseid.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "septicpumpingboiseid.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "septicpumpingboiseid.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: netlify site",
+      "ok": true,
+      "result": "rr-septic-pumping-greenville-sc"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://septicpumpinggreenvillesouthcarolina.com"
+      }
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: netlify site",
+      "ok": true,
+      "result": "rr-septic-pumping-lakeland-fl"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://septicpumpinglakelandflorida.com"
+      }
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "sewerlinerepairboise.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairboise.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "sewerlinerepairboise.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairboise.com: netlify site",
+      "ok": true,
+      "result": "rr-sewer-line-repair-boise-id"
+    },
+    {
+      "name": "sewerlinerepairboise.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "sewerlinerepairboise.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairboise.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://sewerlinerepairboise.com"
+      }
+    },
+    {
+      "name": "sewerlinerepairboise.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "sewerlinerepairboise.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "sewerlinerepairboise.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: netlify site",
+      "ok": true,
+      "result": "rr-sewer-line-repair-knoxville-tn"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://sewerlinerepairknoxville.com"
+      }
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: netlify site",
+      "ok": true,
+      "result": "rr-storm-shelters-springfield-mo"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://stormsheltersspringfieldmo.com"
+      }
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "stormshelterstulsa.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormshelterstulsa.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "stormshelterstulsa.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormshelterstulsa.com: netlify site",
+      "ok": true,
+      "result": "rr-storm-shelters-tulsa-ok"
+    },
+    {
+      "name": "stormshelterstulsa.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "stormshelterstulsa.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormshelterstulsa.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://stormshelterstulsa.com"
+      }
+    },
+    {
+      "name": "stormshelterstulsa.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "stormshelterstulsa.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "stormshelterstulsa.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: content check",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "wellpumprepairocalafl.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: netlify site",
+      "ok": true,
+      "result": "rr-well-pump-repair-ocala-fl"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://wellpumprepairocalafl.com"
+      }
+    },
+    {
+      "name": "wellpumprepairocalafl.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: sitemap to Google",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: IndexNow",
+      "ok": true,
+      "result": "19 pages sent"
+    }
+  ]
+}
