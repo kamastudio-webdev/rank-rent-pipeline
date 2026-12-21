@@ -162,7 +162,7 @@ handlers['buy-domains'] = async (job) => {
     if (!c.available || c.premium) { steps.push({ name: `skip ${d}`, ok: false, error: 'not available or premium' }); continue; }
     if (c.priceCents > maxEach || spent + c.priceCents > maxTotal) { steps.push({ name: `skip ${d}`, ok: false, error: `price $${c.priceCents / 100} is over the cap` }); continue; }
     const bought = await step(`buy ${d}`, async () => {
-      await sleep(2000); // Porkbun allows one create per second
+      await new Promise((r) => setTimeout(r, 2000)); // Porkbun allows one create per second
       const r = await porkbun.register(d, c.priceCents);
       return { status: r.status, cost: r.cost / 100, orderId: r.orderId, balanceLeft: r.balance !== undefined ? r.balance / 100 : undefined };
     });
