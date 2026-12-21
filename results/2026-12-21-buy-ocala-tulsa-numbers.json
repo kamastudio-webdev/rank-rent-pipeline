@@ -1,0 +1,24 @@
+{
+  "job": "2026-12-21-buy-ocala-tulsa-numbers.json",
+  "action": "buy-numbers",
+  "ranAt": "2026-12-21T17:48:24.728Z",
+  "ok": true,
+  "steps": [
+    {
+      "name": "wellpumprepairocalafl.com: buy 352 number",
+      "ok": true,
+      "result": {
+        "number": "+13522828209",
+        "locality": "Ocala"
+      }
+    },
+    {
+      "name": "stormshelterstulsa.com: buy 918 number",
+      "ok": true,
+      "result": {
+        "number": "+19189924623",
+        "locality": "Tulsa"
+      }
+    }
+  ]
+}
