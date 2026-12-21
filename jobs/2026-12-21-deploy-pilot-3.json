@@ -1,0 +1,5 @@
+{
+  "action": "deploy-sites",
+  "netlifyAccount": "matthew-woodring",
+  "sites": ["pensacola-hurricane-shutters", "foundation-repair-mobile-al"]
+}

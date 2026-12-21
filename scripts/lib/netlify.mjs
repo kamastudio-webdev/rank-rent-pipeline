@@ -29,3 +29,8 @@ export async function deployZip(siteId, zipBuffer) {
 }
 
 export const provisionSsl = (siteId) => req(`${BASE}/sites/${siteId}/ssl`, { method: 'POST', headers: auth() });
+
+// New sites inherit the team's "Team login for all projects" visitor access. Rank-and-rent
+// sites must be public, so keep the login only on deploy previews.
+export const makePublic = (siteId) =>
+  req(`${BASE}/sites/${siteId}`, { method: 'PATCH', headers: auth(), body: { sso_login: true, sso_login_context: 'non_production' } });

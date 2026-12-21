@@ -61,6 +61,10 @@ const handlers = {
       steps.push(made);
       if (!made.ok) continue;
 
+      steps.push(await step(`${d}: public access`, async () => {
+        const r = await netlify.makePublic(site.id);
+        return r.sso_login_context || 'ok';
+      }));
       steps.push(await step(`${d}: dns to netlify`, async () => { await cf.pointToNetlify(zone.id, d, site.name); return 'ok'; }));
       steps.push(await step(`${d}: deploy`, async () => {
         const r = await netlify.deployZip(site.id, await readFile(`build/${slug}.zip`));
