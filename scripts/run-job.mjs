@@ -149,8 +149,12 @@ handlers['buy-domains'] = async (job) => {
   if (!maxEach || !maxTotal) throw new Error('maxEachUsd and maxTotalUsd are required');
   const steps = [];
   let spent = 0;
-  for (const d of job.domains) {
+  // "groups": buy only the first available name from each list of alternatives.
+  const queue = job.groups ? job.groups : job.domains.map((d) => [d]);
+  for (const group of queue) {
+  for (const d of group) {
     const c = await porkbun.check(d);
+    if (group.length > 1) await new Promise((r) => setTimeout(r, 11000));
     if (!c.available || c.premium) { steps.push({ name: `skip ${d}`, ok: false, error: 'not available or premium' }); continue; }
     if (c.priceCents > maxEach || spent + c.priceCents > maxTotal) { steps.push({ name: `skip ${d}`, ok: false, error: `price $${c.priceCents / 100} is over the cap` }); continue; }
     const bought = await step(`buy ${d}`, async () => {
@@ -166,6 +170,8 @@ handlers['buy-domains'] = async (job) => {
     });
     steps.push(zone);
     if (zone.ok) steps.push(await step(`nameservers ${d} -> cloudflare`, async () => (await porkbun.updateNs(d, zone.result.name_servers)).status));
+    break;
+  }
   }
   steps.push({ name: 'total spent', ok: true, result: `$${(spent / 100).toFixed(2)}` });
   return steps;
