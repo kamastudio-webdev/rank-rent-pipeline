@@ -1,14 +1,25 @@
 ---
 import Base from '../layouts/Base.astro';
-import { loadSite } from '../data.mjs';
+import Block from '../components/Block.astro';
+import Crumbs from '../components/Crumbs.astro';
+import Cta from '../components/Cta.astro';
+import { loadSite, lower } from '../data.mjs';
+import { graph, crumbNode, articleNode } from '../schema.mjs';
 const s = loadSite();
+const title = `${s.niche} cost in ${s.city}, ${s.state}`;
+const description = `What ${lower(s.niche)} costs around ${s.city}: typical price ranges, what changes a quote and what to ask before you sign.`;
+const crumbs = [['Cost guide', '/cost/']];
 ---
-<Base title={`${s.niche} cost in ${s.city}, ${s.state} | ${s.brand}`} description={s.costGuide.intro[0]}>
-  <div class="wrap">
-    <h1>What {s.niche.toLowerCase()} costs in {s.city}</h1>
+<Base title={`${title} | ${s.brand}`} description={description} schema={graph(articleNode(s, { title, description, path: '/cost/', sources: s.local.cost?.sources }), crumbNode(s, crumbs))}>
+  <div class="wrap prose">
+    <Crumbs crumbs={crumbs} />
+    <h1>What {lower(s.niche)} costs in {s.city}</h1>
     {s.costGuide.intro.map((p) => <p>{p}</p>)}
-    <table><thead><tr><th>Job</th><th>Typical range</th></tr></thead>
-      <tbody>{s.costGuide.rows.map((r) => <tr><td>{r.item}</td><td>{r.range}</td></tr>)}</tbody></table>
+    <div class="table"><table><thead><tr><th>Job</th><th>Typical range</th></tr></thead>
+      <tbody>{s.costGuide.rows.map((r) => <tr><td>{r.item}</td><td>{r.range}</td></tr>)}</tbody></table></div>
     <p><em>{s.costGuide.note}</em></p>
+    {s.local.cost && <Block block={s.local.cost} />}
+    <Cta text="Want a real number for your job? Describe it and ask for a quote." />
+    {s.local.guides.length > 0 && (<><h2>Read next</h2><ul>{s.local.guides.map((g) => <li><a href={`/guides/${g.slug}/`}>{g.title}</a></li>)}</ul></>)}
   </div>
 </Base>

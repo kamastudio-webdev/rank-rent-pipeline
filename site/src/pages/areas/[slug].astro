@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import Block from '../../components/Block.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import QuoteForm from '../../components/QuoteForm.astro';
+import { loadSite, lower } from '../../data.mjs';
+import { graph, crumbNode, serviceNode } from '../../schema.mjs';
+export function getStaticPaths() {
+  return loadSite().local.towns.map((t) => ({ params: { slug: t.slug }, props: { t } }));
+}
+const s = loadSite();
+const { t } = Astro.props;
+const path = `/areas/${t.slug}/`;
+const crumbs = [['Service area', '/service-area/'], [t.title, path]];
+const heading = `${s.niche} in ${t.title}`;
+---
+<Base title={`${heading} | ${s.brand}`} description={t.description} schema={graph(serviceNode(s, { name: heading, description: t.description, path, area: `${t.title}, ${s.state}` }), crumbNode(s, crumbs))}>
+  <div class="wrap prose">
+    <Crumbs crumbs={crumbs} />
+    <h1>{heading}</h1>
+    <Block block={t} />
+    <h2>Services</h2>
+    <ul>{s.services.map((x) => <li><a href={`/services/${x.slug}/`}>{x.name}</a></li>)}</ul>
+    <h2>Helpful guides</h2>
+    <ul>
+      {s.local.guides.map((g) => <li><a href={`/guides/${g.slug}/`}>{g.title}</a></li>)}
+      <li><a href="/cost/">{s.niche} cost guide</a></li>
+    </ul>
+    <h2>Ask about {lower(s.niche)} in {t.title}</h2>
+    <QuoteForm />
+  </div>
+</Base>
