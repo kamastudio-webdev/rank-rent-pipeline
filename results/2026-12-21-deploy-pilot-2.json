@@ -1,0 +1,84 @@
+{
+  "job": "2026-12-21-deploy-pilot-2.json",
+  "action": "deploy-sites",
+  "ranAt": "2026-12-21T16:41:32.540Z",
+  "ok": true,
+  "steps": [
+    {
+      "name": "pensacolahurricaneshutters.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: netlify site",
+      "ok": true,
+      "result": "rr-pensacola-hurricane-shutters"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://pensacolahurricaneshutters.com"
+      }
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "foundationrepairmobileal.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "foundationrepairmobileal.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairmobileal.com: netlify site",
+      "ok": true,
+      "result": "rr-foundation-repair-mobile-al"
+    },
+    {
+      "name": "foundationrepairmobileal.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairmobileal.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://foundationrepairmobileal.com"
+      }
+    },
+    {
+      "name": "foundationrepairmobileal.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "foundationrepairmobileal.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    }
+  ]
+}
