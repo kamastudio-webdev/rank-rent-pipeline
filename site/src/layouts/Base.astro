@@ -1,6 +1,9 @@
 ---
 import { loadSite } from '../data.mjs';
+import { pickTheme } from '../themes.mjs';
 const s = loadSite();
+const t = pickTheme(s);
+const photos = Object.values(s.images || {});
 const { title, description, schema } = Astro.props;
 const canonical = new URL(Astro.url.pathname, `https://${s.domain}`).href;
 const nav = [
@@ -26,37 +29,62 @@ const nav = [
   {s.analyticsToken && (
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: s.analyticsToken })}></script>
   )}
-  <style is:global>
-    :root { --ink:#1b2430; --muted:#5b6675; --accent:#0b5cad; --bg:#f6f8fb; --line:#dde3ea; }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href={`https://fonts.googleapis.com/css2?${t.fonts.css}&display=swap`} />
+  <style is:global define:vars={{ ink: t.c.ink, muted: t.c.muted, accent: t.c.accent, accentInk: t.c.accentInk, bg: t.c.bg, line: t.c.line, headBg: t.c.head, headInk: t.c.headInk, radius: t.radius, fhead: t.fonts.head, fbody: t.fonts.body }}>
     * { box-sizing: border-box; }
-    body { margin:0; font: 17px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--ink); }
+    body { margin:0; font: 17px/1.65 var(--fbody); color:var(--ink); background:#fff; }
     a { color: var(--accent); }
-    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-    header { border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:5; }
-    header .wrap { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; padding-block:10px; }
-    .brand { font-weight:700; text-decoration:none; color:var(--ink); }
-    nav a { margin-right:14px; text-decoration:none; color:var(--muted); font-size:15px; }
-    .call { background:var(--accent); color:#fff; padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:600; white-space:nowrap; }
-    .hero { background:var(--bg); padding:48px 0; }
-    h1 { font-size: clamp(28px, 4vw, 40px); line-height:1.2; margin:0 0 12px; }
-    h2 { margin-top: 36px; }
-    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:16px; }
-    .card { border:1px solid var(--line); border-radius:10px; padding:18px; background:#fff; }
+    h1, h2, h3, .brand { font-family: var(--fhead); }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header { background:var(--headBg); color:var(--headInk); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; }
+    header .wrap { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; padding-block:12px; }
+    .brand { font-weight:700; font-size:20px; text-decoration:none; color:var(--headInk); }
+    nav a { margin-right:16px; text-decoration:none; color:var(--headInk); opacity:.8; font-size:15px; }
+    nav a:hover { opacity:1; }
+    .call { display:inline-block; background:var(--accent); color:var(--accentInk); padding:11px 18px; border-radius:var(--radius); text-decoration:none; font-weight:700; white-space:nowrap; }
+    h1 { font-size: clamp(30px, 4.4vw, 48px); line-height:1.12; margin:0 0 14px; }
+    h2 { margin-top: 44px; font-size: clamp(24px, 3vw, 32px); line-height:1.2; }
+    .upper h1, .upper h2 { text-transform: uppercase; letter-spacing: .02em; }
+    .hero { position:relative; }
+    .hero-overlay { color:#fff; padding:96px 0; background-size:cover; background-position:center; }
+    .hero-overlay::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.25)); }
+    .hero-overlay .wrap { position:relative; max-width:1080px; }
+    .hero-overlay p { max-width: 620px; font-size: 19px; }
+    .hero-split { background:var(--bg); padding:48px 0; }
+    .hero-split .wrap { display:grid; grid-template-columns: 1.1fr 1fr; gap:36px; align-items:center; }
+    .hero-split img { width:100%; aspect-ratio: 4/3; object-fit:cover; border-radius:var(--radius); }
+    .hero-banner { background:var(--bg); padding:44px 0 0; text-align:center; }
+    .hero-banner p { max-width: 680px; margin-inline:auto; }
+    .hero-banner img { display:block; width:100%; max-height:420px; object-fit:cover; margin-top:32px; border-radius: var(--radius) var(--radius) 0 0; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:18px; }
+    .card { border-radius:var(--radius); padding:20px; background:#fff; }
+    .cards-border .card { border:1px solid var(--line); }
+    .cards-shadow .card { box-shadow: 0 6px 22px rgba(15, 30, 50, .10); }
+    .cards-flat .card { background: var(--bg); }
+    .photo { margin: 40px 0; }
+    .photo img { width:100%; max-height:380px; object-fit:cover; border-radius:var(--radius); display:block; }
+    .credit { font-size:12px; color:var(--muted); margin-top:6px; }
+    .credit a { color:inherit; }
     table { border-collapse: collapse; width:100%; }
-    td, th { border-bottom:1px solid var(--line); padding:8px; text-align:left; }
-    footer { margin-top:56px; padding:28px 0; background:var(--bg); color:var(--muted); font-size:14px; }
+    td, th { border-bottom:1px solid var(--line); padding:10px 8px; text-align:left; }
+    footer { margin-top:64px; padding:32px 0; background:var(--headBg); color:var(--headInk); font-size:14px; }
+    footer a { color: inherit; }
     .mobile-call { display:none; }
-    @media (max-width: 640px) {
+    @media (max-width: 760px) {
       nav { display:none; }
-      .mobile-call { display:block; position:fixed; bottom:0; left:0; right:0; text-align:center; border-radius:0; padding:14px; }
+      .hero-split .wrap { grid-template-columns: 1fr; }
+      .hero-overlay { padding:64px 0; }
+      .mobile-call { display:block; position:fixed; bottom:0; left:0; right:0; text-align:center; border-radius:0; padding:14px; z-index:9; }
       body { padding-bottom: 56px; }
     }
     form label { display:block; margin-top:12px; font-weight:600; }
-    form input, form textarea, form select { width:100%; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+    form input, form textarea, form select { width:100%; padding:11px; border:1px solid var(--line); border-radius:var(--radius); font:inherit; background:#fff; }
     form button { margin-top:16px; border:0; cursor:pointer; font:inherit; }
   </style>
 </head>
-<body>
+<body class={`cards-${t.cards}${t.upper ? " upper" : ""}`}>
   <header>
     <div class="wrap">
       <a class="brand" href="/">{s.brand}</a>
@@ -69,6 +97,7 @@ const nav = [
     <div class="wrap">
       <p><strong>{s.brand}</strong> serves {s.city}, {s.state} and nearby communities.</p>
       <p>{s.disclosure}</p>
+      {photos.length > 0 && <p class="credit" style="color:inherit;opacity:.75">Photos: {photos.map((p, i) => <>{i > 0 && ', '}<a href={`${p.photographerUrl}?utm_source=rank_rent&utm_medium=referral`}>{p.photographer}</a></>)} on <a href="https://unsplash.com/?utm_source=rank_rent&utm_medium=referral">Unsplash</a></p>}
       <p><a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></p>
     </div>
   </footer>

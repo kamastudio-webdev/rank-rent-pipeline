@@ -188,5 +188,20 @@
   "about": [
     "Pensacola Hurricane Shutters is a small local referral service for homeowners in Escambia and Santa Rosa counties. We built this site to explain shutter options and costs plainly and to make it easy to reach an installer.",
     "When you call or send the form, we pass your request to an independent, licensed and insured local contractor who measures, quotes and installs. You deal with them directly and never pay us anything."
-  ]
+  ],
+  "theme": "harbor",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1584820537082-8e19daff36bd",
+      "alt": "Dark storm clouds rolling in over the water",
+      "photographer": "Daniel Lerman",
+      "photographerUrl": "https://unsplash.com/@dlerman6"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1791732774764-94b07d0842ee",
+      "alt": "White coastal buildings with balconies and palm trees",
+      "photographer": "Marcus Lenk",
+      "photographerUrl": "https://unsplash.com/@marcuslenk"
+    }
+  }
 }

@@ -157,5 +157,20 @@
   "about": [
     "Storm Shelters Tulsa is a small local referral service for homeowners in the Tulsa area. We built this site to explain storm shelter options and costs in plain language and make it easy to reach a local installer.",
     "We are not an installer. When you call or send the form, your request goes to an independent installer who serves your area. They give you the quote, do the work and stand behind it."
-  ]
+  ],
+  "theme": "steel",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1594480464691-7d223cab32b9",
+      "alt": "Supercell thunderstorm over the Oklahoma prairie",
+      "photographer": "Raychel Sanner",
+      "photographerUrl": "https://unsplash.com/@raychelsnr"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1527482937786-6608f6e14c15",
+      "alt": "Tornado touching down over a flat grassy field",
+      "photographer": "Nikolas Noonan",
+      "photographerUrl": "https://unsplash.com/@nikolasnoonan"
+    }
+  }
 }

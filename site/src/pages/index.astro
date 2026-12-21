@@ -2,7 +2,11 @@
 import Base from '../layouts/Base.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import { loadSite } from '../data.mjs';
+import { pickTheme, img } from '../themes.mjs';
 const s = loadSite();
+const t = pickTheme(s);
+const hero = s.images?.hero;
+const second = s.images?.second;
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
@@ -12,22 +16,51 @@ const schema = {
 };
 ---
 <Base title={s.seo.homeTitle} description={s.seo.homeDescription} schema={schema}>
-  <section class="hero"><div class="wrap">
-    <h1>{s.hero.headline}</h1>
-    <p>{s.hero.sub}</p>
-    {s.phone && <p><a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a></p>}
-  </div></section>
+  {t.hero === 'overlay' && (
+    <section class="hero hero-overlay" style={hero ? `background-image:url('${img(hero.url, 1800)}')` : `background:${t.c.ink}`}>
+      <div class="wrap">
+        <h1>{s.hero.headline}</h1>
+        <p>{s.hero.sub}</p>
+        {s.phone && <p><a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a></p>}
+      </div>
+    </section>
+  )}
+  {t.hero === 'split' && (
+    <section class="hero hero-split"><div class="wrap">
+      <div>
+        <h1>{s.hero.headline}</h1>
+        <p>{s.hero.sub}</p>
+        {s.phone && <p><a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a></p>}
+      </div>
+      {hero && <img src={img(hero.url, 1000)} alt={hero.alt} width="1000" height="750" />}
+    </div></section>
+  )}
+  {t.hero === 'banner' && (
+    <section class="hero hero-banner"><div class="wrap">
+      <h1>{s.hero.headline}</h1>
+      <p>{s.hero.sub}</p>
+      {s.phone && <p><a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a></p>}
+      {hero && <img src={img(hero.url, 1600)} alt={hero.alt} width="1600" height="420" />}
+    </div></section>
+  )}
   <div class="wrap">
-    {s.intro.map((p) => <p>{p}</p>)}
-    <h2>Services in {s.city}</h2>
-    <div class="grid">
-      {s.services.map((x) => (
-        <div class="card"><h3><a href={`/services/${x.slug}/`}>{x.name}</a></h3><p>{x.summary}</p></div>
-      ))}
-    </div>
-    <h2>What's different about {s.niche.toLowerCase()} in {s.city}</h2>
-    {s.localNotes.map((n) => (<><h3>{n.title}</h3><p>{n.body}</p></>))}
-    <h2>Get a free quote</h2>
-    <QuoteForm />
+    {t.order.map((block) => (
+      block === 'intro' ? <section>{s.intro.map((p) => <p>{p}</p>)}</section>
+      : block === 'services' ? <section>
+          <h2>Services in {s.city}</h2>
+          <div class="grid">
+            {s.services.map((x) => (
+              <div class="card"><h3><a href={`/services/${x.slug}/`}>{x.name}</a></h3><p>{x.summary}</p></div>
+            ))}
+          </div>
+        </section>
+      : block === 'local' ? <section>
+          <h2>What's different about {s.niche.toLowerCase()} in {s.city}</h2>
+          {s.localNotes.map((n) => (<><h3>{n.title}</h3><p>{n.body}</p></>))}
+        </section>
+      : block === 'photo' ? (second ? <figure class="photo"><img src={img(second.url, 1400)} alt={second.alt} loading="lazy" width="1400" height="380" /></figure> : null)
+      : block === 'form' ? <section><h2>Get a free quote</h2><QuoteForm /></section>
+      : null
+    ))}
   </div>
 </Base>

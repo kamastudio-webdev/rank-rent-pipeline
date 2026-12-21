@@ -191,5 +191,20 @@
   "about": [
     "Foundation Repair Mobile AL is a small local referral service for homeowners in Mobile and Baldwin counties. We built this site to explain foundation problems and costs in plain language and to make it easy to reach a qualified contractor.",
     "When you call or send the form, we pass your request to an independent, licensed and insured local foundation contractor who inspects and quotes. You deal with them directly and never pay us anything."
-  ]
+  ],
+  "theme": "brick",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1610079732288-72a77bd816c9",
+      "alt": "Aerial view of a new concrete foundation with wooden forms",
+      "photographer": "Scott Blake",
+      "photographerUrl": "https://unsplash.com/@sunburned_surveyor"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1587052694737-a972e4186288",
+      "alt": "Worker walking across a concrete job site",
+      "photographer": "Becca Tapert",
+      "photographerUrl": "https://unsplash.com/@beccatapert"
+    }
+  }
 }

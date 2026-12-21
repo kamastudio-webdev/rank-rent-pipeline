@@ -157,5 +157,20 @@
   "about": [
     "Well Pump Repair Ocala is a small local referral service for homeowners in Ocala and Marion County. We built this site to explain well pump problems in plain language and make it easy to reach a licensed well contractor.",
     "We are not a well company. When you call or send the form, your request goes to an independent licensed contractor who serves your area. They give you the quote, do the work and stand behind it."
-  ]
+  ],
+  "theme": "meadow",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1534641614095-6222aed9bdd6",
+      "alt": "Old metal well pump in a green garden",
+      "photographer": "Fikri Rasyid",
+      "photographerUrl": "https://unsplash.com/@fikrirasyid"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1604981338911-b7e37bcd3899",
+      "alt": "Water running from an old hand pump",
+      "photographer": "Jainath Ponnala",
+      "photographerUrl": "https://unsplash.com/@jainath"
+    }
+  }
 }
