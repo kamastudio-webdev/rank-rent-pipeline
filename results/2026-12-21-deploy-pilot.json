@@ -1,0 +1,84 @@
+{
+  "job": "2026-12-21-deploy-pilot.json",
+  "action": "deploy-sites",
+  "ranAt": "2026-12-21T16:38:56.571Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "pensacolahurricaneshutters.com: analytics",
+      "ok": false,
+      "error": "GET api.cloudflare.com/client/v4/accounts/5b89f63e2aa09af130d4da981f164823/rum/site_info/list -> HTTP 403: {\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"Authentication error\",\"documentation_url\":\"https://developers.cloudflare.com/api/resources/rum/subresources/site_info/methods/list\"}],\"messages\":[],\"result\":null}"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: netlify site",
+      "ok": true,
+      "result": "rr-pensacola-hurricane-shutters"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://pensacolahurricaneshutters.com"
+      }
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/e093cf49-3c4a-4d76-87e1-a3408472b6da/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: search console",
+      "ok": false,
+      "error": "POST www.googleapis.com/siteVerification/v1/webResource -> HTTP 400: {\"error\":{\"code\":400,\"message\":\"Bad Request\",\"errors\":[{\"message\":\"Bad Request\",\"domain\":\"global\",\"reason\":\"badRequest\"}]}}"
+    },
+    {
+      "name": "foundationrepairmobileal.com: analytics",
+      "ok": false,
+      "error": "GET api.cloudflare.com/client/v4/accounts/5b89f63e2aa09af130d4da981f164823/rum/site_info/list -> HTTP 403: {\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"Authentication error\",\"documentation_url\":\"https://developers.cloudflare.com/api/resources/rum/subresources/site_info/methods/list\"}],\"messages\":[],\"result\":null}"
+    },
+    {
+      "name": "foundationrepairmobileal.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairmobileal.com: netlify site",
+      "ok": true,
+      "result": "rr-foundation-repair-mobile-al"
+    },
+    {
+      "name": "foundationrepairmobileal.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairmobileal.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://foundationrepairmobileal.com"
+      }
+    },
+    {
+      "name": "foundationrepairmobileal.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/22ea868b-2fe6-45d8-9f75-03169ab8f60c/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "foundationrepairmobileal.com: search console",
+      "ok": false,
+      "error": "POST www.googleapis.com/siteVerification/v1/webResource -> HTTP 400: {\"error\":{\"code\":400,\"message\":\"Bad Request\",\"errors\":[{\"message\":\"Bad Request\",\"domain\":\"global\",\"reason\":\"badRequest\"}]}}"
+    }
+  ]
+}
