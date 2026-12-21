@@ -1,0 +1,94 @@
+{
+  "job": "2026-12-21-deploy-ocala-tulsa.json",
+  "action": "deploy-sites",
+  "ranAt": "2026-12-21T17:50:45.746Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "wellpumprepairocalafl.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "wellpumprepairocalafl.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: netlify site",
+      "ok": true,
+      "result": "rr-well-pump-repair-ocala-fl"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://wellpumprepairocalafl.com"
+      }
+    },
+    {
+      "name": "wellpumprepairocalafl.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/88b1b5cb-78df-46db-8612-d4cba6853a98/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "stormshelterstulsa.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "stormshelterstulsa.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormshelterstulsa.com: netlify site",
+      "ok": true,
+      "result": "rr-storm-shelters-tulsa-ok"
+    },
+    {
+      "name": "stormshelterstulsa.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "stormshelterstulsa.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormshelterstulsa.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://stormshelterstulsa.com"
+      }
+    },
+    {
+      "name": "stormshelterstulsa.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/73995b06-afe2-48da-a1ff-05c881a5d11b/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "stormshelterstulsa.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    }
+  ]
+}
