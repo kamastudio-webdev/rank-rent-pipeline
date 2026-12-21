@@ -1,0 +1,9 @@
+---
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+const { text } = Astro.props;
+---
+<div class="cta">
+  <p>{text}</p>
+  <p>{s.phone && <a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a>} <a href="/contact/">or request a quote online</a></p>
+</div>

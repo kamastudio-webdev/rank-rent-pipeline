@@ -17,7 +17,7 @@
   },
   "hero": {
     "headline": "A storm shelter for your Tulsa home, installed before spring",
-    "sub": "Tell us about your home and garage and a local installer will help you pick the right shelter, quote it and handle the install. Quotes are free."
+    "sub": "Tell us about your home and garage and we'll help you reach a local installer who can help you pick the right shelter, quote it and handle the install. Quotes are free."
   },
   "intro": [
     "Tulsa sits in the heart of Tornado Alley, and severe storm season peaks every spring. A shelter you can reach in seconds is the surest way to keep your family safe when a warning goes off.",
@@ -64,7 +64,7 @@
   ],
   "serviceArea": {
     "intro": [
-      "The installers we work with serve Tulsa and the surrounding suburbs. Garage floor shelters usually need a permit from your city; your installer should pull it."
+      "This site covers Tulsa and the surrounding suburbs. Garage floor shelters usually need a permit from your city; your installer should pull it."
     ],
     "places": [
       "Tulsa",
@@ -156,7 +156,7 @@
   ],
   "about": [
     "Storm Shelters Tulsa is a small local referral service for homeowners in the Tulsa area. We built this site to explain storm shelter options and costs in plain language and make it easy to reach a local installer.",
-    "We are not an installer. When you call or send the form, your request goes to an independent installer who serves your area. They give you the quote, do the work and stand behind it."
+    "We are not a contractor and we don't do the work ourselves. When you call or send the form, we take down what you need and look for an independent storm shelter installer who serves your area. If there's a match, they give you the quote, do the work and stand behind it. We can't promise a match for every request, so for an emergency it's wise to call around as well."
   ],
   "theme": "steel",
   "images": {

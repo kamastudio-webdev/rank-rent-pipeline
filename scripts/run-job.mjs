@@ -9,6 +9,9 @@ import * as cf from './lib/cloudflare.mjs';
 import * as netlify from './lib/netlify.mjs';
 import * as twilio from './lib/twilio.mjs';
 import * as google from './lib/google.mjs';
+import * as bing from './lib/bing.mjs';
+import * as indexnow from './lib/indexnow.mjs';
+import { checkContent, checkBuild } from './check-sites.mjs';
 
 const file = process.argv[2];
 if (!file) throw new Error('usage: node scripts/run-job.mjs jobs/<name>.json');
@@ -25,6 +28,8 @@ async function step(name, fn) {
 const handlers = {
   // Builds and publishes sites: Netlify site + custom domain, Cloudflare DNS, analytics,
   // Search Console verification and sitemap. Spends nothing.
+  // Refuses sites whose local content or built pages fail scripts/check-sites.mjs.
+  // "resubmitSitemaps": true tells Google again; "indexNow": true tells Bing which pages changed.
   async 'deploy-sites'(job) {
     const steps = [];
     const accountSlug = job.netlifyAccount;
@@ -32,6 +37,13 @@ const handlers = {
       const path = `sites/${slug}.json`;
       const s = JSON.parse(await readFile(path, 'utf8'));
       const d = s.domain;
+      const content = await step(`${d}: content check`, async () => {
+        const problems = checkContent([slug]);
+        if (problems.length) throw new Error(problems.join('; '));
+        return 'ok';
+      });
+      steps.push(content);
+      if (!content.ok) continue;
       const zone = await cf.findZone(d);
       if (!zone) { steps.push({ name: `${d}: zone`, ok: false, error: 'no Cloudflare zone' }); continue; }
 
@@ -48,6 +60,8 @@ const handlers = {
 
       const built = await step(`${d}: build`, async () => {
         execSync(`npx astro build --outDir ../build/${slug}`, { cwd: 'site', env: { ...process.env, SITE: slug }, stdio: 'inherit' });
+        const problems = checkBuild(slug);
+        if (problems.length) throw new Error(problems.slice(0, 10).join('; '));
         execSync(`rm -f ../${slug}.zip && zip -qr ../${slug}.zip .`, { cwd: `build/${slug}` });
         return 'ok';
       });
@@ -90,7 +104,10 @@ const handlers = {
           await google.submitSitemap(d);
           return 'verified, property added, sitemap submitted';
         }));
+      } else if (job.resubmitSitemaps) {
+        steps.push(await step(`${d}: sitemap to Google`, async () => { await google.submitSitemap(d); return 'submitted'; }));
       }
+      if (job.indexNow) steps.push(await step(`${d}: IndexNow`, () => indexnow.submit(d)));
     }
     return steps;
   },
@@ -213,6 +230,38 @@ handlers['check-search-console'] = async (job) => {
       const m = maps[0] || {};
       return { permission: p.permissionLevel, sitemap: m.path, lastSubmitted: m.lastSubmitted, lastDownloaded: m.lastDownloaded, pending: m.isPending, errors: m.errors, warnings: m.warnings };
     }));
+  }
+  return steps;
+};
+
+// Add each site to Bing Webmaster Tools, prove ownership through DNS and submit its sitemap.
+handlers['setup-bing'] = async (job) => {
+  const steps = [];
+  const domains = [];
+  for (const slug of job.sites) domains.push(JSON.parse(await readFile(`sites/${slug}.json`, 'utf8')).domain);
+
+  let known = await bing.listSites();
+  for (const d of domains) {
+    if (!bing.findSite(known, d)) steps.push(await step(`${d}: add to Bing`, async () => { await bing.addSite(d); return 'added'; }));
+  }
+  known = await bing.listSites();
+  const pending = domains.filter((d) => !bing.findSite(known, d)?.IsVerified);
+  for (const d of pending) {
+    steps.push(await step(`${d}: Bing DNS record`, async () => {
+      const site = bing.findSite(known, d);
+      if (!site) throw new Error('not in the Bing account');
+      await bing.addVerificationRecord(d, site);
+      return 'ok';
+    }));
+  }
+  if (pending.length) await new Promise((r) => setTimeout(r, 30000));
+  for (const d of domains) {
+    if (pending.includes(d)) {
+      const v = await step(`${d}: Bing verification`, () => bing.verify(d));
+      steps.push(v);
+      if (!v.ok) continue;
+    }
+    steps.push(await step(`${d}: sitemap to Bing`, async () => { await bing.submitSitemap(d); return 'submitted'; }));
   }
   return steps;
 };

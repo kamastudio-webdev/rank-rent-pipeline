@@ -1,12 +1,27 @@
 ---
 import Base from '../layouts/Base.astro';
-import { loadSite } from '../data.mjs';
+import Crumbs from '../components/Crumbs.astro';
+import { loadSite, lower } from '../data.mjs';
+import { graph, crumbNode, serviceNode } from '../schema.mjs';
 const s = loadSite();
+const crumbs = [['Service area', '/service-area/']];
+const description = `${s.niche} help across the ${s.city} area, including ${s.serviceArea.places.filter((p) => p !== s.city).slice(0, 6).join(', ')} and nearby.`;
 ---
-<Base title={`${s.niche} service area around ${s.city}, ${s.state} | ${s.brand}`} description={`Areas served around ${s.city}: ${s.serviceArea.places.join(', ')}.`}>
+<Base title={`${s.niche} service area around ${s.city}, ${s.state} | ${s.brand}`} description={description} schema={graph(serviceNode(s, { name: `${s.niche} around ${s.city}`, description, path: '/service-area/' }), crumbNode(s, crumbs))}>
   <div class="wrap">
-    <h1>Where we work around {s.city}</h1>
+    <Crumbs crumbs={crumbs} />
+    <h1>{s.niche} around {s.city}</h1>
     {s.serviceArea.intro.map((p) => <p>{p}</p>)}
-    <ul>{s.serviceArea.places.map((p) => <li>{p}</li>)}</ul>
+    {s.local.towns.length > 0 && (
+      <>
+        <h2>Local notes by town and neighborhood</h2>
+        <div class="grid">
+          {s.local.towns.map((t) => <div class="card"><h3><a href={`/areas/${t.slug}/`}>{t.title}</a></h3><p>{t.description}</p></div>)}
+        </div>
+      </>
+    )}
+    <h2>All the places we cover</h2>
+    <ul class="columns">{s.serviceArea.places.map((p) => <li>{p}</li>)}</ul>
+    <p>Not on the list? <a href="/contact/">Ask about {lower(s.niche)} at your address</a>.</p>
   </div>
 </Base>

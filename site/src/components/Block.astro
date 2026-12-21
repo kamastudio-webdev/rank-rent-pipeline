@@ -1,0 +1,16 @@
+---
+// Renders a parsed content block: intro, sections, then sources.
+import { inline } from '../content.mjs';
+const { block, level = 2 } = Astro.props;
+const H = `h${level}`;
+const nodes = (list) => list.map((n) => (n.list ? `<ul>${n.list.map((x) => `<li>${inline(x)}</li>`).join('')}</ul>` : `<p>${inline(n.p)}</p>`)).join('');
+---
+<Fragment set:html={nodes(block.intro)} />
+{block.sections.map((s) => (<><H>{s.heading}</H><Fragment set:html={nodes(s.nodes)} /></>))}
+{block.sources.length > 0 && (
+  <div class="sources">
+    <p><strong>Sources</strong></p>
+    <ul>{block.sources.map((x) => <li><a href={x.url}>{x.name}</a></li>)}</ul>
+    <p>Rules, fees and programs change. Check with the office named above before you rely on them.</p>
+  </div>
+)}

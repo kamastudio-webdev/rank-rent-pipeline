@@ -2,22 +2,18 @@
 import Base from '../layouts/Base.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import { loadSite } from '../data.mjs';
-import { pickTheme, img } from '../themes.mjs';
+import { pickTheme, img, srcset } from '../themes.mjs';
+import { graph, homeNodes } from '../schema.mjs';
 const s = loadSite();
 const t = pickTheme(s);
 const hero = s.images?.hero;
 const second = s.images?.second;
-const schema = {
-  '@context': 'https://schema.org',
-  '@type': 'Service',
-  serviceType: s.niche,
-  provider: { '@type': 'Organization', name: s.brand, url: `https://${s.domain}`, ...(s.phone ? { telephone: s.phone } : {}) },
-  areaServed: [{ '@type': 'City', name: `${s.city}, ${s.state}` }, ...s.serviceArea.places.map((p) => ({ '@type': 'Place', name: p }))],
-};
+const sizes = t.hero === 'overlay' ? '100vw' : t.hero === 'split' ? '(max-width: 760px) 100vw, 520px' : '(max-width: 1080px) 100vw, 1040px';
 ---
-<Base title={s.seo.homeTitle} description={s.seo.homeDescription} schema={schema}>
+<Base title={s.seo.homeTitle} description={s.seo.homeDescription} schema={graph(...homeNodes(s))} heroSizes={sizes}>
   {t.hero === 'overlay' && (
-    <section class="hero hero-overlay" style={hero ? `background-image:url('${img(hero.url, 1800)}')` : `background:${t.c.ink}`}>
+    <section class="hero hero-overlay">
+      {hero && <img src={img(hero.url, 1100)} srcset={srcset(hero.url)} sizes={sizes} alt={hero.alt} width="1600" height="900" fetchpriority="high" />}
       <div class="wrap">
         <h1>{s.hero.headline}</h1>
         <p>{s.hero.sub}</p>
@@ -32,7 +28,7 @@ const schema = {
         <p>{s.hero.sub}</p>
         {s.phone && <p><a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a></p>}
       </div>
-      {hero && <img src={img(hero.url, 1000)} alt={hero.alt} width="1000" height="750" />}
+      {hero && <img src={img(hero.url, 1100)} srcset={srcset(hero.url)} sizes={sizes} fetchpriority="high" alt={hero.alt} width="1000" height="750" />}
     </div></section>
   )}
   {t.hero === 'banner' && (
@@ -40,7 +36,7 @@ const schema = {
       <h1>{s.hero.headline}</h1>
       <p>{s.hero.sub}</p>
       {s.phone && <p><a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a></p>}
-      {hero && <img src={img(hero.url, 1600)} alt={hero.alt} width="1600" height="420" />}
+      {hero && <img src={img(hero.url, 1100)} srcset={srcset(hero.url)} sizes={sizes} fetchpriority="high" alt={hero.alt} width="1600" height="420" />}
     </div></section>
   )}
   <div class="wrap">
@@ -58,9 +54,24 @@ const schema = {
           <h2>What's different about {s.niche.toLowerCase()} in {s.city}</h2>
           {s.localNotes.map((n) => (<><h3>{n.title}</h3><p>{n.body}</p></>))}
         </section>
-      : block === 'photo' ? (second ? <figure class="photo"><img src={img(second.url, 1400)} alt={second.alt} loading="lazy" width="1400" height="380" /></figure> : null)
+      : block === 'photo' ? (second ? <figure class="photo"><img src={img(second.url, 1100)} srcset={srcset(second.url)} sizes="(max-width: 1080px) 100vw, 1040px" alt={second.alt} loading="lazy" width="1400" height="380" /></figure> : null)
       : block === 'form' ? <section><h2>Get a free quote</h2><QuoteForm /></section>
       : null
     ))}
+    {s.local.guides.length > 0 && (
+      <section>
+        <h2>Local guides</h2>
+        <div class="grid">
+          {s.local.guides.map((g) => <div class="card"><h3><a href={`/guides/${g.slug}/`}>{g.title}</a></h3><p>{g.description}</p></div>)}
+          <div class="card"><h3><a href="/cost/">What it costs in {s.city}</a></h3><p>Typical price ranges and what moves a quote up or down.</p></div>
+        </div>
+      </section>
+    )}
+    {s.local.towns.length > 0 && (
+      <section>
+        <h2>Towns and neighborhoods</h2>
+        <ul class="columns">{s.local.towns.map((x) => <li><a href={`/areas/${x.slug}/`}>{x.title}</a></li>)}</ul>
+      </section>
+    )}
   </div>
 </Base>

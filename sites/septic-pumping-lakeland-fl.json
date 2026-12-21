@@ -31,7 +31,7 @@
   },
   "hero": {
     "headline": "Septic tank pumping in Lakeland, before it becomes a backup",
-    "sub": "Tell us when your tank was last pumped and what's going on, and a local septic company will call you back with a price and a time."
+    "sub": "Tell us when your tank was last pumped and what's going on, and we'll help you reach a local septic company that can give you a price and a time."
   },
   "intro": [
     "Homes outside city sewer service in the Lakeland area rely on a septic tank and drain field. Solids build up in the tank over time, and if it isn't pumped they can clog the drain field, which is far more expensive to fix.",
@@ -78,7 +78,7 @@
   ],
   "serviceArea": {
     "intro": [
-      "The septic companies we work with serve Lakeland and nearby communities across Polk County, from Lakeland to Winter Haven and Bartow. Ask about your exact address when you call."
+      "This site covers Lakeland and nearby communities across Polk County, from Lakeland to Winter Haven and Bartow. Ask about your exact address when you call."
     ],
     "places": [
       "Lakeland",
@@ -170,7 +170,7 @@
   ],
   "about": [
     "Septic Pumping Lakeland is a small local referral service for Lakeland-area homeowners and businesses. We built this site to explain septic pumping options and costs in plain language and make it easy to reach a local septic company.",
-    "We are not a contractor. When you call or send the form, your request goes to an independent septic company who serves your area. They give you the quote, do the work and stand behind it."
+    "We are not a contractor and we don't do the work ourselves. When you call or send the form, we take down what you need and look for an independent septic company that serves your area. If there's a match, they give you the quote, do the work and stand behind it. We can't promise a match for every request, so for an emergency it's wise to call around as well."
   ],
   "analyticsToken": "e53ff634564e41d3bad7cd8e19b069da"
 }

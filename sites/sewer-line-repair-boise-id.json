@@ -31,7 +31,7 @@
   },
   "hero": {
     "headline": "Sewer line problems in Boise? Find out what's wrong first",
-    "sub": "Tell us what's happening, from slow drains to backups, and a licensed local plumber will call back to inspect and quote the fix."
+    "sub": "Tell us what's happening, from slow drains to backups, and we'll help you reach a licensed local plumber who can inspect and quote the fix."
   },
   "intro": [
     "The sewer line that runs from your house to the city main belongs to the homeowner. When it cracks, sags or fills with tree roots, the first signs are slow drains, gurgling toilets and backups in the lowest drain in the house.",
@@ -78,7 +78,7 @@
   ],
   "serviceArea": {
     "intro": [
-      "The plumbers we work with serve Boise and nearby communities across Ada and Canyon counties in the Treasure Valley. Ask about your exact address when you call."
+      "This site covers Boise and nearby communities across Ada and Canyon counties in the Treasure Valley. Ask about your exact address when you call."
     ],
     "places": [
       "Boise",
@@ -170,6 +170,6 @@
   ],
   "about": [
     "Sewer Line Repair Boise is a small local referral service for Boise-area homeowners and businesses. We built this site to explain sewer line repair options and costs in plain language and make it easy to reach a local licensed plumber.",
-    "We are not a contractor. When you call or send the form, your request goes to an independent licensed plumber who serves your area. They give you the quote, do the work and stand behind it."
+    "We are not a contractor and we don't do the work ourselves. When you call or send the form, we take down what you need and look for an independent licensed plumber who serves your area. If there's a match, they give you the quote, do the work and stand behind it. We can't promise a match for every request, so for an emergency it's wise to call around as well."
   ]
 }

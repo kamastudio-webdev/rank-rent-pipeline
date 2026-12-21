@@ -21,4 +21,23 @@ const s = loadSite();
   {s.turnstileSiteKey && <div class="cf-turnstile" data-sitekey={s.turnstileSiteKey} style="margin-top:12px"></div>}
   <button class="call" type="submit">Get my free quote</button>
 </form>
-{s.turnstileSiteKey && <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+{s.turnstileSiteKey && (
+  <script is:inline>
+    // Load the captcha only when the form is about to be seen.
+    (() => {
+      const form = document.querySelector('form[action*="/lead"]');
+      let done = false;
+      const load = () => {
+        if (done) return;
+        done = true;
+        const el = document.createElement('script');
+        el.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+        el.async = true;
+        document.head.append(el);
+      };
+      form.addEventListener('focusin', load, { once: true });
+      if ('IntersectionObserver' in window) new IntersectionObserver((e, o) => { if (e.some((x) => x.isIntersecting)) { o.disconnect(); load(); } }, { rootMargin: '300px' }).observe(form);
+      else load();
+    })();
+  </script>
+)}

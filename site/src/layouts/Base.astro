@@ -1,16 +1,20 @@
 ---
 import { loadSite } from '../data.mjs';
-import { pickTheme } from '../themes.mjs';
+import { pickTheme, img, srcset } from '../themes.mjs';
+import { fontCss, fontFiles } from '../fonts.mjs';
 const s = loadSite();
 const t = pickTheme(s);
 const photos = Object.values(s.images || {});
-const { title, description, schema } = Astro.props;
+const { title, description, schema, noindex = false, heroSizes } = Astro.props;
+const share = s.images?.hero && img(s.images.hero.url, 1200);
+const headFont = fontFiles(t)[0];
 const canonical = new URL(Astro.url.pathname, `https://${s.domain}`).href;
 const nav = [
   ['/', 'Home'],
   ['/services/', 'Services'],
   ['/service-area/', 'Service area'],
   ['/cost/', 'Cost guide'],
+  ['/guides/', 'Guides'],
   ['/faq/', 'FAQ'],
   ['/contact/', 'Free quote'],
 ];
@@ -25,17 +29,26 @@ const nav = [
   <link rel="canonical" href={canonical} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:site_name" content={s.brand} />
+  {share && <meta property="og:image" content={share} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  {noindex && <meta name="robots" content="noindex" />}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  {heroSizes && s.images?.hero && <link rel="preload" as="image" href={img(s.images.hero.url, 1100)} imagesrcset={srcset(s.images.hero.url)} imagesizes={heroSizes} fetchpriority="high" />}
+  <link rel="preload" as="font" type="font/woff2" href={`/fonts/${headFont.name}`} crossorigin />
+  <style is:inline set:html={fontCss(t)} />
+  {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
   {s.analyticsToken && (
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: s.analyticsToken })}></script>
   )}
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href={`https://fonts.googleapis.com/css2?${t.fonts.css}&display=swap`} />
-  <style is:global define:vars={{ ink: t.c.ink, muted: t.c.muted, accent: t.c.accent, accentInk: t.c.accentInk, bg: t.c.bg, line: t.c.line, headBg: t.c.head, headInk: t.c.headInk, radius: t.radius, fhead: t.fonts.head, fbody: t.fonts.body }}>
+  <style is:global define:vars={{ ink: t.c.ink, muted: t.c.muted, accent: t.c.accent, link: t.c.link || t.c.accent, accentInk: t.c.accentInk, bg: t.c.bg, line: t.c.line, headBg: t.c.head, headInk: t.c.headInk, radius: t.radius, fhead: t.fonts.head, fbody: t.fonts.body }}>
     * { box-sizing: border-box; }
     body { margin:0; font: 17px/1.65 var(--fbody); color:var(--ink); background:#fff; }
-    a { color: var(--accent); }
+    a { color: var(--link); }
+    img { height:auto; }
     h1, h2, h3, .brand { font-family: var(--fhead); }
     .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
     header { background:var(--headBg); color:var(--headInk); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; }
@@ -43,28 +56,38 @@ const nav = [
     .brand { font-weight:700; font-size:20px; text-decoration:none; color:var(--headInk); }
     nav a { margin-right:16px; text-decoration:none; color:var(--headInk); opacity:.8; font-size:15px; }
     nav a:hover { opacity:1; }
+    .crumbs { font-size:14px; color:var(--muted); margin:24px 0 10px; }
+    .crumbs a { margin:0; color:inherit; opacity:1; font-size:inherit; text-decoration:underline; }
+    .prose > * { max-width: 760px; }
+    .h3 { font-size: 21px; margin-top: 28px; }
+    .card .h3, .card h3 { margin-top: 0; }
+    .columns { columns: 200px; }
+    .table { overflow-x:auto; }
+    .cta { background:var(--bg); border-radius:var(--radius); padding:18px 22px; margin:36px 0; }
+    .sources { margin-top:36px; padding-top:12px; border-top:1px solid var(--line); font-size:14px; color:var(--muted); }
     .call { display:inline-block; background:var(--accent); color:var(--accentInk); padding:11px 18px; border-radius:var(--radius); text-decoration:none; font-weight:700; white-space:nowrap; }
     h1 { font-size: clamp(30px, 4.4vw, 48px); line-height:1.12; margin:0 0 14px; }
     h2 { margin-top: 44px; font-size: clamp(24px, 3vw, 32px); line-height:1.2; }
     .upper h1, .upper h2 { text-transform: uppercase; letter-spacing: .02em; }
     .hero { position:relative; }
-    .hero-overlay { color:#fff; padding:96px 0; background-size:cover; background-position:center; }
-    .hero-overlay::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.25)); }
-    .hero-overlay .wrap { position:relative; max-width:1080px; }
+    .hero-overlay { color:#fff; padding:96px 0; background:#222; }
+    .hero-overlay > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .hero-overlay::before { z-index:1; content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.25)); }
+    .hero-overlay .wrap { position:relative; z-index:2; max-width:1080px; }
     .hero-overlay p { max-width: 620px; font-size: 19px; }
     .hero-split { background:var(--bg); padding:48px 0; }
-    .hero-split .wrap { display:grid; grid-template-columns: 1.1fr 1fr; gap:36px; align-items:center; }
+    .hero-split .wrap { display:grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap:36px; align-items:center; }
     .hero-split img { width:100%; aspect-ratio: 4/3; object-fit:cover; border-radius:var(--radius); }
     .hero-banner { background:var(--bg); padding:44px 0 0; text-align:center; }
     .hero-banner p { max-width: 680px; margin-inline:auto; }
-    .hero-banner img { display:block; width:100%; max-height:420px; object-fit:cover; margin-top:32px; border-radius: var(--radius) var(--radius) 0 0; }
+    .hero-banner img { display:block; width:100%; aspect-ratio:16/9; max-height:420px; object-fit:cover; margin-top:32px; border-radius: var(--radius) var(--radius) 0 0; }
     .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:18px; }
     .card { border-radius:var(--radius); padding:20px; background:#fff; }
     .cards-border .card { border:1px solid var(--line); }
     .cards-shadow .card { box-shadow: 0 6px 22px rgba(15, 30, 50, .10); }
     .cards-flat .card { background: var(--bg); }
     .photo { margin: 40px 0; }
-    .photo img { width:100%; max-height:380px; object-fit:cover; border-radius:var(--radius); display:block; }
+    .photo img { width:100%; aspect-ratio:16/9; max-height:380px; object-fit:cover; border-radius:var(--radius); display:block; }
     .credit { font-size:12px; color:var(--muted); margin-top:6px; }
     .credit a { color:inherit; }
     table { border-collapse: collapse; width:100%; }
@@ -73,8 +96,10 @@ const nav = [
     footer a { color: inherit; }
     .mobile-call { display:none; }
     @media (max-width: 760px) {
-      nav { display:none; }
-      .hero-split .wrap { grid-template-columns: 1fr; }
+      header { position:static; }
+      header nav { order:3; width:100%; display:flex; overflow-x:auto; white-space:nowrap; padding-bottom:4px; }
+      header nav a { padding:8px 0; }
+      .hero-split .wrap { grid-template-columns: minmax(0,1fr); }
       .hero-overlay { padding:64px 0; }
       .mobile-call { display:block; position:fixed; bottom:0; left:0; right:0; text-align:center; border-radius:0; padding:14px; z-index:9; }
       body { padding-bottom: 56px; }
@@ -88,7 +113,7 @@ const nav = [
   <header>
     <div class="wrap">
       <a class="brand" href="/">{s.brand}</a>
-      <nav>{nav.map(([href, label]) => <a href={href}>{label}</a>)}</nav>
+      <nav aria-label="Main">{nav.map(([href, label]) => <a href={href}>{label}</a>)}</nav>
       {s.phone && <a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a>}
     </div>
   </header>
@@ -98,6 +123,7 @@ const nav = [
       <p><strong>{s.brand}</strong> serves {s.city}, {s.state} and nearby communities.</p>
       <p style="font-size:12px;opacity:.75">{s.disclosure}</p>
       {photos.length > 0 && <p class="credit" style="color:inherit;opacity:.75">Photos: {photos.map((p, i) => <>{i > 0 && ', '}<a href={`${p.photographerUrl}?utm_source=rank_rent&utm_medium=referral`}>{p.photographer}</a></>)} on <a href="https://unsplash.com/?utm_source=rank_rent&utm_medium=referral">Unsplash</a></p>}
+      {s.local.towns.length > 0 && <p>{s.local.towns.map((x, i) => <>{i > 0 && ' · '}<a href={`/areas/${x.slug}/`}>{x.title}</a></>)}</p>}
       <p><a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></p>
     </div>
   </footer>

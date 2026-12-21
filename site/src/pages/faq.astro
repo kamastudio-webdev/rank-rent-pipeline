@@ -1,12 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
-import { loadSite } from '../data.mjs';
+import Crumbs from '../components/Crumbs.astro';
+import Cta from '../components/Cta.astro';
+import { loadSite, lower } from '../data.mjs';
+import { inline } from '../content.mjs';
+import { graph, crumbNode, faqNode } from '../schema.mjs';
 const s = loadSite();
-const schema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: s.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const crumbs = [['FAQ', '/faq/']];
 ---
-<Base title={`${s.niche} FAQ for ${s.city} homeowners | ${s.brand}`} description={`Answers to common ${s.niche.toLowerCase()} questions in ${s.city}, ${s.state}.`} schema={schema}>
-  <div class="wrap">
+<Base title={`${s.niche} FAQ for ${s.city} homeowners | ${s.brand}`} description={`Answers to common ${lower(s.niche)} questions in ${s.city}, ${s.state}, including costs, permits, licenses and timing.`} schema={graph(faqNode(s.faqs), crumbNode(s, crumbs))}>
+  <div class="wrap prose">
+    <Crumbs crumbs={crumbs} />
     <h1>{s.niche} questions from {s.city} homeowners</h1>
-    {s.faqs.map((f) => (<><h2>{f.q}</h2><p>{f.a}</p></>))}
+    {s.faqs.map((f) => (<><h2 class="h3">{f.q}</h2><p set:html={inline(f.a)} /></>))}
+    <Cta text="Didn't find your question? Ask us directly." />
   </div>
 </Base>

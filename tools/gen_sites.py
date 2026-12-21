@@ -51,7 +51,7 @@ def build(b):
         "intro": [f(p) for p in n["intro"]],
         "services": [{"slug": s, "name": nm, "summary": f(sm), "body": [f(x) for x in body]}
                      for s, nm, sm, body in n["services"]],
-        "serviceArea": {"intro": [f'The {n["trade"]} we work with serve {c["city"]} and nearby communities across {c["region"]}. '
+        "serviceArea": {"intro": [f'This site covers {c["city"]} and nearby communities across {c["region"]}. '
                                   f'Ask about your exact address when you call.'],
                         "places": places},
         "localNotes": [{"title": t, "body": bd} for t, bd in c["notes"]],
@@ -62,8 +62,8 @@ def build(b):
         "faqs": [{"q": f(q), "a": f(a)} for q, a in n["faqs"]],
         "about": [f'{brand} is a small local referral service for {c["city"]}-area homeowners and businesses. '
                   f'We built this site to explain {n["niche"].lower()} options and costs in plain language and make it easy to reach a local {n["pro"]}.',
-                  f'We are not a contractor. When you call or send the form, your request goes to an independent {n["pro"]} who serves your area. '
-                  f'They give you the quote, do the work and stand behind it.'],
+                  f"We are not a contractor and we don't do the work ourselves. When you call or send the form, we take down what you need and look for an independent {n['pro']} who serves your area. "
+                  f"If there's a match, they give you the quote, do the work and stand behind it. We can't promise a match for every request, so for an emergency it's wise to call around as well."],
     }
     if b.get("analyticsToken"):
         out["analyticsToken"] = b["analyticsToken"]
