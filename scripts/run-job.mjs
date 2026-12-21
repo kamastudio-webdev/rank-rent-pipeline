@@ -132,6 +132,10 @@ handlers['check-domains'] = async (job) => {
       const c = await porkbun.check(d);
       return { available: c.available, premium: c.premium, price: c.priceCents / 100, renewal: c.renewCents / 100 };
     }));
+    if ((job.domains || []).length > 5) await new Promise((r) => setTimeout(r, 11000)); // Porkbun rate-limits availability checks
+  }
+  for (const ac of job.areaCodes || []) {
+    steps.push(await step(`twilio: numbers in ${ac}`, async () => (await twilio.search(ac, { limit: 3 })).length));
   }
   return steps;
 };
