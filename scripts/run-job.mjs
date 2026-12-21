@@ -67,6 +67,37 @@ handlers['check-domains'] = async (job) => {
   return steps;
 };
 
+// Buy domains, then create the Cloudflare zone and point the domain's nameservers at it.
+// Refuses unless the job is approved and every price fits the caps.
+handlers['buy-domains'] = async (job) => {
+  if (job.approved !== true) throw new Error('Job not approved');
+  const maxEach = Math.round(job.maxEachUsd * 100);
+  const maxTotal = Math.round(job.maxTotalUsd * 100);
+  if (!maxEach || !maxTotal) throw new Error('maxEachUsd and maxTotalUsd are required');
+  const steps = [];
+  let spent = 0;
+  for (const d of job.domains) {
+    const c = await porkbun.check(d);
+    if (!c.available || c.premium) { steps.push({ name: `skip ${d}`, ok: false, error: 'not available or premium' }); continue; }
+    if (c.priceCents > maxEach || spent + c.priceCents > maxTotal) { steps.push({ name: `skip ${d}`, ok: false, error: `price $${c.priceCents / 100} is over the cap` }); continue; }
+    const bought = await step(`buy ${d}`, async () => {
+      const r = await porkbun.register(d, c.priceCents);
+      return { status: r.status, cost: r.cost / 100, orderId: r.orderId, balanceLeft: r.balance !== undefined ? r.balance / 100 : undefined };
+    });
+    steps.push(bought);
+    if (!bought.ok) continue;
+    spent += c.priceCents;
+    const zone = await step(`cloudflare zone ${d}`, async () => {
+      const z = await cf.ensureZone(d);
+      return { id: z.id, name_servers: z.name_servers };
+    });
+    steps.push(zone);
+    if (zone.ok) steps.push(await step(`nameservers ${d} -> cloudflare`, async () => (await porkbun.updateNs(d, zone.result.name_servers)).status));
+  }
+  steps.push({ name: 'total spent', ok: true, result: `$${(spent / 100).toFixed(2)}` });
+  return steps;
+};
+
 // Strip anything that looks like an ID, key or email before results are committed.
 function scrub(text) {
   return text
