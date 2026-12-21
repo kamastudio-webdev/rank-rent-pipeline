@@ -1,0 +1,65 @@
+{
+  "job": "2026-12-21-buy-pilot-domains.json",
+  "action": "buy-domains",
+  "ranAt": "2026-12-21T15:55:25.445Z",
+  "ok": true,
+  "steps": [
+    {
+      "name": "buy pensacolahurricaneshutters.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13138086,
+        "balanceLeft": 38.19
+      }
+    },
+    {
+      "name": "cloudflare zone pensacolahurricaneshutters.com",
+      "ok": true,
+      "result": {
+        "id": "34fdcee78b34cc8e928e37c829206a70",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers pensacolahurricaneshutters.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy foundationrepairmobileal.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13138088,
+        "balanceLeft": 26.38
+      }
+    },
+    {
+      "name": "cloudflare zone foundationrepairmobileal.com",
+      "ok": true,
+      "result": {
+        "id": "842f2ffec4630890b0ec5ab28070fb2d",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers foundationrepairmobileal.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "total spent",
+      "ok": true,
+      "result": "$23.62"
+    }
+  ]
+}
