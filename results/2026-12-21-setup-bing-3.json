@@ -1,0 +1,13 @@
+{
+  "job": "2026-12-21-setup-bing-3.json",
+  "action": "setup-bing",
+  "ranAt": "2026-12-21T21:22:35.701Z",
+  "ok": true,
+  "steps": [
+    {
+      "name": "sewerlinerepairboise.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    }
+  ]
+}
