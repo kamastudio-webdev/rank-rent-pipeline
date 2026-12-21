@@ -1,0 +1,468 @@
+{
+  "job": "2026-12-21-deploy-batch-b.json",
+  "action": "deploy-sites",
+  "ranAt": "2026-12-21T20:03:35.357Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "crawlspacerepairgreenvillesc.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: netlify site",
+      "ok": true,
+      "result": "rr-crawl-space-repair-greenville-sc"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://crawlspacerepairgreenvillesc.com"
+      }
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/f9b1c472-cfc4-41f9-8c57-c10aa695c11b/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: netlify site",
+      "ok": true,
+      "result": "rr-septic-pumping-lakeland-fl"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://septicpumpinglakelandflorida.com"
+      }
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/ed3f8156-7584-40ac-acbf-88b9551d56a3/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "craneservicemidland.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "craneservicemidland.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "craneservicemidland.com: netlify site",
+      "ok": true,
+      "result": "rr-crane-service-midland-tx"
+    },
+    {
+      "name": "craneservicemidland.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "craneservicemidland.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "craneservicemidland.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://craneservicemidland.com"
+      }
+    },
+    {
+      "name": "craneservicemidland.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/9f335ddc-935d-4240-8125-e6db49e90425/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "craneservicemidland.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: netlify site",
+      "ok": true,
+      "result": "rr-mobile-home-movers-greenville-sc"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://mobilehomemoversgreenvillesc.com"
+      }
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/dc9ac17a-095d-4beb-a635-61f644390a4c/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: netlify site",
+      "ok": true,
+      "result": "rr-foundation-repair-tulsa-ok"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://foundationrepairtulsaoklahoma.com"
+      }
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/3b4774e7-4e22-4fe9-8f98-8afb779a2490/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: netlify site",
+      "ok": true,
+      "result": "rr-crawl-space-repair-chattanooga-tn"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://crawlspacerepairchattanooga.com"
+      }
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/02dfbdf5-be8e-467a-a7fe-8f865cf0d7cd/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: netlify site",
+      "ok": true,
+      "result": "rr-crawl-space-repair-knoxville-tn"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://crawlspacerepairknoxville.com"
+      }
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/277151c1-08da-4ebf-ada4-2b5e219fca74/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: netlify site",
+      "ok": true,
+      "result": "rr-foundation-repair-huntsville-al"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://foundationrepairhuntsvillealabama.com"
+      }
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/d310186d-8bb5-44dd-9e48-dbe5bf596ebd/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: netlify site",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/matthew-woodring/sites -> HTTP 429: {\"code\":429,\"message\":\"API Deploy rate limit surpassed for application\"}"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: netlify site",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/matthew-woodring/sites -> HTTP 429: {\"code\":429,\"message\":\"API Deploy rate limit surpassed for application\"}"
+    },
+    {
+      "name": "septicpumpingboiseid.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "septicpumpingboiseid.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpingboiseid.com: netlify site",
+      "ok": true,
+      "result": "rr-septic-pumping-boise-id"
+    },
+    {
+      "name": "septicpumpingboiseid.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "septicpumpingboiseid.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpingboiseid.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://septicpumpingboiseid.com"
+      }
+    },
+    {
+      "name": "septicpumpingboiseid.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/f61caf94-ab60-46fe-9e35-d78e4fe00a45/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "septicpumpingboiseid.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "sewerlinerepairboise.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "sewerlinerepairboise.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairboise.com: netlify site",
+      "ok": true,
+      "result": "rr-sewer-line-repair-boise-id"
+    },
+    {
+      "name": "sewerlinerepairboise.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "sewerlinerepairboise.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairboise.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://sewerlinerepairboise.com"
+      }
+    },
+    {
+      "name": "sewerlinerepairboise.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/e8799436-c657-4858-a631-9c96640614ff/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "sewerlinerepairboise.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    }
+  ]
+}
