@@ -1,0 +1,136 @@
+{
+  "job": "2026-12-21-buy-16-numbers.json",
+  "action": "buy-numbers",
+  "ranAt": "2026-12-21T19:05:53.017Z",
+  "ok": true,
+  "steps": [
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: buy 256 number",
+      "ok": true,
+      "result": {
+        "number": "+12568090342",
+        "locality": "Huntsville"
+      }
+    },
+    {
+      "name": "moldremediationmobile.com: buy 251 number",
+      "ok": true,
+      "result": {
+        "number": "+12513334176",
+        "locality": "Mobile"
+      }
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: buy 251 number",
+      "ok": true,
+      "result": {
+        "number": "+12512835454",
+        "locality": "Mobile"
+      }
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: buy 417 number",
+      "ok": true,
+      "result": {
+        "number": "+14179224806",
+        "locality": "Bronaugh"
+      }
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: buy 864 number",
+      "ok": true,
+      "result": {
+        "number": "+18644777151",
+        "locality": "Greenville"
+      }
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: buy 863 number",
+      "ok": true,
+      "result": {
+        "number": "+18632503043",
+        "locality": "Lakeland"
+      }
+    },
+    {
+      "name": "craneservicemidland.com: buy 432 number",
+      "ok": true,
+      "result": {
+        "number": "+14323150922",
+        "locality": "Midland"
+      }
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: buy 864 number",
+      "ok": true,
+      "result": {
+        "number": "+18644772458",
+        "locality": "Greenville"
+      }
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: buy 918 number",
+      "ok": true,
+      "result": {
+        "number": "+19183402797",
+        "locality": "Tulsa"
+      }
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: buy 423 number",
+      "ok": true,
+      "result": {
+        "number": "+14238746119",
+        "locality": "Chattanooga"
+      }
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: buy 865 number",
+      "ok": true,
+      "result": {
+        "number": "+18656068551",
+        "locality": "Knoxville"
+      }
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: buy 256 number",
+      "ok": true,
+      "result": {
+        "number": "+12565839692",
+        "locality": "Huntsville"
+      }
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: buy 864 number",
+      "ok": true,
+      "result": {
+        "number": "+18644774415",
+        "locality": "Greenville"
+      }
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: buy 865 number",
+      "ok": true,
+      "result": {
+        "number": "+18653483641",
+        "locality": "Knoxville"
+      }
+    },
+    {
+      "name": "septicpumpingboiseid.com: buy 208 number",
+      "ok": true,
+      "result": {
+        "number": "+12087285360",
+        "locality": "Boise"
+      }
+    },
+    {
+      "name": "sewerlinerepairboise.com: buy 208 number",
+      "ok": true,
+      "result": {
+        "number": "+12083303053",
+        "locality": "Boise"
+      }
+    }
+  ]
+}
