@@ -1,0 +1,19 @@
+{
+  "action": "deploy-sites",
+  "netlifyAccount": "matthew-woodring",
+  "analytics": false,
+  "sites": [
+    "crawl-space-repair-greenville-sc",
+    "septic-pumping-lakeland-fl",
+    "crane-service-midland-tx",
+    "mobile-home-movers-greenville-sc",
+    "foundation-repair-tulsa-ok",
+    "crawl-space-repair-chattanooga-tn",
+    "crawl-space-repair-knoxville-tn",
+    "foundation-repair-huntsville-al",
+    "septic-pumping-greenville-sc",
+    "sewer-line-repair-knoxville-tn",
+    "septic-pumping-boise-id",
+    "sewer-line-repair-boise-id"
+  ]
+}
