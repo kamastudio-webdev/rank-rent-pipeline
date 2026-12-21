@@ -1,0 +1,11 @@
+{
+  "action": "buy-numbers",
+  "approved": true,
+  "approvedBy": "Matthew, project chat 'do 2 more' and 'no approval needed', 2026-12-21 17:34 and 17:40 UTC",
+  "maxMonthlyUsd": 2.30,
+  "hubUrl": "https://rr-hub.matthewwoodring129.workers.dev",
+  "numbers": [
+    { "site": "wellpumprepairocalafl.com", "areaCode": 352, "city": "Ocala", "state": "FL" },
+    { "site": "stormshelterstulsa.com", "areaCode": 918, "city": "Tulsa", "state": "OK" }
+  ]
+}

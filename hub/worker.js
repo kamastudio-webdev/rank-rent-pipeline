@@ -8,6 +8,8 @@
 const SITES = {
   'pensacolahurricaneshutters.com': { brand: 'Pensacola Hurricane Shutters', service: 'hurricane shutters' },
   'foundationrepairmobileal.com': { brand: 'Foundation Repair Mobile AL', service: 'foundation repair' },
+  'wellpumprepairocalafl.com': { brand: 'Well Pump Repair Ocala', service: 'well pump repair' },
+  'stormshelterstulsa.com': { brand: 'Storm Shelters Tulsa', service: 'storm shelters' },
 };
 
 const xml = (s) => new Response(s, { headers: { 'Content-Type': 'text/xml' } });
