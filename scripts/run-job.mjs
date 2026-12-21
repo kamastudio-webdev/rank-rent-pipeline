@@ -37,6 +37,7 @@ const handlers = {
 
       steps.push(await step(`${d}: analytics`, async () => {
         if (s.analyticsToken) return true;
+        if (job.analytics === false) return 'skipped: Web Analytics allows 10 sites per account';
         const a = await cf.ensureAnalytics(d);
         if (a.site_token && s.analyticsToken !== a.site_token) {
           s.analyticsToken = a.site_token;

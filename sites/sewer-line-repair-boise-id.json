@@ -1,0 +1,175 @@
+{
+  "slug": "sewer-line-repair-boise-id",
+  "domain": "sewerlinerepairboise.com",
+  "brand": "Sewer Line Repair Boise",
+  "niche": "Sewer Line Repair",
+  "city": "Boise",
+  "state": "ID",
+  "phone": "",
+  "phoneDisplay": "",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG7AuGFEbXerfRbF",
+  "disclosure": "We connect you with independent local plumbers.",
+  "theme": "brick",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d",
+      "alt": "Plumber at work in a utility room",
+      "photographer": "Timur Shakerzianov",
+      "photographerUrl": "https://unsplash.com/@shaker_jpg"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1794508403024-a74f015761e5",
+      "alt": "Bright blue house with a red roof",
+      "photographer": "Oscar Madison",
+      "photographerUrl": "https://unsplash.com/@osclee"
+    }
+  },
+  "seo": {
+    "homeTitle": "Sewer Line Repair in Boise, ID | Inspection, Repair and Replacement",
+    "homeDescription": "Sewer line camera inspection, repair and trenchless replacement for Boise homes. Get a quote from a licensed local plumber."
+  },
+  "hero": {
+    "headline": "Sewer line problems in Boise? Find out what's wrong first",
+    "sub": "Tell us what's happening, from slow drains to backups, and a licensed local plumber will call back to inspect and quote the fix."
+  },
+  "intro": [
+    "The sewer line that runs from your house to the city main belongs to the homeowner. When it cracks, sags or fills with tree roots, the first signs are slow drains, gurgling toilets and backups in the lowest drain in the house.",
+    "A camera inspection shows exactly where the problem is and what it is, so you only pay for the repair you need. Many lines can be repaired or replaced with trenchless methods instead of digging up the whole yard.",
+    "This site helps Boise-area homeowners understand sewer line problems, the repair options and typical costs, and reach a licensed plumber."
+  ],
+  "services": [
+    {
+      "slug": "sewer-camera-inspection",
+      "name": "Sewer Camera Inspection",
+      "summary": "A video inspection of the line to find roots, cracks, sags and breaks.",
+      "body": [
+        "A plumber runs a camera down the line through a cleanout and records what it finds, with a locator to mark where problems are.",
+        "Ask for the video. It's useful for comparing quotes and for insurance or a home sale."
+      ]
+    },
+    {
+      "slug": "sewer-line-repair",
+      "name": "Sewer Line Repair",
+      "summary": "Spot repairs of broken or sagging sections.",
+      "body": [
+        "If damage is limited to one section, a spot repair can replace just that part of the pipe.",
+        "The camera inspection shows whether a spot repair will last or whether the line is failing throughout."
+      ]
+    },
+    {
+      "slug": "trenchless-sewer-replacement",
+      "name": "Trenchless Replacement",
+      "summary": "Pipe bursting and lining with little digging.",
+      "body": [
+        "Pipe bursting pulls a new pipe through the old one, breaking it outward. Lining cures a new pipe inside the old one.",
+        "Both mean far less digging than a traditional replacement, which protects driveways, landscaping and trees."
+      ]
+    },
+    {
+      "slug": "root-removal-and-jetting",
+      "name": "Root Removal and Hydro Jetting",
+      "summary": "Clearing roots and buildup with cutters and high-pressure water.",
+      "body": [
+        "Roots and grease are the most common causes of blockages. Cutting or jetting clears the line.",
+        "If roots keep coming back, the joint or crack letting them in may need repair."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The plumbers we work with serve Boise and nearby communities across Ada and Canyon counties in the Treasure Valley. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Boise",
+      "Meridian",
+      "Nampa",
+      "Eagle",
+      "Kuna",
+      "Star",
+      "Caldwell",
+      "Garden City",
+      "Middleton",
+      "Emmett",
+      "Mountain Home",
+      "Hidden Springs"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Cold winters",
+      "body": "Ground freezes in winter, so septic and sewer work is easier to schedule in spring through fall, and emergency work in winter can cost more."
+    },
+    {
+      "title": "Rapid growth",
+      "body": "The Treasure Valley is one of the fastest-growing areas in the country, mixing brand-new systems with decades-old ones."
+    },
+    {
+      "title": "Older lines",
+      "body": "Homes in the North End and East End often have older clay or cast-iron sewer laterals."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for sewer line repair depend on the size of the job, access and what the licensed plumber finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Camera inspection",
+        "range": "$150 to $500"
+      },
+      {
+        "item": "Root cutting or hydro jetting",
+        "range": "$300 to $800"
+      },
+      {
+        "item": "Spot repair",
+        "range": "$1,500 to $4,500"
+      },
+      {
+        "item": "Trenchless lining or bursting (per foot)",
+        "range": "$80 to $250"
+      },
+      {
+        "item": "Full traditional replacement",
+        "range": "$4,000 to $15,000+"
+      },
+      {
+        "item": "City permits and tap work",
+        "range": "Varies"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Boise can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "How do I know my sewer line is the problem?",
+      "a": "Several drains backing up at once, a toilet that gurgles when the washer drains, or sewage coming up in a basement floor drain all point to the main line."
+    },
+    {
+      "q": "Is the sewer line my responsibility?",
+      "a": "In most cities the line from the house to the city main or property line is the homeowner's. Your plumber or the city can confirm where your part ends."
+    },
+    {
+      "q": "What is trenchless repair?",
+      "a": "Methods like pipe bursting or lining that replace or reline the pipe through small access holes instead of a long trench."
+    },
+    {
+      "q": "Does homeowners insurance cover sewer lines?",
+      "a": "Usually not for wear, roots or age. Some insurers sell a separate service line endorsement."
+    },
+    {
+      "q": "How long does a repair take?",
+      "a": "Spot repairs and trenchless jobs often take one day. Full replacements can take longer."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Asking for a quote through this site is free. A camera inspection may carry a fee that some plumbers credit toward the repair."
+    }
+  ],
+  "about": [
+    "Sewer Line Repair Boise is a small local referral service for Boise-area homeowners and businesses. We built this site to explain sewer line repair options and costs in plain language and make it easy to reach a local licensed plumber.",
+    "We are not a contractor. When you call or send the form, your request goes to an independent licensed plumber who serves your area. They give you the quote, do the work and stand behind it."
+  ]
+}

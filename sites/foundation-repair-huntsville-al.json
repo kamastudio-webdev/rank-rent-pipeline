@@ -1,0 +1,175 @@
+{
+  "slug": "foundation-repair-huntsville-al",
+  "domain": "foundationrepairhuntsvillealabama.com",
+  "brand": "Foundation Repair Huntsville",
+  "niche": "Foundation Repair",
+  "city": "Huntsville",
+  "state": "AL",
+  "phone": "",
+  "phoneDisplay": "",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG7AuGFEbXerfRbF",
+  "disclosure": "We connect you with independent local foundation contractors.",
+  "theme": "coastal",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1773427657182-4776c4f5b363",
+      "alt": "Brick country home with a manicured lawn",
+      "photographer": "Roger Starnes Sr",
+      "photographerUrl": "https://unsplash.com/@rstar50"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1610079732288-72a77bd816c9",
+      "alt": "Concrete foundation of a house under construction",
+      "photographer": "Scott Blake",
+      "photographerUrl": "https://unsplash.com/@sunburned_surveyor"
+    }
+  },
+  "seo": {
+    "homeTitle": "Foundation Repair in Huntsville, AL | Free Inspections and Quotes",
+    "homeDescription": "Slab and pier-and-beam foundation repair for Huntsville-area homes: piering, leveling, crack repair and drainage. Get a free inspection."
+  },
+  "hero": {
+    "headline": "Foundation repair for Huntsville homes, slab or pier-and-beam",
+    "sub": "Sticking doors, cracked brick, sloping floors? Tell us what you're seeing and a local foundation contractor will inspect and quote."
+  },
+  "intro": [
+    "Clay soils swell when they're wet and shrink when they dry out. That seasonal movement is behind many cracked walls, sticking doors and sloping floors in the Huntsville area.",
+    "Most foundation problems are fixable. The key is finding out how much the house has moved, why, and whether it's still moving.",
+    "This site helps Huntsville-area homeowners understand the warning signs, the repair methods and typical costs, and reach a local foundation contractor."
+  ],
+  "services": [
+    {
+      "slug": "slab-foundation-repair",
+      "name": "Slab Foundation Repair",
+      "summary": "Stabilizing and lifting slab homes with steel push piers or helical piers.",
+      "body": [
+        "Piers are driven down to firmer soil or bedrock and the house is lifted back toward level.",
+        "The number of piers depends on how much of the house has settled."
+      ]
+    },
+    {
+      "slug": "pier-and-beam-repair",
+      "name": "Pier and Beam Repair",
+      "summary": "Shimming, replacing piers and beams, and leveling raised floors.",
+      "body": [
+        "Older homes on piers can develop bouncy or sloping floors as supports settle or wood deteriorates.",
+        "Repairs range from re-shimming to replacing piers, beams or joists."
+      ]
+    },
+    {
+      "slug": "foundation-crack-repair",
+      "name": "Foundation Crack Repair",
+      "summary": "Sealing and stabilizing cracks in slabs and foundation walls.",
+      "body": [
+        "Hairline cracks are often cosmetic. Wider or growing cracks can signal movement.",
+        "A contractor can tell you whether a crack just needs sealing or points to a bigger problem."
+      ]
+    },
+    {
+      "slug": "drainage-correction",
+      "name": "Drainage Correction",
+      "summary": "Gutters, grading and drains that keep water away from the foundation.",
+      "body": [
+        "Water management is the cheapest foundation protection there is.",
+        "Many contractors pair repairs with drainage fixes so the problem doesn't come back."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The foundation contractors we work with serve Huntsville and nearby communities across Madison County and nearby parts of Limestone and Morgan counties. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Huntsville",
+      "Madison",
+      "Harvest",
+      "Meridianville",
+      "Hazel Green",
+      "New Market",
+      "Owens Cross Roads",
+      "Gurley",
+      "Athens",
+      "Decatur",
+      "Toney",
+      "Brownsboro"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Humid summers",
+      "body": "Warm, humid air under a vented crawl space condenses on cool surfaces, which leads to damp insulation, wood rot and musty smells."
+    },
+    {
+      "title": "Red clay",
+      "body": "North Alabama's clay soils expand and shrink with moisture, which can move foundations over time."
+    },
+    {
+      "title": "Fast growth",
+      "body": "Huntsville is one of the fastest-growing cities in Alabama, so you will find both older crawl-space homes and new slab construction."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for foundation repair depend on the size of the job, access and what the foundation contractor finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Inspection",
+        "range": "Often free"
+      },
+      {
+        "item": "Crack sealing",
+        "range": "$250 to $800"
+      },
+      {
+        "item": "Per pier (push or helical)",
+        "range": "$1,000 to $3,000"
+      },
+      {
+        "item": "Typical slab repair",
+        "range": "$4,000 to $12,000"
+      },
+      {
+        "item": "Pier and beam leveling",
+        "range": "$2,000 to $8,000"
+      },
+      {
+        "item": "Drainage correction",
+        "range": "$1,000 to $5,000"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Huntsville can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "How do I know if my foundation needs repair?",
+      "a": "Sticking doors and windows, stair-step cracks in brick, cracks over door frames, sloping floors and gaps at walls or ceilings are the usual signs."
+    },
+    {
+      "q": "Are cracks always a problem?",
+      "a": "No. Small hairline cracks are common. Cracks that are wide, uneven or growing deserve an inspection."
+    },
+    {
+      "q": "How long does repair take?",
+      "a": "Most slab repairs take one to three days."
+    },
+    {
+      "q": "Is there a warranty?",
+      "a": "Many contractors offer transferable warranties on piers. Ask what's covered and for how long."
+    },
+    {
+      "q": "Do I need an engineer?",
+      "a": "For larger repairs or a home sale, an independent structural engineer's report can help."
+    },
+    {
+      "q": "Is the inspection free?",
+      "a": "Many local contractors offer free inspections. They'll tell you before they come."
+    }
+  ],
+  "about": [
+    "Foundation Repair Huntsville is a small local referral service for Huntsville-area homeowners and businesses. We built this site to explain foundation repair options and costs in plain language and make it easy to reach a local foundation contractor.",
+    "We are not a contractor. When you call or send the form, your request goes to an independent foundation contractor who serves your area. They give you the quote, do the work and stand behind it."
+  ]
+}

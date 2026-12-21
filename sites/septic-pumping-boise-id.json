@@ -1,0 +1,175 @@
+{
+  "slug": "septic-pumping-boise-id",
+  "domain": "septicpumpingboiseid.com",
+  "brand": "Septic Pumping Boise",
+  "niche": "Septic Pumping",
+  "city": "Boise",
+  "state": "ID",
+  "phone": "",
+  "phoneDisplay": "",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG7AuGFEbXerfRbF",
+  "disclosure": "We connect you with independent local septic companies.",
+  "theme": "meadow",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1781797221329-c3d083ab6d99",
+      "alt": "Modern grey house with a green lawn",
+      "photographer": "Roger Starnes Sr",
+      "photographerUrl": "https://unsplash.com/@rstar50"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1586828909860-faf5ed195143",
+      "alt": "Tank truck parked on a rural road",
+      "photographer": "Yassine Khalfalli",
+      "photographerUrl": "https://unsplash.com/@yassine_khalfalli"
+    }
+  },
+  "seo": {
+    "homeTitle": "Septic Pumping in Boise, ID | Pumping and Repair",
+    "homeDescription": "Septic tank pumping, inspections and repair for Boise homes. Get a fast quote from a local licensed septic company."
+  },
+  "hero": {
+    "headline": "Septic tank pumping in Boise, before it becomes a backup",
+    "sub": "Tell us when your tank was last pumped and what's going on, and a local septic company will call you back with a price and a time."
+  },
+  "intro": [
+    "Homes outside city sewer service in the Boise area rely on a septic tank and drain field. Solids build up in the tank over time, and if it isn't pumped they can clog the drain field, which is far more expensive to fix.",
+    "Most households need pumping every three to five years, sooner with a big family, a small tank or a garbage disposal. Slow drains, gurgling pipes, odors or soggy ground over the drain field are signs it's overdue.",
+    "This site helps Boise-area homeowners understand septic maintenance, what pumping and repairs usually cost and how to reach a local septic company."
+  ],
+  "services": [
+    {
+      "slug": "septic-tank-pumping",
+      "name": "Septic Tank Pumping",
+      "summary": "Pumping out sludge and scum, checking baffles and noting the tank's condition.",
+      "body": [
+        "A pumping visit removes the solids that build up in the tank. A good technician also checks the inlet and outlet baffles and lets you know if anything looks wrong.",
+        "Keep the receipt; it helps track when the next pumping is due and is useful when selling the house."
+      ]
+    },
+    {
+      "slug": "septic-inspection",
+      "name": "Septic Inspections",
+      "summary": "Real estate and routine inspections of the tank, baffles and drain field.",
+      "body": [
+        "Buying or selling a home on septic? An inspection checks the tank, the components and signs of drain field trouble.",
+        "Routine inspections every few years catch small problems before they turn into a failed system."
+      ]
+    },
+    {
+      "slug": "septic-repair",
+      "name": "Septic Repair",
+      "summary": "Baffles, lids, pipes, pumps and alarms on the systems that have them.",
+      "body": [
+        "Many septic problems are fixable without replacing the system: broken baffles, cracked lids, crushed pipes or a failed effluent pump.",
+        "Repairs to the system may need a permit; your contractor will know the local rules."
+      ]
+    },
+    {
+      "slug": "drain-field-repair",
+      "name": "Drain Field Repair",
+      "summary": "Diagnosing and repairing failing drain fields and leach lines.",
+      "body": [
+        "Soggy ground, bright green grass strips or sewage odors outside can mean the drain field is failing.",
+        "Options range from jetting lines to adding or replacing field lines. A site evaluation comes first."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The septic companies we work with serve Boise and nearby communities across Ada and Canyon counties in the Treasure Valley. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Boise",
+      "Meridian",
+      "Nampa",
+      "Eagle",
+      "Kuna",
+      "Star",
+      "Caldwell",
+      "Garden City",
+      "Middleton",
+      "Emmett",
+      "Mountain Home",
+      "Hidden Springs"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Cold winters",
+      "body": "Ground freezes in winter, so septic and sewer work is easier to schedule in spring through fall, and emergency work in winter can cost more."
+    },
+    {
+      "title": "Rapid growth",
+      "body": "The Treasure Valley is one of the fastest-growing areas in the country, mixing brand-new systems with decades-old ones."
+    },
+    {
+      "title": "Older lines",
+      "body": "Homes in the North End and East End often have older clay or cast-iron sewer laterals."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for septic pumping depend on the size of the job, access and what the septic company finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Routine pumping (1,000 gallon tank)",
+        "range": "$300 to $600"
+      },
+      {
+        "item": "Septic inspection",
+        "range": "$200 to $600"
+      },
+      {
+        "item": "Baffle or lid repair",
+        "range": "$300 to $1,500"
+      },
+      {
+        "item": "Effluent pump replacement",
+        "range": "$800 to $2,000"
+      },
+      {
+        "item": "Drain field repair",
+        "range": "$2,500 to $10,000"
+      },
+      {
+        "item": "Emergency or after-hours service",
+        "range": "Higher; ask first"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Boise can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "How often should I pump my septic tank?",
+      "a": "Every three to five years for most households. Larger families, smaller tanks or heavy disposal use may need it more often."
+    },
+    {
+      "q": "What are signs my tank is full?",
+      "a": "Slow drains throughout the house, gurgling pipes, sewage odors, or wet, soggy spots over the tank or drain field."
+    },
+    {
+      "q": "Can I use additives instead of pumping?",
+      "a": "Additives don't replace pumping. Solids still build up and have to be removed."
+    },
+    {
+      "q": "How long does pumping take?",
+      "a": "Usually under an hour once the lid is uncovered."
+    },
+    {
+      "q": "Do I need to be home?",
+      "a": "Not always, as long as the technician can reach the tank lid. They'll let you know."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Asking for a price through this site is free."
+    }
+  ],
+  "about": [
+    "Septic Pumping Boise is a small local referral service for Boise-area homeowners and businesses. We built this site to explain septic pumping options and costs in plain language and make it easy to reach a local septic company.",
+    "We are not a contractor. When you call or send the form, your request goes to an independent septic company who serves your area. They give you the quote, do the work and stand behind it."
+  ]
+}

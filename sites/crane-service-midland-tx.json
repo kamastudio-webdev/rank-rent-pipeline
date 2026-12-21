@@ -1,0 +1,175 @@
+{
+  "slug": "crane-service-midland-tx",
+  "domain": "craneservicemidland.com",
+  "brand": "Crane Service Midland",
+  "niche": "Crane Service",
+  "city": "Midland",
+  "state": "TX",
+  "phone": "",
+  "phoneDisplay": "",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG7AuGFEbXerfRbF",
+  "disclosure": "We connect you with independent local crane companies.",
+  "theme": "prairie",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1586458995526-09ce6839babe",
+      "alt": "Yellow mobile crane in open desert country",
+      "photographer": "Ade Adebowale",
+      "photographerUrl": "https://unsplash.com/@adebowax"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1553048686-e3d0396506b9",
+      "alt": "Crane boom against a clear sky",
+      "photographer": "Dirk Jutzas",
+      "photographerUrl": "https://unsplash.com/@dirk_0815"
+    }
+  },
+  "seo": {
+    "homeTitle": "Crane Service in Midland, TX | Crane Rental and Lifting",
+    "homeDescription": "Crane rental and lifting services in Midland and the Permian Basin: operated cranes, rig and tank sets, equipment moves and construction lifts. Request a quote."
+  },
+  "hero": {
+    "headline": "Crane service in Midland, operated and ready to lift",
+    "sub": "Tell us what you need lifted, where and when, and a local crane company will call back with equipment options and a price."
+  },
+  "intro": [
+    "From oilfield equipment and tank sets to HVAC units, steel and trusses, heavy lifts around Midland need the right crane and an operator who knows the job.",
+    "Operated crane rental, sometimes called a wet rental, includes the crane, a certified operator and usually rigging. The right size depends on the load, the reach and site conditions.",
+    "This site helps contractors, operators and businesses in the Midland area describe their lift and reach a local crane company quickly."
+  ],
+  "services": [
+    {
+      "slug": "operated-crane-rental",
+      "name": "Operated Crane Rental",
+      "summary": "Crane, certified operator and rigging by the hour or by the job.",
+      "body": [
+        "Most lifts are booked as operated rentals so the crane company handles the machine, the operator and the lift.",
+        "Hourly minimums and travel time are common, especially for job sites far from town."
+      ]
+    },
+    {
+      "slug": "oilfield-lifts",
+      "name": "Oilfield and Tank Sets",
+      "summary": "Tank sets, equipment changes, pumping units and pipe handling on lease sites.",
+      "body": [
+        "Permian Basin work is a big part of local crane demand: setting tanks, separators and other equipment on lease sites.",
+        "Tell the company the weights, distances and site access so they bring the right machine."
+      ]
+    },
+    {
+      "slug": "construction-lifts",
+      "name": "Construction Lifts",
+      "summary": "Steel, trusses, precast, rooftop HVAC and materials on commercial and residential jobs.",
+      "body": [
+        "Construction lifts need planning: load weights, radius, ground conditions and power lines all matter.",
+        "A lift plan is often required for critical or complex picks."
+      ]
+    },
+    {
+      "slug": "rigging-and-machinery-moving",
+      "name": "Rigging and Machinery Moving",
+      "summary": "Rigging, setting and moving machinery and heavy equipment.",
+      "body": [
+        "Some jobs need more than a crane: rigging crews, forklifts or trucks to move equipment into place.",
+        "Many crane companies offer these together so one crew handles the move."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The crane companies we work with serve Midland and nearby communities across Midland and Ector counties and the wider Permian Basin. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Midland",
+      "Odessa",
+      "Big Spring",
+      "Andrews",
+      "Stanton",
+      "Monahans",
+      "Kermit",
+      "Crane",
+      "Pecos",
+      "Greenwood",
+      "Gardendale",
+      "Notrees"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Oilfield work",
+      "body": "Rig moves, tank sets, equipment swaps and pipe handling keep cranes busy across the basin."
+    },
+    {
+      "title": "Wind",
+      "body": "West Texas wind is a real factor in crane work. Crews watch forecasts closely and may reschedule lifts on high-wind days."
+    },
+    {
+      "title": "Long distances",
+      "body": "Jobs can be an hour or more from town, so travel time and mobilization often show up on the quote."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for crane service depend on the size of the job, access and what the crane company finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Small crane, operated (per hour)",
+        "range": "$150 to $250"
+      },
+      {
+        "item": "Mid-size crane, operated (per hour)",
+        "range": "$250 to $500"
+      },
+      {
+        "item": "Large crane, operated (per hour)",
+        "range": "$500 and up"
+      },
+      {
+        "item": "Typical minimum",
+        "range": "2 to 4 hours plus travel"
+      },
+      {
+        "item": "Rigging crew",
+        "range": "Often extra per person, per hour"
+      },
+      {
+        "item": "Lift plan or engineering",
+        "range": "Quoted per job"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Midland can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "What size crane do I need?",
+      "a": "It depends on the heaviest load, how far it has to reach and the setup space. Give the company weights and distances and they'll recommend a machine."
+    },
+    {
+      "q": "Is an operator included?",
+      "a": "Operated rentals include a certified operator. Bare rentals without an operator are less common and require your own certified operator."
+    },
+    {
+      "q": "How far ahead should I book?",
+      "a": "A few days is typical, but many companies can handle urgent lifts when a crane is available."
+    },
+    {
+      "q": "Do you work on lease sites?",
+      "a": "Many local crane companies regularly work oilfield locations. Mention any site safety requirements when you call."
+    },
+    {
+      "q": "What about wind?",
+      "a": "High winds can stop a lift for safety. The operator makes the final call on the day."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Asking for a quote through this site is free."
+    }
+  ],
+  "about": [
+    "Crane Service Midland is a small local referral service for Midland-area homeowners and businesses. We built this site to explain crane service options and costs in plain language and make it easy to reach a local crane company.",
+    "We are not a contractor. When you call or send the form, your request goes to an independent crane company who serves your area. They give you the quote, do the work and stand behind it."
+  ]
+}

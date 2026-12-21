@@ -3,13 +3,29 @@
 //   POST /voice?site=<domain>      Twilio voice webhook -> greeting + record voicemail
 //   POST /recording?site=<domain>  Twilio recording callback -> store lead, email it
 //   POST /lead                     site quote form -> Turnstile check, store lead, email it
-// Bindings: DB (D1 rr-leads), TURNSTILE_SECRET (secret), optional MAILER (send_email) + LEAD_FROM/LEAD_TO vars.
+// Bindings: DB (D1 rr-leads), TURNSTILE_SECRET + TURNSTILE_SECRET_2 (secrets, one per Turnstile widget), optional MAILER (send_email) + LEAD_FROM/LEAD_TO vars.
 
 const SITES = {
   'pensacolahurricaneshutters.com': { brand: 'Pensacola Hurricane Shutters', service: 'hurricane shutters' },
   'foundationrepairmobileal.com': { brand: 'Foundation Repair Mobile AL', service: 'foundation repair' },
   'wellpumprepairocalafl.com': { brand: 'Well Pump Repair Ocala', service: 'well pump repair' },
   'stormshelterstulsa.com': { brand: 'Storm Shelters Tulsa', service: 'storm shelters' },
+  'crawlspaceencapsulationhuntsvilleal.com': { brand: 'Crawl Space Encapsulation Huntsville', service: 'crawl space encapsulation' },
+  'moldremediationmobile.com': { brand: 'Mold Remediation Mobile', service: 'mold remediation' },
+  'hurricaneshuttersmobileal.com': { brand: 'Hurricane Shutters Mobile', service: 'hurricane shutters' },
+  'stormsheltersspringfieldmo.com': { brand: 'Storm Shelters Springfield', service: 'storm shelters' },
+  'crawlspacerepairgreenvillesc.com': { brand: 'Crawl Space Encapsulation Greenville', service: 'crawl space encapsulation' },
+  'septicpumpinglakelandflorida.com': { brand: 'Septic Pumping Lakeland', service: 'septic pumping' },
+  'craneservicemidland.com': { brand: 'Crane Service Midland', service: 'crane service' },
+  'mobilehomemoversgreenvillesc.com': { brand: 'Mobile Home Movers Greenville', service: 'mobile home movers' },
+  'foundationrepairtulsaoklahoma.com': { brand: 'Foundation Repair Tulsa', service: 'foundation repair' },
+  'crawlspacerepairchattanooga.com': { brand: 'Crawl Space Encapsulation Chattanooga', service: 'crawl space encapsulation' },
+  'crawlspacerepairknoxville.com': { brand: 'Crawl Space Encapsulation Knoxville', service: 'crawl space encapsulation' },
+  'foundationrepairhuntsvillealabama.com': { brand: 'Foundation Repair Huntsville', service: 'foundation repair' },
+  'septicpumpinggreenvillesouthcarolina.com': { brand: 'Septic Pumping Greenville', service: 'septic pumping' },
+  'sewerlinerepairknoxville.com': { brand: 'Sewer Line Repair Knoxville', service: 'sewer line repair' },
+  'septicpumpingboiseid.com': { brand: 'Septic Pumping Boise', service: 'septic pumping' },
+  'sewerlinerepairboise.com': { brand: 'Sewer Line Repair Boise', service: 'sewer line repair' },
 };
 
 const xml = (s) => new Response(s, { headers: { 'Content-Type': 'text/xml' } });
@@ -72,10 +88,15 @@ export default {
       const back = `https://${s}/thanks/`;
       if (f.get('website')) return Response.redirect(back, 303); // honeypot: bots fill hidden field
       const tok = f.get('cf-turnstile-response');
-      const v = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
-        method: 'POST',
-        body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: tok || '', remoteip: request.headers.get('CF-Connecting-IP') || '' }),
-      }).then((x) => x.json());
+      // Turnstile allows 10 hostnames per widget, so sites are split across widgets; try each widget's secret.
+      let v = { success: false };
+      for (const secret of [env.TURNSTILE_SECRET, env.TURNSTILE_SECRET_2, env.TURNSTILE_SECRET_3].filter(Boolean)) {
+        v = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+          method: 'POST',
+          body: new URLSearchParams({ secret, response: tok || '', remoteip: request.headers.get('CF-Connecting-IP') || '' }),
+        }).then((x) => x.json());
+        if (v.success) break;
+      }
       if (!v.success) return new Response('Please go back and complete the check before sending.', { status: 400 });
       const lead = ['name', 'phone', 'email', 'service', 'details'].map((k) => String(f.get(k) || '').slice(0, 2000));
       const r = await env.DB.prepare('INSERT INTO leads (kind, site, name, phone, email, service, details) VALUES (?,?,?,?,?,?,?) RETURNING id')

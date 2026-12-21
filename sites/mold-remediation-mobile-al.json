@@ -1,0 +1,176 @@
+{
+  "slug": "mold-remediation-mobile-al",
+  "domain": "moldremediationmobile.com",
+  "brand": "Mold Remediation Mobile",
+  "niche": "Mold Remediation",
+  "city": "Mobile",
+  "state": "AL",
+  "phone": "",
+  "phoneDisplay": "",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG6zOtGSQYUSQJO2",
+  "disclosure": "We connect you with independent local mold remediation companies.",
+  "theme": "coastal",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1708895140733-8873a8b8ee0f",
+      "alt": "Mold growing on a white wall",
+      "photographer": "Hydra 4x",
+      "photographerUrl": "https://unsplash.com/@hydra4x"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1794508403024-a74f015761e5",
+      "alt": "Bright blue house with a red roof",
+      "photographer": "Oscar Madison",
+      "photographerUrl": "https://unsplash.com/@osclee"
+    }
+  },
+  "seo": {
+    "homeTitle": "Mold Remediation in Mobile, AL | Inspections and Removal",
+    "homeDescription": "Mold inspection and remediation for Mobile homes after leaks, storms and humidity. Get a quote from a local mold remediation company."
+  },
+  "hero": {
+    "headline": "Mold in your Mobile home? Get it found and removed properly",
+    "sub": "Tell us where you're seeing or smelling mold and a local remediation company will assess it and give you a plan and a price."
+  },
+  "intro": [
+    "Mold needs moisture, and Mobile has plenty of it. A slow roof leak, a sweating AC line, a flooded room after a storm or just months of high humidity can give it a place to grow inside walls, attics and under floors.",
+    "Small spots can be cleaned by the homeowner. Larger growth, or mold that keeps coming back, usually means a hidden water source and needs containment, removal of damaged materials and drying.",
+    "This site helps Mobile-area homeowners understand when to call a professional, what remediation involves and what it usually costs."
+  ],
+  "services": [
+    {
+      "slug": "mold-inspection",
+      "name": "Mold Inspection",
+      "summary": "Finding where mold is growing and, more importantly, where the moisture is coming from.",
+      "body": [
+        "A good inspection looks for the water source using moisture meters and sometimes thermal cameras, not just the visible spots.",
+        "Testing is useful in some cases, but the fix is the same: stop the moisture and remove the growth."
+      ]
+    },
+    {
+      "slug": "mold-removal",
+      "name": "Mold Removal and Remediation",
+      "summary": "Containment, removal of affected materials, cleaning and drying.",
+      "body": [
+        "Professional remediation sets up containment so spores don't spread, removes moldy drywall or insulation, cleans framing and dries the area.",
+        "Following EPA guidance, areas larger than about 10 square feet are usually best handled by professionals."
+      ]
+    },
+    {
+      "slug": "water-damage-drying",
+      "name": "Water Damage and Drying",
+      "summary": "Drying out walls, floors and cavities after leaks or storm water to stop mold before it starts.",
+      "body": [
+        "Mold can start within 24 to 48 hours of water damage. Fast drying with dehumidifiers and air movers is the best prevention.",
+        "Many remediation companies also handle the water damage side after storms and plumbing leaks."
+      ]
+    },
+    {
+      "slug": "attic-and-crawl-space-mold",
+      "name": "Attic and Crawl Space Mold",
+      "summary": "Treating mold on roof decking, joists and subfloors, plus fixing ventilation.",
+      "body": [
+        "Attic mold often comes from bathroom fans venting into the attic or poor ventilation. Crawl space mold comes from ground moisture and humid outside air.",
+        "Remediation should include fixing the cause so the growth doesn't return."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The mold remediation companies we work with serve Mobile and nearby communities across Mobile County and the Eastern Shore of Baldwin County. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Mobile",
+      "Prichard",
+      "Saraland",
+      "Satsuma",
+      "Semmes",
+      "Theodore",
+      "Tillmans Corner",
+      "Grand Bay",
+      "Dauphin Island",
+      "Daphne",
+      "Spanish Fort",
+      "Fairhope"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Rain and humidity",
+      "body": "Heavy rain and long humid stretches mean moisture problems show up fast in Mobile homes, especially after a storm or a roof or plumbing leak."
+    },
+    {
+      "title": "Hurricane season",
+      "body": "Hurricane season runs June 1 to November 30. Storm prep and storm damage both drive demand for local contractors during those months."
+    },
+    {
+      "title": "Older housing",
+      "body": "Midtown, Oakleigh and downtown have many older homes, which often need more care than newer builds."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for mold remediation depend on the size of the job, access and what the mold remediation company finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Mold inspection",
+        "range": "$300 to $700"
+      },
+      {
+        "item": "Small area remediation",
+        "range": "$500 to $1,500"
+      },
+      {
+        "item": "Typical room or wall cavity",
+        "range": "$1,500 to $4,000"
+      },
+      {
+        "item": "Attic or crawl space",
+        "range": "$2,000 to $7,000"
+      },
+      {
+        "item": "Whole-house or flood related",
+        "range": "$10,000 and up"
+      },
+      {
+        "item": "Rebuild after removal",
+        "range": "Quoted separately"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Mobile can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "Can I clean mold myself?",
+      "a": "Small patches on hard surfaces can usually be cleaned with detergent and water. Larger areas, mold inside walls or growth after flooding is best left to professionals."
+    },
+    {
+      "q": "Is black mold dangerous?",
+      "a": "Any mold can cause problems for people with allergies, asthma or weakened immune systems. Color alone doesn't tell you how harmful it is; the amount and the moisture source matter more."
+    },
+    {
+      "q": "Does insurance cover mold?",
+      "a": "It depends on the cause and your policy. Mold from a sudden covered leak is more likely to be covered than mold from long-term humidity. Check with your insurer."
+    },
+    {
+      "q": "How long does remediation take?",
+      "a": "Most residential jobs take one to five days, plus drying time."
+    },
+    {
+      "q": "Will the mold come back?",
+      "a": "Not if the moisture source is fixed. That's why the inspection matters as much as the removal."
+    },
+    {
+      "q": "Is the assessment free?",
+      "a": "Some companies offer free visual assessments; testing usually costs extra. They'll tell you up front."
+    }
+  ],
+  "about": [
+    "Mold Remediation Mobile is a small local referral service for Mobile-area homeowners and businesses. We built this site to explain mold remediation options and costs in plain language and make it easy to reach a local mold remediation company.",
+    "We are not a contractor. When you call or send the form, your request goes to an independent mold remediation company who serves your area. They give you the quote, do the work and stand behind it."
+  ],
+  "analyticsToken": "1f06244b3e3244a790fc357674529344"
+}

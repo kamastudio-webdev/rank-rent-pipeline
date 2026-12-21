@@ -1,0 +1,176 @@
+{
+  "slug": "hurricane-shutters-mobile-al",
+  "domain": "hurricaneshuttersmobileal.com",
+  "brand": "Hurricane Shutters Mobile",
+  "niche": "Hurricane Shutters",
+  "city": "Mobile",
+  "state": "AL",
+  "phone": "",
+  "phoneDisplay": "",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG6zOtGSQYUSQJO2",
+  "disclosure": "We connect you with independent local shutter installers.",
+  "theme": "steel",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1791732774764-94b07d0842ee",
+      "alt": "Gulf Coast waterfront homes",
+      "photographer": "Marcus Lenk",
+      "photographerUrl": "https://unsplash.com/@marcuslenk"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1500740516770-92bd004b996e",
+      "alt": "Dark storm clouds building",
+      "photographer": "Anandu Vinod",
+      "photographerUrl": "https://unsplash.com/@anandu"
+    }
+  },
+  "seo": {
+    "homeTitle": "Hurricane Shutters in Mobile, AL | Free Quotes",
+    "homeDescription": "Accordion, roll-down and storm panel hurricane shutters for Mobile-area homes. Compare types and costs and get a free quote from a local installer."
+  },
+  "hero": {
+    "headline": "Hurricane shutters for Mobile homes, before the next storm",
+    "sub": "Tell us about your windows and doors and a local installer will measure, quote and handle the permit. Quotes are free."
+  },
+  "intro": [
+    "Hurricane season on the Gulf Coast runs from June 1 to November 30. Covering every window and door is one of the most effective ways to keep wind and rain out of the house during a storm.",
+    "Once a window or slider breaks, wind pressure inside the house pushes up on the roof from below. Shutters protect the openings, which protects the rest of the house.",
+    "This site helps Mobile-area homeowners compare shutter types, understand typical costs and get a quote from a local installer."
+  ],
+  "services": [
+    {
+      "slug": "accordion-shutters",
+      "name": "Accordion Shutters",
+      "summary": "Fold-out aluminum shutters that stay mounted beside each opening and close in minutes.",
+      "body": [
+        "Accordion shutters are permanently installed and slide closed along a track. One person can close the whole house quickly.",
+        "They're a popular middle ground between storm panels and motorized roll-downs."
+      ]
+    },
+    {
+      "slug": "roll-down-shutters",
+      "name": "Roll-Down Shutters",
+      "summary": "Motorized or manual shutters that roll down from a box above the window.",
+      "body": [
+        "Roll-down shutters are the most convenient: press a button or turn a crank and the opening is covered.",
+        "They cost more but are easy to use, which means they actually get used before a storm."
+      ]
+    },
+    {
+      "slug": "storm-panels",
+      "name": "Storm Panels",
+      "summary": "Removable aluminum or polycarbonate panels that bolt over openings before a storm.",
+      "body": [
+        "Storm panels are the most affordable option. They're stored when not in use and put up before a storm.",
+        "The trade-off is time and storage. Clear polycarbonate panels let light in while they're up."
+      ]
+    },
+    {
+      "slug": "bahama-and-colonial-shutters",
+      "name": "Bahama and Colonial Shutters",
+      "summary": "Decorative hinged shutters that close for storms.",
+      "body": [
+        "Bahama shutters prop out over the window for shade and close down for storms. Colonial shutters hinge closed from each side.",
+        "They add curb appeal while still protecting the opening when rated for storms."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The shutter installers we work with serve Mobile and nearby communities across Mobile County and the Eastern Shore of Baldwin County. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Mobile",
+      "Prichard",
+      "Saraland",
+      "Satsuma",
+      "Semmes",
+      "Theodore",
+      "Tillmans Corner",
+      "Grand Bay",
+      "Dauphin Island",
+      "Daphne",
+      "Spanish Fort",
+      "Fairhope"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Rain and humidity",
+      "body": "Heavy rain and long humid stretches mean moisture problems show up fast in Mobile homes, especially after a storm or a roof or plumbing leak."
+    },
+    {
+      "title": "Hurricane season",
+      "body": "Hurricane season runs June 1 to November 30. Storm prep and storm damage both drive demand for local contractors during those months."
+    },
+    {
+      "title": "Older housing",
+      "body": "Midtown, Oakleigh and downtown have many older homes, which often need more care than newer builds."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for hurricane shutters depend on the size of the job, access and what the shutter installer finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Storm panels (per opening)",
+        "range": "$150 to $500"
+      },
+      {
+        "item": "Accordion shutters (per opening)",
+        "range": "$500 to $1,500"
+      },
+      {
+        "item": "Bahama or colonial (per window)",
+        "range": "$400 to $1,200"
+      },
+      {
+        "item": "Roll-down shutters (per opening)",
+        "range": "$1,000 to $3,500"
+      },
+      {
+        "item": "Whole house, mixed types",
+        "range": "$5,000 to $20,000"
+      },
+      {
+        "item": "Permits",
+        "range": "Usually handled by the installer"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Mobile can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "Which shutter type is best?",
+      "a": "It depends on budget, how fast you need to close up, and who will put them up. Accordion and roll-down shutters are fastest; panels are cheapest."
+    },
+    {
+      "q": "Do I need a permit?",
+      "a": "Most permanent shutter installs need a building permit. Your installer should pull it."
+    },
+    {
+      "q": "Will shutters lower my insurance?",
+      "a": "Many insurers offer wind mitigation discounts for protected openings. A wind mitigation inspection documents what you have."
+    },
+    {
+      "q": "How long does installation take?",
+      "a": "Most homes take one to three days once products are in. Lead times grow before and during hurricane season."
+    },
+    {
+      "q": "Can I put up shutters myself?",
+      "a": "Panels are often homeowner-installed before storms. Permanent systems should be installed by a pro to meet code."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Asking for a quote through this site is free."
+    }
+  ],
+  "about": [
+    "Hurricane Shutters Mobile is a small local referral service for Mobile-area homeowners and businesses. We built this site to explain hurricane shutters options and costs in plain language and make it easy to reach a local shutter installer.",
+    "We are not a contractor. When you call or send the form, your request goes to an independent shutter installer who serves your area. They give you the quote, do the work and stand behind it."
+  ],
+  "analyticsToken": "3402f5353ace401e86a3757a56838327"
+}

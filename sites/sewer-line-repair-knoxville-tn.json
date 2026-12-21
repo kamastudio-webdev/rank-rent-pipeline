@@ -1,0 +1,175 @@
+{
+  "slug": "sewer-line-repair-knoxville-tn",
+  "domain": "sewerlinerepairknoxville.com",
+  "brand": "Sewer Line Repair Knoxville",
+  "niche": "Sewer Line Repair",
+  "city": "Knoxville",
+  "state": "TN",
+  "phone": "",
+  "phoneDisplay": "",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG7AuGFEbXerfRbF",
+  "disclosure": "We connect you with independent local plumbers.",
+  "theme": "harbor",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1676210134188-4c05dd172f89",
+      "alt": "Plumber working on a pipe",
+      "photographer": "Timur Shakerzianov",
+      "photographerUrl": "https://unsplash.com/@shaker_jpg"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1787974333130-343a805a7549",
+      "alt": "Historic brick house with a green lawn",
+      "photographer": "Alonso Angulo",
+      "photographerUrl": "https://unsplash.com/@alonsoangulo"
+    }
+  },
+  "seo": {
+    "homeTitle": "Sewer Line Repair in Knoxville, TN | Inspection, Repair and Replacement",
+    "homeDescription": "Sewer line camera inspection, repair and trenchless replacement for Knoxville homes. Get a quote from a licensed local plumber."
+  },
+  "hero": {
+    "headline": "Sewer line problems in Knoxville? Find out what's wrong first",
+    "sub": "Tell us what's happening, from slow drains to backups, and a licensed local plumber will call back to inspect and quote the fix."
+  },
+  "intro": [
+    "The sewer line that runs from your house to the city main belongs to the homeowner. When it cracks, sags or fills with tree roots, the first signs are slow drains, gurgling toilets and backups in the lowest drain in the house.",
+    "A camera inspection shows exactly where the problem is and what it is, so you only pay for the repair you need. Many lines can be repaired or replaced with trenchless methods instead of digging up the whole yard.",
+    "This site helps Knoxville-area homeowners understand sewer line problems, the repair options and typical costs, and reach a licensed plumber."
+  ],
+  "services": [
+    {
+      "slug": "sewer-camera-inspection",
+      "name": "Sewer Camera Inspection",
+      "summary": "A video inspection of the line to find roots, cracks, sags and breaks.",
+      "body": [
+        "A plumber runs a camera down the line through a cleanout and records what it finds, with a locator to mark where problems are.",
+        "Ask for the video. It's useful for comparing quotes and for insurance or a home sale."
+      ]
+    },
+    {
+      "slug": "sewer-line-repair",
+      "name": "Sewer Line Repair",
+      "summary": "Spot repairs of broken or sagging sections.",
+      "body": [
+        "If damage is limited to one section, a spot repair can replace just that part of the pipe.",
+        "The camera inspection shows whether a spot repair will last or whether the line is failing throughout."
+      ]
+    },
+    {
+      "slug": "trenchless-sewer-replacement",
+      "name": "Trenchless Replacement",
+      "summary": "Pipe bursting and lining with little digging.",
+      "body": [
+        "Pipe bursting pulls a new pipe through the old one, breaking it outward. Lining cures a new pipe inside the old one.",
+        "Both mean far less digging than a traditional replacement, which protects driveways, landscaping and trees."
+      ]
+    },
+    {
+      "slug": "root-removal-and-jetting",
+      "name": "Root Removal and Hydro Jetting",
+      "summary": "Clearing roots and buildup with cutters and high-pressure water.",
+      "body": [
+        "Roots and grease are the most common causes of blockages. Cutting or jetting clears the line.",
+        "If roots keep coming back, the joint or crack letting them in may need repair."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The plumbers we work with serve Knoxville and nearby communities across Knox County and nearby Blount, Anderson and Loudon counties. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Knoxville",
+      "Farragut",
+      "Powell",
+      "Halls",
+      "Fountain City",
+      "Karns",
+      "Maryville",
+      "Alcoa",
+      "Oak Ridge",
+      "Seymour",
+      "Lenoir City",
+      "Clinton"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Older neighborhoods",
+      "body": "Areas like Fourth and Gill, Old North Knoxville and Fountain City have many older homes with aging sewer lines and crawl spaces."
+    },
+    {
+      "title": "Tree roots",
+      "body": "Mature trees are part of Knoxville's charm, but their roots are one of the most common causes of sewer line blockages."
+    },
+    {
+      "title": "Clay soil",
+      "body": "Clay soils hold water and move with the seasons, which stresses foundations and buried pipes."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for sewer line repair depend on the size of the job, access and what the licensed plumber finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Camera inspection",
+        "range": "$150 to $500"
+      },
+      {
+        "item": "Root cutting or hydro jetting",
+        "range": "$300 to $800"
+      },
+      {
+        "item": "Spot repair",
+        "range": "$1,500 to $4,500"
+      },
+      {
+        "item": "Trenchless lining or bursting (per foot)",
+        "range": "$80 to $250"
+      },
+      {
+        "item": "Full traditional replacement",
+        "range": "$4,000 to $15,000+"
+      },
+      {
+        "item": "City permits and tap work",
+        "range": "Varies"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Knoxville can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "How do I know my sewer line is the problem?",
+      "a": "Several drains backing up at once, a toilet that gurgles when the washer drains, or sewage coming up in a basement floor drain all point to the main line."
+    },
+    {
+      "q": "Is the sewer line my responsibility?",
+      "a": "In most cities the line from the house to the city main or property line is the homeowner's. Your plumber or the city can confirm where your part ends."
+    },
+    {
+      "q": "What is trenchless repair?",
+      "a": "Methods like pipe bursting or lining that replace or reline the pipe through small access holes instead of a long trench."
+    },
+    {
+      "q": "Does homeowners insurance cover sewer lines?",
+      "a": "Usually not for wear, roots or age. Some insurers sell a separate service line endorsement."
+    },
+    {
+      "q": "How long does a repair take?",
+      "a": "Spot repairs and trenchless jobs often take one day. Full replacements can take longer."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Asking for a quote through this site is free. A camera inspection may carry a fee that some plumbers credit toward the repair."
+    }
+  ],
+  "about": [
+    "Sewer Line Repair Knoxville is a small local referral service for Knoxville-area homeowners and businesses. We built this site to explain sewer line repair options and costs in plain language and make it easy to reach a local licensed plumber.",
+    "We are not a contractor. When you call or send the form, your request goes to an independent licensed plumber who serves your area. They give you the quote, do the work and stand behind it."
+  ]
+}
