@@ -1,0 +1,6 @@
+{
+  "action": "dryrun",
+  "note": "Read-only check of every key. Buys nothing.",
+  "domains": ["foundationrepairmobile.com", "mobilefoundationrepair.com", "pensacolahurricaneshutters.com", "hurricaneshutterspensacola.com"],
+  "areaCodes": [251, 850]
+}
