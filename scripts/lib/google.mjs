@@ -58,3 +58,10 @@ export async function submitSitemap(domain) {
   const feed = encodeURIComponent(`https://${domain}/sitemap-index.xml`);
   return req(`${WM}/sites/${site}/sitemaps/${feed}`, { method: 'PUT', headers: await auth() });
 }
+export async function listSites() {
+  return (await req(`${WM}/sites`, { headers: await auth() })).siteEntry || [];
+}
+export async function listSitemaps(domain) {
+  const site = encodeURIComponent(`sc-domain:${domain}`);
+  return (await req(`${WM}/sites/${site}/sitemaps`, { headers: await auth() })).sitemap || [];
+}

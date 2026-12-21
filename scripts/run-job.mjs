@@ -1,7 +1,7 @@
 // Runs one job file from jobs/ and writes results/<same name>.json.
 // Jobs are committed to the repo; GitHub Actions runs them with the repo secrets.
 // Spending jobs refuse to run unless the job carries "approved": true and a max spend.
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { basename } from 'node:path';
 import { execSync } from 'node:child_process';
 import * as porkbun from './lib/porkbun.mjs';
@@ -193,6 +193,25 @@ handlers['ssl-sites'] = async (job) => {
       if (!site) throw new Error('no Netlify site');
       try { await netlify.provisionSsl(site.id); return 'requested'; }
       catch (e) { if (/certificate parameter/.test(e.message)) return 'already has a certificate'; throw e; }
+    }));
+  }
+  return steps;
+};
+
+// Confirm each site is a Search Console property, (re)submit its sitemap, and report what Google has.
+handlers['check-search-console'] = async (job) => {
+  const steps = [];
+  const props = await google.listSites();
+  const slugs = job.sites || (await readdir('sites')).filter((f) => f.endsWith('.json') && !f.startsWith('_')).map((f) => f.slice(0, -5));
+  for (const slug of slugs) {
+    const s = JSON.parse(await readFile(`sites/${slug}.json`, 'utf8'));
+    steps.push(await step(`${s.domain}: search console`, async () => {
+      const p = props.find((x) => x.siteUrl === `sc-domain:${s.domain}`);
+      if (!p) throw new Error('not a Search Console property for the service account');
+      await google.submitSitemap(s.domain);
+      const maps = await google.listSitemaps(s.domain);
+      const m = maps[0] || {};
+      return { permission: p.permissionLevel, sitemap: m.path, lastSubmitted: m.lastSubmitted, lastDownloaded: m.lastDownloaded, pending: m.isPending, errors: m.errors, warnings: m.warnings };
     }));
   }
   return steps;
