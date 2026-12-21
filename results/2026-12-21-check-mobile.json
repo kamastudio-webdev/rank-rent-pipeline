@@ -1,0 +1,58 @@
+{
+  "job": "2026-12-21-check-mobile.json",
+  "action": "check-domains",
+  "ranAt": "2026-12-21T15:50:10.682Z",
+  "ok": true,
+  "steps": [
+    {
+      "name": "porkbun: price foundationrepairmobileal.com",
+      "ok": true,
+      "result": {
+        "available": true,
+        "premium": false,
+        "price": 11.81,
+        "renewal": 11.81
+      }
+    },
+    {
+      "name": "porkbun: price mobilealfoundationrepair.com",
+      "ok": true,
+      "result": {
+        "available": false,
+        "premium": false,
+        "price": 11.81,
+        "renewal": 11.81
+      }
+    },
+    {
+      "name": "porkbun: price foundationrepairofmobile.com",
+      "ok": true,
+      "result": {
+        "available": true,
+        "premium": false,
+        "price": 11.81,
+        "renewal": 11.81
+      }
+    },
+    {
+      "name": "porkbun: price mobilefoundationpros.com",
+      "ok": true,
+      "result": {
+        "available": true,
+        "premium": false,
+        "price": 11.81,
+        "renewal": 11.81
+      }
+    },
+    {
+      "name": "porkbun: price mobilefoundationrepair.net",
+      "ok": true,
+      "result": {
+        "available": false,
+        "premium": false,
+        "price": 12.52,
+        "renewal": 12.52
+      }
+    }
+  ]
+}
