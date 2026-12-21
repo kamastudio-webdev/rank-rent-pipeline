@@ -1,0 +1,6 @@
+{
+  "action": "deploy-sites",
+  "netlifyAccount": "matthew-woodring",
+  "analytics": false,
+  "sites": ["septic-pumping-greenville-sc", "sewer-line-repair-knoxville-tn"]
+}
