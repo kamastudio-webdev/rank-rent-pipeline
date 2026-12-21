@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  serviceType: s.niche,
+  provider: { '@type': 'Organization', name: s.brand, url: `https://${s.domain}`, ...(s.phone ? { telephone: s.phone } : {}) },
+  areaServed: [{ '@type': 'City', name: `${s.city}, ${s.state}` }, ...s.serviceArea.places.map((p) => ({ '@type': 'Place', name: p }))],
+};
+---
+<Base title={s.seo.homeTitle} description={s.seo.homeDescription} schema={schema}>
+  <section class="hero"><div class="wrap">
+    <h1>{s.hero.headline}</h1>
+    <p>{s.hero.sub}</p>
+    {s.phone && <p><a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a></p>}
+  </div></section>
+  <div class="wrap">
+    {s.intro.map((p) => <p>{p}</p>)}
+    <h2>Services in {s.city}</h2>
+    <div class="grid">
+      {s.services.map((x) => (
+        <div class="card"><h3><a href={`/services/${x.slug}/`}>{x.name}</a></h3><p>{x.summary}</p></div>
+      ))}
+    </div>
+    <h2>What's different about {s.niche.toLowerCase()} in {s.city}</h2>
+    {s.localNotes.map((n) => (<><h3>{n.title}</h3><p>{n.body}</p></>))}
+    <h2>Get a free quote</h2>
+    <QuoteForm />
+  </div>
+</Base>

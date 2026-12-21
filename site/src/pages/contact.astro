@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+---
+<Base title={`Free ${s.niche.toLowerCase()} quote in ${s.city} | ${s.brand}`} description={`Request a free ${s.niche.toLowerCase()} quote in ${s.city}, ${s.state}.`}>
+  <div class="wrap">
+    <h1>Get a free quote</h1>
+    {s.phone && <p>Prefer to talk? Call <a href={`tel:${s.phone}`}>{s.phoneDisplay}</a>. If no one picks up, leave a message and we'll call you back.</p>}
+    <QuoteForm />
+  </div>
+</Base>

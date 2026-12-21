@@ -1,0 +1,24 @@
+---
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+---
+<form method="post" action={s.formEndpoint}>
+  <input type="hidden" name="site" value={s.domain} />
+  <label for="name">Name</label>
+  <input id="name" name="name" autocomplete="name" required />
+  <label for="phone">Phone</label>
+  <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+  <label for="email">Email (optional)</label>
+  <input id="email" name="email" type="email" autocomplete="email" />
+  <label for="service">What do you need?</label>
+  <select id="service" name="service">
+    {s.services.map((x) => <option>{x.name}</option>)}
+    <option>Something else</option>
+  </select>
+  <label for="details">Details</label>
+  <textarea id="details" name="details" rows="4"></textarea>
+  <div style="display:none"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off" /></label></div>
+  {s.turnstileSiteKey && <div class="cf-turnstile" data-sitekey={s.turnstileSiteKey} style="margin-top:12px"></div>}
+  <button class="call" type="submit">Get my free quote</button>
+</form>
+{s.turnstileSiteKey && <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}

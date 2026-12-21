@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuoteForm from '../../components/QuoteForm.astro';
+import { loadSite } from '../../data.mjs';
+export function getStaticPaths() {
+  return loadSite().services.map((x) => ({ params: { slug: x.slug }, props: { x } }));
+}
+const s = loadSite();
+const { x } = Astro.props;
+---
+<Base title={`${x.name} in ${s.city}, ${s.state} | ${s.brand}`} description={x.summary}>
+  <div class="wrap">
+    <h1>{x.name} in {s.city}, {s.state}</h1>
+    {x.body.map((p) => <p>{p}</p>)}
+    {x.signs?.length > 0 && (<><h2>Signs you need {x.name.toLowerCase()}</h2><ul>{x.signs.map((g) => <li>{g}</li>)}</ul></>)}
+    <h2>Request a quote</h2>
+    <QuoteForm />
+  </div>
+</Base>

@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+---
+<Base title={`Privacy | ${s.brand}`} description={`How ${s.brand} handles the information you send.`}>
+  <div class="wrap">
+    <h1>Privacy</h1>
+    <p>When you call or send the quote form, we collect your name, phone number, email if given, and the details you write. We use them only to answer your request and to pass it to a local service provider who can do the work.</p>
+    <p>Calls to this site's number may be recorded so we don't miss details. We don't sell your information. To have your details deleted, use the contact form and ask.</p>
+    <p>This site uses privacy-friendly analytics that does not use cookies.</p>
+  </div>
+</Base>

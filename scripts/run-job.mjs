@@ -37,10 +37,6 @@ const handlers = {
       const a = await netlify.accounts();
       return a.map((x) => ({ slug: x.slug, name: x.name, type: x.type_name }));
     }));
-    steps.push(await step('twilio: account', async () => {
-      const a = await twilio.account();
-      return { status: a.status, type: a.type };
-    }));
     steps.push(await step('twilio: balance', async () => {
       const b = await twilio.balance();
       return `${b.balance} ${b.currency}`;
@@ -59,6 +55,26 @@ const handlers = {
   },
 };
 
+// Domain availability and price only.
+handlers['check-domains'] = async (job) => {
+  const steps = [];
+  for (const d of job.domains || []) {
+    steps.push(await step(`porkbun: price ${d}`, async () => {
+      const c = await porkbun.check(d);
+      return { available: c.available, premium: c.premium, price: c.priceCents / 100, renewal: c.renewCents / 100 };
+    }));
+  }
+  return steps;
+};
+
+// Strip anything that looks like an ID, key or email before results are committed.
+function scrub(text) {
+  return text
+    .replace(/\b(AC|SK|PN|RE|CA)[0-9a-f]{32}\b/g, '$1…')
+    .replace(/\b(pk1|sk1)_[A-Za-z0-9_]+/g, '$1_…')
+    .replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, '<email>');
+}
+
 const handler = handlers[job.action];
 if (!handler) throw new Error(`Unknown action ${job.action}`);
 const steps = await handler(job);
@@ -70,5 +86,6 @@ const out = {
   steps,
 };
 await mkdir('results', { recursive: true });
-await writeFile(`results/${basename(file)}`, JSON.stringify(out, null, 2) + '\n');
-console.log(JSON.stringify(out, null, 2));
+const text = scrub(JSON.stringify(out, null, 2)) + '\n';
+await writeFile(`results/${basename(file)}`, text);
+console.log(text);

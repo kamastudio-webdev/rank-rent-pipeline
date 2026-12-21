@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+---
+<Base title={`${s.niche} service area around ${s.city}, ${s.state} | ${s.brand}`} description={`Areas served around ${s.city}: ${s.serviceArea.places.join(', ')}.`}>
+  <div class="wrap">
+    <h1>Where we work around {s.city}</h1>
+    {s.serviceArea.intro.map((p) => <p>{p}</p>)}
+    <ul>{s.serviceArea.places.map((p) => <li>{p}</li>)}</ul>
+  </div>
+</Base>

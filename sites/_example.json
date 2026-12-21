@@ -1,0 +1,26 @@
+{
+  "slug": "_example",
+  "domain": "example-site.test",
+  "brand": "Example City Shutters",
+  "niche": "Hurricane Shutters",
+  "city": "Example City",
+  "state": "FL",
+  "phone": "+18505550100",
+  "phoneDisplay": "(850) 555-0100",
+  "formEndpoint": "https://example.invalid/lead",
+  "turnstileSiteKey": "",
+  "analyticsToken": "",
+  "disclosure": "Example City Shutters is a referral service. Requests are passed to an independent, licensed local contractor.",
+  "seo": { "homeTitle": "Hurricane Shutters in Example City, FL", "homeDescription": "Template test fixture." },
+  "hero": { "headline": "Hurricane shutters for Example City homes", "sub": "Template test fixture." },
+  "intro": ["Fixture paragraph one.", "Fixture paragraph two."],
+  "services": [
+    { "slug": "accordion-shutters", "name": "Accordion Shutters", "summary": "Fixture summary.", "body": ["Fixture body."], "signs": ["Fixture sign"] },
+    { "slug": "storm-panels", "name": "Storm Panels", "summary": "Fixture summary.", "body": ["Fixture body."], "signs": [] }
+  ],
+  "serviceArea": { "intro": ["Fixture area intro."], "places": ["Place A", "Place B"] },
+  "localNotes": [{ "title": "Fixture note", "body": "Fixture body." }],
+  "costGuide": { "intro": ["Fixture cost intro."], "rows": [{ "item": "Fixture job", "range": "$1 to $2" }], "note": "Fixture note." },
+  "faqs": [{ "q": "Fixture question?", "a": "Fixture answer." }],
+  "about": ["Fixture about."]
+}

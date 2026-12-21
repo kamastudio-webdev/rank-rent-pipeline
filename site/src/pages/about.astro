@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+---
+<Base title={`About ${s.brand}`} description={s.about[0]}>
+  <div class="wrap"><h1>About {s.brand}</h1>{s.about.map((p) => <p>{p}</p>)}<p>{s.disclosure}</p></div>
+</Base>

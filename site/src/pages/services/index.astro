@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadSite } from '../../data.mjs';
+const s = loadSite();
+---
+<Base title={`${s.niche} services in ${s.city}, ${s.state} | ${s.brand}`} description={`${s.niche} services offered in ${s.city}, ${s.state}: ${s.services.map((x) => x.name).join(', ')}.`}>
+  <div class="wrap">
+    <h1>{s.niche} services in {s.city}</h1>
+    {s.services.map((x) => (<div class="card" style="margin-bottom:12px"><h2 style="margin-top:0"><a href={`/services/${x.slug}/`}>{x.name}</a></h2><p>{x.summary}</p></div>))}
+  </div>
+</Base>

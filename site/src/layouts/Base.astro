@@ -1,0 +1,77 @@
+---
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+const { title, description, schema } = Astro.props;
+const canonical = new URL(Astro.url.pathname, `https://${s.domain}`).href;
+const nav = [
+  ['/', 'Home'],
+  ['/services/', 'Services'],
+  ['/service-area/', 'Service area'],
+  ['/cost/', 'Cost guide'],
+  ['/faq/', 'FAQ'],
+  ['/contact/', 'Free quote'],
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+  {s.analyticsToken && (
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: s.analyticsToken })}></script>
+  )}
+  <style is:global>
+    :root { --ink:#1b2430; --muted:#5b6675; --accent:#0b5cad; --bg:#f6f8fb; --line:#dde3ea; }
+    * { box-sizing: border-box; }
+    body { margin:0; font: 17px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--ink); }
+    a { color: var(--accent); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header { border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:5; }
+    header .wrap { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; padding-block:10px; }
+    .brand { font-weight:700; text-decoration:none; color:var(--ink); }
+    nav a { margin-right:14px; text-decoration:none; color:var(--muted); font-size:15px; }
+    .call { background:var(--accent); color:#fff; padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:600; white-space:nowrap; }
+    .hero { background:var(--bg); padding:48px 0; }
+    h1 { font-size: clamp(28px, 4vw, 40px); line-height:1.2; margin:0 0 12px; }
+    h2 { margin-top: 36px; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:16px; }
+    .card { border:1px solid var(--line); border-radius:10px; padding:18px; background:#fff; }
+    table { border-collapse: collapse; width:100%; }
+    td, th { border-bottom:1px solid var(--line); padding:8px; text-align:left; }
+    footer { margin-top:56px; padding:28px 0; background:var(--bg); color:var(--muted); font-size:14px; }
+    .mobile-call { display:none; }
+    @media (max-width: 640px) {
+      nav { display:none; }
+      .mobile-call { display:block; position:fixed; bottom:0; left:0; right:0; text-align:center; border-radius:0; padding:14px; }
+      body { padding-bottom: 56px; }
+    }
+    form label { display:block; margin-top:12px; font-weight:600; }
+    form input, form textarea, form select { width:100%; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+    form button { margin-top:16px; border:0; cursor:pointer; font:inherit; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/">{s.brand}</a>
+      <nav>{nav.map(([href, label]) => <a href={href}>{label}</a>)}</nav>
+      {s.phone && <a class="call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a>}
+    </div>
+  </header>
+  <main><slot /></main>
+  <footer>
+    <div class="wrap">
+      <p><strong>{s.brand}</strong> serves {s.city}, {s.state} and nearby communities.</p>
+      <p>{s.disclosure}</p>
+      <p><a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></p>
+    </div>
+  </footer>
+  {s.phone && <a class="call mobile-call" href={`tel:${s.phone}`}>Call {s.phoneDisplay}</a>}
+</body>
+</html>

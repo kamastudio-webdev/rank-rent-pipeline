@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+---
+<Base title={`${s.niche} cost in ${s.city}, ${s.state} | ${s.brand}`} description={s.costGuide.intro[0]}>
+  <div class="wrap">
+    <h1>What {s.niche.toLowerCase()} costs in {s.city}</h1>
+    {s.costGuide.intro.map((p) => <p>{p}</p>)}
+    <table><thead><tr><th>Job</th><th>Typical range</th></tr></thead>
+      <tbody>{s.costGuide.rows.map((r) => <tr><td>{r.item}</td><td>{r.range}</td></tr>)}</tbody></table>
+    <p><em>{s.costGuide.note}</em></p>
+  </div>
+</Base>

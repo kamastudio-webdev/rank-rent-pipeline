@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadSite } from '../data.mjs';
+const s = loadSite();
+const schema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: s.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Base title={`${s.niche} FAQ for ${s.city} homeowners | ${s.brand}`} description={`Answers to common ${s.niche.toLowerCase()} questions in ${s.city}, ${s.state}.`} schema={schema}>
+  <div class="wrap">
+    <h1>{s.niche} questions from {s.city} homeowners</h1>
+    {s.faqs.map((f) => (<><h2>{f.q}</h2><p>{f.a}</p></>))}
+  </div>
+</Base>
