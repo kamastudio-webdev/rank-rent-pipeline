@@ -70,7 +70,10 @@ const handlers = {
         const r = await netlify.deployZip(site.id, await readFile(`build/${slug}.zip`));
         return { state: r.state, url: site.ssl_url || site.url };
       }));
-      steps.push(await step(`${d}: ssl`, async () => { await netlify.provisionSsl(site.id); return 'requested'; }));
+      steps.push(await step(`${d}: ssl`, async () => {
+        try { await netlify.provisionSsl(site.id); return 'requested'; }
+        catch (e) { if (/certificate parameter/.test(e.message)) return 'already has a certificate'; throw e; }
+      }));
 
       if (job.searchConsole !== false) {
         steps.push(await step(`${d}: search console`, async () => {
