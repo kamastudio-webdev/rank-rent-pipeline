@@ -10,9 +10,10 @@ export const account = () => req(`${BASE()}.json`, { headers: auth() });
 export const balance = () => req(`${BASE()}/Balance.json`, { headers: auth() });
 
 // Search local numbers (voice capable) in an area code, optionally near a city.
-export async function search(areaCode, { inRegion, limit = 5 } = {}) {
+export async function search(areaCode, { inRegion, inLocality, limit = 5 } = {}) {
   const q = new URLSearchParams({ AreaCode: String(areaCode), VoiceEnabled: 'true', PageSize: String(limit) });
   if (inRegion) q.set('InRegion', inRegion);
+  if (inLocality) q.set('InLocality', inLocality);
   const r = await req(`${BASE()}/AvailablePhoneNumbers/US/Local.json?${q}`, { headers: auth() });
   return (r.available_phone_numbers || []).map((n) => ({ number: n.phone_number, locality: n.locality, region: n.region }));
 }

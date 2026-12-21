@@ -98,6 +98,27 @@ handlers['buy-domains'] = async (job) => {
   return steps;
 };
 
+// Buy one local number per site and point it at the voicemail hub.
+handlers['buy-numbers'] = async (job) => {
+  if (job.approved !== true) throw new Error('Job not approved');
+  if (!job.hubUrl) throw new Error('hubUrl is required');
+  const owned = await twilio.listOwned();
+  const steps = [];
+  for (const n of job.numbers) {
+    const have = owned.find((o) => o.friendly_name === n.site);
+    if (have) { steps.push({ name: `${n.site}: already has a number`, ok: true, result: have.phone_number }); continue; }
+    steps.push(await step(`${n.site}: buy ${n.areaCode} number`, async () => {
+      let found = await twilio.search(n.areaCode, { inRegion: n.state, inLocality: n.city, limit: 3 }).catch(() => []);
+      if (!found.length) found = await twilio.search(n.areaCode, { inRegion: n.state, limit: 3 });
+      if (!found.length) throw new Error('no numbers available');
+      const voiceUrl = `${job.hubUrl}/voice?site=${encodeURIComponent(n.site)}`;
+      const r = await twilio.buy(found[0].number, { friendlyName: n.site, voiceUrl });
+      return { number: r.phone_number, locality: found[0].locality };
+    }));
+  }
+  return steps;
+};
+
 // Strip anything that looks like an ID, key or email before results are committed.
 function scrub(text) {
   return text
