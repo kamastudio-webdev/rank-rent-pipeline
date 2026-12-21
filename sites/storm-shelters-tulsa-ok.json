@@ -1,0 +1,161 @@
+{
+  "slug": "storm-shelters-tulsa-ok",
+  "domain": "stormshelterstulsa.com",
+  "brand": "Storm Shelters Tulsa",
+  "niche": "Storm Shelters",
+  "city": "Tulsa",
+  "state": "OK",
+  "phone": "+19189924623",
+  "phoneDisplay": "(918) 992-4623",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG6zOtGSQYUSQJO2",
+  "analyticsToken": "fd9f33d305c845f8bf7f2c31d1557213",
+  "disclosure": "Storm Shelters Tulsa is a local referral service. We pass your request to an independent storm shelter installer who serves your area. We do not do the work ourselves, and you never pay us anything.",
+  "seo": {
+    "homeTitle": "Storm Shelters in Tulsa, OK | Free Installation Quotes",
+    "homeDescription": "In-ground, garage floor and above-ground safe rooms for Tulsa, Broken Arrow, Owasso, Jenks and Bixby homes. Compare shelter types and costs, and get a free quote."
+  },
+  "hero": {
+    "headline": "A storm shelter for your Tulsa home, installed before spring",
+    "sub": "Tell us about your home and garage and a local installer will help you pick the right shelter, quote it and handle the install. Quotes are free."
+  },
+  "intro": [
+    "Tulsa sits in the heart of Tornado Alley, and severe storm season peaks every spring. A shelter you can reach in seconds is the surest way to keep your family safe when a warning goes off.",
+    "Today's options range from a steel or concrete shelter set into your garage floor to an above-ground safe room bolted to your slab. Each has trade-offs in cost, access and space.",
+    "This site helps Tulsa-area homeowners compare shelter types, understand typical costs and get a quote from a local installer."
+  ],
+  "services": [
+    {
+      "slug": "garage-floor-shelters",
+      "name": "Garage Floor Shelters",
+      "summary": "Steel shelters set into a hole cut in your garage slab, with a sliding lid you can park over.",
+      "body": [
+        "The most popular choice in the Tulsa area. The installer cuts your garage floor, sets a steel shelter below grade and pours concrete around it. You can park over the sliding door.",
+        "Because the shelter is inside the garage, you can get to it without going outside. Most fit four to eight people, depending on size."
+      ]
+    },
+    {
+      "slug": "above-ground-safe-rooms",
+      "name": "Above-Ground Safe Rooms",
+      "summary": "Steel or reinforced safe rooms bolted to your slab, easy to reach for anyone with mobility needs.",
+      "body": [
+        "Above-ground safe rooms are anchored to your concrete slab in the garage or inside the house. There are no stairs, which makes them a good fit for older family members or anyone using a wheelchair.",
+        "Look for units built and tested to FEMA P-361 and ICC 500 guidance for tornado safe rooms. Many can double as a closet or storage room the rest of the year."
+      ]
+    },
+    {
+      "slug": "in-ground-shelters",
+      "name": "In-Ground Yard Shelters",
+      "summary": "Concrete, steel or fiberglass shelters buried in the yard, with a door at ground level.",
+      "body": [
+        "An outdoor in-ground shelter is buried in your yard and reached through a door at ground level. They can be larger than garage shelters.",
+        "The trade-off is getting outside during a storm. Clay soils and drainage matter here, so a good installer will check the site before recommending one."
+      ]
+    },
+    {
+      "slug": "shelter-registration-and-rebates",
+      "name": "Registration and Rebates",
+      "summary": "Help with registering your shelter and finding out whether a rebate or grant program is open.",
+      "body": [
+        "Registering your shelter with your city or county helps first responders find you after a storm. Ask your installer whether your city keeps a registry.",
+        "Oklahoma has run shelter rebate programs in the past through state and federal hazard mitigation funding. Availability changes year to year, so ask whether any program is open before you sign."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The installers we work with serve Tulsa and the surrounding suburbs. Garage floor shelters usually need a permit from your city; your installer should pull it."
+    ],
+    "places": [
+      "Tulsa",
+      "Broken Arrow",
+      "Owasso",
+      "Jenks",
+      "Bixby",
+      "Sand Springs",
+      "Sapulpa",
+      "Glenpool",
+      "Collinsville",
+      "Coweta",
+      "Catoosa",
+      "Skiatook"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Spring is peak season",
+      "body": "Severe weather in Green Country peaks from March through June. Installers get booked up after a big outbreak, so getting a quote in winter often means a faster install."
+    },
+    {
+      "title": "Clay soil",
+      "body": "Tulsa-area clay swells when wet and shrinks when dry. Good installers account for that with proper drainage and concrete work around in-ground shelters."
+    },
+    {
+      "title": "Seconds count",
+      "body": "Tornado warnings can give only minutes of notice. A shelter inside the garage or house means you don't have to cross the yard in hail and wind."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Storm shelter prices depend on the type, size and how much concrete or excavation the install needs.",
+      "These are typical U.S. price ranges to help you plan. Your installer's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Garage floor shelter (4 to 6 people)",
+        "range": "$3,500 to $6,000"
+      },
+      {
+        "item": "Larger garage floor shelter (8+ people)",
+        "range": "$5,000 to $8,000"
+      },
+      {
+        "item": "Above-ground safe room",
+        "range": "$5,000 to $12,000"
+      },
+      {
+        "item": "Outdoor in-ground shelter",
+        "range": "$4,000 to $10,000"
+      },
+      {
+        "item": "Permit and registration",
+        "range": "Usually included or under $200"
+      },
+      {
+        "item": "Custom or larger safe rooms",
+        "range": "$12,000 and up"
+      }
+    ],
+    "note": "Typical U.S. ranges for planning only. Prices vary with size, access, site conditions and options."
+  },
+  "faqs": [
+    {
+      "q": "What type of shelter is best for my home?",
+      "a": "If you have a garage with a concrete floor, a garage floor shelter is the most common and usually most affordable choice. If anyone in the house has trouble with stairs, look at an above-ground safe room."
+    },
+    {
+      "q": "How long does installation take?",
+      "a": "Most garage floor shelters go in within a single day, plus time for the concrete to cure. Wait times before the install depend on the season."
+    },
+    {
+      "q": "Will a garage shelter crack my slab?",
+      "a": "The installer cuts a clean opening and pours new concrete around the shelter. Done right, it doesn't affect the rest of the slab."
+    },
+    {
+      "q": "Are there rebates?",
+      "a": "Oklahoma has offered shelter rebate programs in some years. Ask your installer whether one is open and whether you need to apply before the install."
+    },
+    {
+      "q": "Do I need a permit?",
+      "a": "Most cities in the Tulsa area require a permit for a shelter install. Your installer should handle it."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Asking for a quote through this site is free, and you're under no obligation."
+    }
+  ],
+  "about": [
+    "Storm Shelters Tulsa is a small local referral service for homeowners in the Tulsa area. We built this site to explain storm shelter options and costs in plain language and make it easy to reach a local installer.",
+    "We are not an installer. When you call or send the form, your request goes to an independent installer who serves your area. They give you the quote, do the work and stand behind it."
+  ]
+}

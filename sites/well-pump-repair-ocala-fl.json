@@ -1,0 +1,161 @@
+{
+  "slug": "well-pump-repair-ocala-fl",
+  "domain": "wellpumprepairocalafl.com",
+  "brand": "Well Pump Repair Ocala",
+  "niche": "Well Pump Repair",
+  "city": "Ocala",
+  "state": "FL",
+  "phone": "+13522828209",
+  "phoneDisplay": "(352) 282-8209",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG6zOtGSQYUSQJO2",
+  "analyticsToken": "ec4c903c928b435cae2e6e5b81050839",
+  "disclosure": "Well Pump Repair Ocala is a local referral service. We pass your request to an independent, licensed well contractor who serves your area. We do not do the work ourselves, and you never pay us anything.",
+  "seo": {
+    "homeTitle": "Well Pump Repair in Ocala, FL | Fast Local Service",
+    "homeDescription": "No water? Low pressure? Get a licensed well contractor for well pump repair and replacement in Ocala, Belleview, Dunnellon and across Marion County. Free quotes."
+  },
+  "hero": {
+    "headline": "No water in Ocala? Get your well pump fixed fast",
+    "sub": "Tell us what's happening with your well and a licensed local well contractor will call you back, diagnose the problem and give you a price before any work starts."
+  },
+  "intro": [
+    "Outside city water lines, most homes in Marion County get their water from a private well. When the pump, pressure tank or pressure switch fails, the taps go dry, and that is an emergency for a family.",
+    "Many pump problems are quick fixes: a tripped breaker, a failed pressure switch or a waterlogged tank. Others mean pulling the pump and replacing it. A licensed well contractor can tell the difference in one visit.",
+    "This site helps Ocala-area homeowners understand what's going wrong, what repairs usually cost, and get a call back from a local well contractor."
+  ],
+  "services": [
+    {
+      "slug": "well-pump-repair",
+      "name": "Well Pump Repair",
+      "summary": "Diagnosis and repair of submersible and jet pumps that have stopped, short-cycle or run without delivering water.",
+      "body": [
+        "Most wells around Ocala use a submersible pump that sits deep in the well, or a jet pump above ground on shallower wells. Symptoms like no water, sputtering taps or a pump that runs constantly all point to different causes.",
+        "A contractor will check power, the pressure switch, the control box and the pump's amp draw before recommending anything. Many calls end with a part swap rather than a new pump."
+      ]
+    },
+    {
+      "slug": "well-pump-replacement",
+      "name": "Well Pump Replacement",
+      "summary": "Pulling and replacing a failed submersible or jet pump, sized to your well and household.",
+      "body": [
+        "Submersible pumps often last 8 to 15 years. When one burns out, the contractor pulls the pipe and wire from the well, replaces the pump and checks the wiring and check valves on the way back down.",
+        "A good contractor will size the new pump to your well's depth and yield and your household's needs, not just match the old one."
+      ]
+    },
+    {
+      "slug": "pressure-tank-and-switch",
+      "name": "Pressure Tanks and Switches",
+      "summary": "Replacing waterlogged pressure tanks and failed pressure switches that cause short cycling and pressure swings.",
+      "body": [
+        "If your pump clicks on and off every few seconds, the pressure tank has likely lost its air charge or its bladder has failed. Short cycling wears a pump out fast.",
+        "Pressure switches are a common failure after summer lightning storms. Replacing a switch or tank is usually far cheaper than a new pump, and it protects the pump you have."
+      ]
+    },
+    {
+      "slug": "low-water-pressure",
+      "name": "Low Pressure and Water Problems",
+      "summary": "Tracking down weak pressure, air in the lines, sand in the water or a pump that won't keep up.",
+      "body": [
+        "Low pressure can come from a worn pump, a clogged filter, a leak in the drop pipe or a dropping water level in the well during dry spells.",
+        "Sand or sediment in your water can mean a worn well screen or a pump set too low. A contractor can test and tell you whether it's a repair or a sign the well needs more work."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The well contractors we work with serve Ocala and Marion County, including rural areas outside the city. Florida requires well contractors to be licensed through the water management district; ask for the license number when they call."
+    ],
+    "places": [
+      "Ocala",
+      "Silver Springs",
+      "Belleview",
+      "Dunnellon",
+      "Summerfield",
+      "Reddick",
+      "Citra",
+      "Fort McCoy",
+      "Anthony",
+      "Weirsdale",
+      "Marion Oaks",
+      "Silver Springs Shores"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Private wells are the norm",
+      "body": "Outside the city's water service, most Marion County homes rely on a private well. A dead pump means no showers, no toilets and no water for animals until it's fixed."
+    },
+    {
+      "title": "Lightning season",
+      "body": "Central Florida's summer thunderstorms are a leading cause of failed pressure switches, control boxes and pump motors. If your water stopped right after a storm, mention it when you call."
+    },
+    {
+      "title": "Limestone ground",
+      "body": "Marion County sits on limestone over the Floridan aquifer. Wells here are often deep, and sand or sediment problems can point to issues with the well itself, not just the pump."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Well pump repair costs depend on what failed and how deep the pump sits. Small part replacements are much cheaper than pulling and replacing a submersible pump.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's quote after checking the system is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Service call and diagnosis",
+        "range": "$100 to $250"
+      },
+      {
+        "item": "Pressure switch replacement",
+        "range": "$150 to $400"
+      },
+      {
+        "item": "Pressure tank replacement",
+        "range": "$500 to $2,000"
+      },
+      {
+        "item": "Jet pump replacement",
+        "range": "$800 to $2,000"
+      },
+      {
+        "item": "Submersible pump replacement",
+        "range": "$1,200 to $3,500"
+      },
+      {
+        "item": "Deep well or emergency after-hours work",
+        "range": "Higher; ask for the price up front"
+      }
+    ],
+    "note": "Typical U.S. ranges for planning only. Prices vary with well depth, pump size, access and parts."
+  },
+  "faqs": [
+    {
+      "q": "Why do I have no water at all?",
+      "a": "Common causes are a tripped breaker, a failed pressure switch, a bad control box or a burned-out pump. Check the breaker first. If it trips again or the water doesn't come back, call a well contractor."
+    },
+    {
+      "q": "Why does my pump keep clicking on and off?",
+      "a": "That's called short cycling, and it usually means the pressure tank has lost its air charge or has a failed bladder. Fix it soon, because it wears the pump out quickly."
+    },
+    {
+      "q": "How long does a well pump last?",
+      "a": "Submersible pumps often last 8 to 15 years, depending on water quality, how hard they work and whether the tank and switch are protecting them."
+    },
+    {
+      "q": "Can you come out the same day?",
+      "a": "Many well contractors in the Ocala area offer same-day or next-day service for no-water calls. Tell us it's an emergency and we'll pass that along."
+    },
+    {
+      "q": "Do I need a permit to replace a pump?",
+      "a": "Pump replacement in an existing well usually doesn't need the same permit as drilling a new well, but rules vary. A licensed contractor will know what applies."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Asking for a quote through this site is free. Some contractors charge a service call fee to come out and diagnose; they'll tell you before they come."
+    }
+  ],
+  "about": [
+    "Well Pump Repair Ocala is a small local referral service for homeowners in Ocala and Marion County. We built this site to explain well pump problems in plain language and make it easy to reach a licensed well contractor.",
+    "We are not a well company. When you call or send the form, your request goes to an independent licensed contractor who serves your area. They give you the quote, do the work and stand behind it."
+  ]
+}

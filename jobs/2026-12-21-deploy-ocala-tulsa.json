@@ -1,0 +1,8 @@
+{
+  "action": "deploy-sites",
+  "netlifyAccount": "matthew-woodring",
+  "sites": [
+    "well-pump-repair-ocala-fl",
+    "storm-shelters-tulsa-ok"
+  ]
+}
