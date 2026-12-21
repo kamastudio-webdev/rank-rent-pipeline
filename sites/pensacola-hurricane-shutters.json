@@ -9,7 +9,7 @@
   "phoneDisplay": "(850) 805-3585",
   "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
   "turnstileSiteKey": "0x4AAAAAAG6zOtGSQYUSQJO2",
-  "analyticsToken": "",
+  "analyticsToken": "ef326e315f0e432c9815a53685431887",
   "disclosure": "Pensacola Hurricane Shutters is a local referral service. We pass your request to an independent, licensed and insured shutter contractor who serves Escambia and Santa Rosa counties. We don't do the installation ourselves.",
   "seo": {
     "homeTitle": "Hurricane Shutters in Pensacola, FL | Free Quotes",
@@ -91,7 +91,22 @@
       "Installers we work with cover Pensacola and the surrounding parts of Escambia and Santa Rosa counties. Permits are handled by Escambia County for unincorporated areas and by the City of Pensacola inside city limits, and the installer pulls whichever applies.",
       "Beach and barrier island homes on Pensacola Beach and Perdido Key often need higher-rated products and earlier scheduling, so ask early in the year."
     ],
-    "places": ["Pensacola", "East Hill", "Cordova Park", "Warrington", "Ferry Pass", "Bellview", "Myrtle Grove", "Cantonment", "Gulf Breeze", "Pensacola Beach", "Perdido Key", "Pace", "Milton", "Navarre"]
+    "places": [
+      "Pensacola",
+      "East Hill",
+      "Cordova Park",
+      "Warrington",
+      "Ferry Pass",
+      "Bellview",
+      "Myrtle Grove",
+      "Cantonment",
+      "Gulf Breeze",
+      "Pensacola Beach",
+      "Perdido Key",
+      "Pace",
+      "Milton",
+      "Navarre"
+    ]
   },
   "localNotes": [
     {
@@ -117,22 +132,58 @@
       "Pensacola homes often have large sliders and lanai openings, which push costs toward the upper end. Most installers quote per opening after measuring."
     ],
     "rows": [
-      { "item": "Storm panels (aluminum or polycarbonate)", "range": "$10 to $20 per sq ft" },
-      { "item": "Accordion shutters", "range": "$15 to $30 per sq ft" },
-      { "item": "Bahama shutters", "range": "$20 to $35 per sq ft" },
-      { "item": "Colonial shutters", "range": "$25 to $35 per sq ft" },
-      { "item": "Roll-down shutters", "range": "$25 to $60 per sq ft" },
-      { "item": "Permit, where required", "range": "$50 to $200" }
+      {
+        "item": "Storm panels (aluminum or polycarbonate)",
+        "range": "$10 to $20 per sq ft"
+      },
+      {
+        "item": "Accordion shutters",
+        "range": "$15 to $30 per sq ft"
+      },
+      {
+        "item": "Bahama shutters",
+        "range": "$20 to $35 per sq ft"
+      },
+      {
+        "item": "Colonial shutters",
+        "range": "$25 to $35 per sq ft"
+      },
+      {
+        "item": "Roll-down shutters",
+        "range": "$25 to $60 per sq ft"
+      },
+      {
+        "item": "Permit, where required",
+        "range": "$50 to $200"
+      }
     ],
     "note": "National ranges from Angi's 2025 hurricane shutter cost guide. Your installer's written quote after measuring is the only number to rely on."
   },
   "faqs": [
-    { "q": "Do I need a permit for hurricane shutters in Pensacola?", "a": "Permanent shutter installations generally need a building permit, from Escambia County for unincorporated areas or the City of Pensacola inside city limits. Your installer should pull it and include the fee in the quote." },
-    { "q": "Are shutters better than impact windows?", "a": "Impact windows protect all the time with nothing to close, but they cost considerably more per opening. Shutters protect just as well when closed and cost less, which is why many homes use a mix: impact glass on hard-to-reach windows and shutters elsewhere." },
-    { "q": "Is plywood good enough?", "a": "Properly fastened plywood is better than nothing, but it's heavy, has to be cut and stored, and isn't a tested, approved product, so it usually won't count toward insurance discounts. Most homeowners who board up once buy real shutters afterward." },
-    { "q": "How long does installation take?", "a": "Measuring takes about an hour. Custom shutters are then fabricated, which often takes several weeks, and installation of a typical house takes one to two days. Order well before hurricane season." },
-    { "q": "Will shutters lower my homeowners insurance?", "a": "Often, yes. Florida insurers must offer wind mitigation credits, and protected openings are part of that inspection. Get a new wind mitigation inspection after installation and send it to your insurer." },
-    { "q": "Can I get help paying for shutters?", "a": "Florida's My Safe Florida Home program has offered free hurricane inspections and matching grants for qualifying homeowners. Funding and eligibility change from year to year, so check the program's current rules before you sign a contract." }
+    {
+      "q": "Do I need a permit for hurricane shutters in Pensacola?",
+      "a": "Permanent shutter installations generally need a building permit, from Escambia County for unincorporated areas or the City of Pensacola inside city limits. Your installer should pull it and include the fee in the quote."
+    },
+    {
+      "q": "Are shutters better than impact windows?",
+      "a": "Impact windows protect all the time with nothing to close, but they cost considerably more per opening. Shutters protect just as well when closed and cost less, which is why many homes use a mix: impact glass on hard-to-reach windows and shutters elsewhere."
+    },
+    {
+      "q": "Is plywood good enough?",
+      "a": "Properly fastened plywood is better than nothing, but it's heavy, has to be cut and stored, and isn't a tested, approved product, so it usually won't count toward insurance discounts. Most homeowners who board up once buy real shutters afterward."
+    },
+    {
+      "q": "How long does installation take?",
+      "a": "Measuring takes about an hour. Custom shutters are then fabricated, which often takes several weeks, and installation of a typical house takes one to two days. Order well before hurricane season."
+    },
+    {
+      "q": "Will shutters lower my homeowners insurance?",
+      "a": "Often, yes. Florida insurers must offer wind mitigation credits, and protected openings are part of that inspection. Get a new wind mitigation inspection after installation and send it to your insurer."
+    },
+    {
+      "q": "Can I get help paying for shutters?",
+      "a": "Florida's My Safe Florida Home program has offered free hurricane inspections and matching grants for qualifying homeowners. Funding and eligibility change from year to year, so check the program's current rules before you sign a contract."
+    }
   ],
   "about": [
     "Pensacola Hurricane Shutters is a small local referral service for homeowners in Escambia and Santa Rosa counties. We built this site to explain shutter options and costs plainly and to make it easy to reach an installer.",

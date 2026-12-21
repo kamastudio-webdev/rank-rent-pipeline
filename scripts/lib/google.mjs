@@ -36,13 +36,16 @@ export async function dnsToken(domain) {
   return r.token;
 }
 
-// Step 2: verify, adding the owner's Google account as a co-owner.
+// Step 2: verify as the service account, then add the owner's Google account as a co-owner.
 export async function verify(domain, ownerEmail) {
-  return req(`${SV}/webResource?verificationMethod=DNS_TXT`, {
-    method: 'POST',
-    headers: await auth(),
-    body: { site: { type: 'INET_DOMAIN', identifier: domain }, owners: [serviceEmail(), ownerEmail].filter(Boolean) },
-  });
+  const site = { type: 'INET_DOMAIN', identifier: domain };
+  const r = await req(`${SV}/webResource?verificationMethod=DNS_TXT`, { method: 'POST', headers: await auth(), body: { site } });
+  if (ownerEmail && !(r.owners || []).includes(ownerEmail)) {
+    await req(`${SV}/webResource/${encodeURIComponent(r.id)}`, {
+      method: 'PUT', headers: await auth(), body: { site, owners: [...(r.owners || []), ownerEmail] },
+    });
+  }
+  return 'verified';
 }
 
 const WM = 'https://www.googleapis.com/webmasters/v3';

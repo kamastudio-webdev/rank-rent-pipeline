@@ -36,6 +36,7 @@ const handlers = {
       if (!zone) { steps.push({ name: `${d}: zone`, ok: false, error: 'no Cloudflare zone' }); continue; }
 
       steps.push(await step(`${d}: analytics`, async () => {
+        if (s.analyticsToken) return true;
         const a = await cf.ensureAnalytics(d);
         if (a.site_token && s.analyticsToken !== a.site_token) {
           s.analyticsToken = a.site_token;

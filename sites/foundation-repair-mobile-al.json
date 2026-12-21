@@ -9,7 +9,7 @@
   "phoneDisplay": "(251) 620-4565",
   "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
   "turnstileSiteKey": "0x4AAAAAAG6zOtGSQYUSQJO2",
-  "analyticsToken": "",
+  "analyticsToken": "bcac679c22614dfcbf7fcf41c26015c1",
   "disclosure": "Foundation Repair Mobile AL is a local referral service. We pass your request to an independent, licensed and insured foundation contractor serving Mobile and Baldwin counties. We don't perform repairs ourselves.",
   "seo": {
     "homeTitle": "Foundation Repair in Mobile, AL | Free Inspections and Quotes",
@@ -94,7 +94,22 @@
       "The contractors we work with serve Mobile County and the Eastern Shore of Baldwin County. Structural repairs inside city limits may need a permit from the City of Mobile; your contractor will tell you if yours does and handle it.",
       "Older raised homes are concentrated in Midtown and downtown historic districts, while most newer slab homes are in West Mobile and the suburbs."
     ],
-    "places": ["Mobile", "Midtown", "Spring Hill", "West Mobile", "Tillmans Corner", "Theodore", "Semmes", "Saraland", "Satsuma", "Chickasaw", "Prichard", "Daphne", "Spanish Fort", "Fairhope"]
+    "places": [
+      "Mobile",
+      "Midtown",
+      "Spring Hill",
+      "West Mobile",
+      "Tillmans Corner",
+      "Theodore",
+      "Semmes",
+      "Saraland",
+      "Satsuma",
+      "Chickasaw",
+      "Prichard",
+      "Daphne",
+      "Spanish Fort",
+      "Fairhope"
+    ]
   },
   "localNotes": [
     {
@@ -120,22 +135,58 @@
       "In Mobile, drainage problems are common, so many repairs combine some structural work with drainage fixes that keep it from happening again."
     ],
     "rows": [
-      { "item": "Crack sealing", "range": "$250 to $800" },
-      { "item": "Slab jacking (mudjacking)", "range": "$500 to $1,300" },
-      { "item": "Piering, per pier", "range": "$1,000 to $3,000" },
-      { "item": "Drainage system", "range": "$2,800 to $6,500" },
-      { "item": "Bowing wall repair", "range": "$4,000 to $12,000" },
-      { "item": "Structural report", "range": "$300 to $1,000" }
+      {
+        "item": "Crack sealing",
+        "range": "$250 to $800"
+      },
+      {
+        "item": "Slab jacking (mudjacking)",
+        "range": "$500 to $1,300"
+      },
+      {
+        "item": "Piering, per pier",
+        "range": "$1,000 to $3,000"
+      },
+      {
+        "item": "Drainage system",
+        "range": "$2,800 to $6,500"
+      },
+      {
+        "item": "Bowing wall repair",
+        "range": "$4,000 to $12,000"
+      },
+      {
+        "item": "Structural report",
+        "range": "$300 to $1,000"
+      }
     ],
     "note": "National ranges from Angi's 2025 foundation repair cost guide. Your contractor's written quote after inspection is the only number to rely on."
   },
   "faqs": [
-    { "q": "How do I know if my foundation needs repair?", "a": "Watch for doors and windows that start sticking, stair-step cracks in brick, cracks above door frames, sloping or bouncy floors, and gaps between walls and floors or ceilings. One sign alone may be minor; several together usually mean movement worth inspecting." },
-    { "q": "Is a hairline crack in my slab a problem?", "a": "Usually not. Hairline cracks are common as concrete cures. Cracks wider than about a quarter inch, uneven cracks, or cracks that keep growing deserve an inspection." },
-    { "q": "Does homeowners insurance cover foundation repair in Alabama?", "a": "Gradual settling from soil movement is usually excluded. Damage from a sudden covered event, like a burst pipe, may be covered. Check your policy and ask your agent." },
-    { "q": "How long does foundation repair take?", "a": "Many piering jobs take one to three days. Pier-and-beam leveling can be similar. Drainage work is often done in a day or two. Larger jobs, permits or engineering reports add time." },
-    { "q": "Should I get a structural engineer?", "a": "For major movement, or if you're buying or selling, an independent engineer's report gives you an unbiased view of what's needed. For smaller jobs, an experienced contractor's inspection is usually enough to start." },
-    { "q": "Will repairs come with a warranty?", "a": "Most piering systems come with a written warranty, often transferable to a buyer. Ask what it covers, for how long, and whether it transfers before you sign." }
+    {
+      "q": "How do I know if my foundation needs repair?",
+      "a": "Watch for doors and windows that start sticking, stair-step cracks in brick, cracks above door frames, sloping or bouncy floors, and gaps between walls and floors or ceilings. One sign alone may be minor; several together usually mean movement worth inspecting."
+    },
+    {
+      "q": "Is a hairline crack in my slab a problem?",
+      "a": "Usually not. Hairline cracks are common as concrete cures. Cracks wider than about a quarter inch, uneven cracks, or cracks that keep growing deserve an inspection."
+    },
+    {
+      "q": "Does homeowners insurance cover foundation repair in Alabama?",
+      "a": "Gradual settling from soil movement is usually excluded. Damage from a sudden covered event, like a burst pipe, may be covered. Check your policy and ask your agent."
+    },
+    {
+      "q": "How long does foundation repair take?",
+      "a": "Many piering jobs take one to three days. Pier-and-beam leveling can be similar. Drainage work is often done in a day or two. Larger jobs, permits or engineering reports add time."
+    },
+    {
+      "q": "Should I get a structural engineer?",
+      "a": "For major movement, or if you're buying or selling, an independent engineer's report gives you an unbiased view of what's needed. For smaller jobs, an experienced contractor's inspection is usually enough to start."
+    },
+    {
+      "q": "Will repairs come with a warranty?",
+      "a": "Most piering systems come with a written warranty, often transferable to a buyer. Ask what it covers, for how long, and whether it transfers before you sign."
+    }
   ],
   "about": [
     "Foundation Repair Mobile AL is a small local referral service for homeowners in Mobile and Baldwin counties. We built this site to explain foundation problems and costs in plain language and to make it easy to reach a qualified contractor.",
