@@ -1,0 +1,11 @@
+{
+  "action": "buy-numbers",
+  "approved": true,
+  "approvedBy": "Matthew, project chat reply 'yes', 2026-12-21 16:14 UTC",
+  "maxMonthlyUsd": 2.30,
+  "hubUrl": "https://rr-hub.matthewwoodring129.workers.dev",
+  "numbers": [
+    { "site": "pensacolahurricaneshutters.com", "areaCode": 850, "city": "Pensacola", "state": "FL" },
+    { "site": "foundationrepairmobileal.com", "areaCode": 251, "city": "Mobile", "state": "AL" }
+  ]
+}
