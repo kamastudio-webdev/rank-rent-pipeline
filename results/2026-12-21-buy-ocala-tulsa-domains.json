@@ -1,0 +1,75 @@
+{
+  "job": "2026-12-21-buy-ocala-tulsa-domains.json",
+  "action": "buy-domains",
+  "ranAt": "2026-12-21T17:46:08.186Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "skip wellpumprepairocala.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "skip ocalawellpumprepair.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy wellpumprepairocalafl.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13139282,
+        "balanceLeft": 14.57
+      }
+    },
+    {
+      "name": "cloudflare zone wellpumprepairocalafl.com",
+      "ok": true,
+      "result": {
+        "id": "1aedb2e831c8407dc1b15c6ac16e7232",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers wellpumprepairocalafl.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy stormshelterstulsa.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13139288,
+        "balanceLeft": 2.76
+      }
+    },
+    {
+      "name": "cloudflare zone stormshelterstulsa.com",
+      "ok": true,
+      "result": {
+        "id": "224ac1c5a9b7e98822f848ae0dfb59bd",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers stormshelterstulsa.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "total spent",
+      "ok": true,
+      "result": "$23.62"
+    }
+  ]
+}
