@@ -183,6 +183,21 @@ handlers['buy-domains'] = async (job) => {
 };
 
 // Buy one local number per site and point it at the voicemail hub.
+// Request HTTPS certificates for already-deployed sites, without rebuilding them.
+handlers['ssl-sites'] = async (job) => {
+  const steps = [];
+  for (const slug of job.sites) {
+    const s = JSON.parse(await readFile(`sites/${slug}.json`, 'utf8'));
+    steps.push(await step(`${s.domain}: ssl`, async () => {
+      const site = await netlify.findSite(`rr-${slug}`);
+      if (!site) throw new Error('no Netlify site');
+      try { await netlify.provisionSsl(site.id); return 'requested'; }
+      catch (e) { if (/certificate parameter/.test(e.message)) return 'already has a certificate'; throw e; }
+    }));
+  }
+  return steps;
+};
+
 handlers['buy-numbers'] = async (job) => {
   if (job.approved !== true) throw new Error('Job not approved');
   if (!job.hubUrl) throw new Error('hubUrl is required');
