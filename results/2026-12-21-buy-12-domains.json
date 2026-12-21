@@ -1,0 +1,325 @@
+{
+  "job": "2026-12-21-buy-12-domains.json",
+  "action": "buy-domains",
+  "ranAt": "2026-12-21T19:59:46.587Z",
+  "ok": true,
+  "steps": [
+    {
+      "name": "buy crawlspacerepairgreenvillesc.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140695,
+        "balanceLeft": 143.71
+      }
+    },
+    {
+      "name": "cloudflare zone crawlspacerepairgreenvillesc.com",
+      "ok": true,
+      "result": {
+        "id": "848d2aa2e49562b12d561f16e61f5b80",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers crawlspacerepairgreenvillesc.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy septicpumpinglakelandflorida.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140698,
+        "balanceLeft": 131.9
+      }
+    },
+    {
+      "name": "cloudflare zone septicpumpinglakelandflorida.com",
+      "ok": true,
+      "result": {
+        "id": "8c14dfd88f4da50a75864853c55a00e5",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers septicpumpinglakelandflorida.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy craneservicemidland.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140699,
+        "balanceLeft": 120.09
+      }
+    },
+    {
+      "name": "cloudflare zone craneservicemidland.com",
+      "ok": true,
+      "result": {
+        "id": "ed3c3262e06a3cd893ef190e44860b75",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers craneservicemidland.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy mobilehomemoversgreenvillesc.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140701,
+        "balanceLeft": 108.28
+      }
+    },
+    {
+      "name": "cloudflare zone mobilehomemoversgreenvillesc.com",
+      "ok": true,
+      "result": {
+        "id": "a0ecc138e55ee1ca7a322ada491a3a2f",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers mobilehomemoversgreenvillesc.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy foundationrepairtulsaoklahoma.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140703,
+        "balanceLeft": 96.47
+      }
+    },
+    {
+      "name": "cloudflare zone foundationrepairtulsaoklahoma.com",
+      "ok": true,
+      "result": {
+        "id": "6d79aae84b42042d8d0351cb1675860a",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers foundationrepairtulsaoklahoma.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy crawlspacerepairchattanooga.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140705,
+        "balanceLeft": 84.66
+      }
+    },
+    {
+      "name": "cloudflare zone crawlspacerepairchattanooga.com",
+      "ok": true,
+      "result": {
+        "id": "38f3d3ef6e7b8f70e19b138d2625fa51",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers crawlspacerepairchattanooga.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy crawlspacerepairknoxville.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140706,
+        "balanceLeft": 72.85
+      }
+    },
+    {
+      "name": "cloudflare zone crawlspacerepairknoxville.com",
+      "ok": true,
+      "result": {
+        "id": "f3dbe649e19c674a8a1893a633f56d40",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers crawlspacerepairknoxville.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy foundationrepairhuntsvillealabama.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140708,
+        "balanceLeft": 61.04
+      }
+    },
+    {
+      "name": "cloudflare zone foundationrepairhuntsvillealabama.com",
+      "ok": true,
+      "result": {
+        "id": "617ac4f10c99d419d504e125f6c3cb4c",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers foundationrepairhuntsvillealabama.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy septicpumpinggreenvillesouthcarolina.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140709,
+        "balanceLeft": 49.23
+      }
+    },
+    {
+      "name": "cloudflare zone septicpumpinggreenvillesouthcarolina.com",
+      "ok": true,
+      "result": {
+        "id": "11250a5cb011d76d8f9f912aba8d6f5a",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers septicpumpinggreenvillesouthcarolina.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy sewerlinerepairknoxville.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140710,
+        "balanceLeft": 37.42
+      }
+    },
+    {
+      "name": "cloudflare zone sewerlinerepairknoxville.com",
+      "ok": true,
+      "result": {
+        "id": "01c91019cf7099e364bbdb5bb943357d",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers sewerlinerepairknoxville.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy septicpumpingboiseid.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140711,
+        "balanceLeft": 25.61
+      }
+    },
+    {
+      "name": "cloudflare zone septicpumpingboiseid.com",
+      "ok": true,
+      "result": {
+        "id": "0596dfc470d5041b10e799df806abc79",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers septicpumpingboiseid.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy sewerlinerepairboise.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140713,
+        "balanceLeft": 13.8
+      }
+    },
+    {
+      "name": "cloudflare zone sewerlinerepairboise.com",
+      "ok": true,
+      "result": {
+        "id": "38a36e75aa81ca4ba104b11ea1c022b1",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers sewerlinerepairboise.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "total spent",
+      "ok": true,
+      "result": "$141.72"
+    }
+  ]
+}
