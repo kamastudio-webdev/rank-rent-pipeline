@@ -1,0 +1,10 @@
+{
+  "action": "deploy-sites",
+  "netlifyAccount": "matthew-woodring",
+  "sites": [
+    "crawl-space-encapsulation-huntsville-al",
+    "mold-remediation-mobile-al",
+    "hurricane-shutters-mobile-al",
+    "storm-shelters-springfield-mo"
+  ]
+}
