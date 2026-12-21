@@ -96,7 +96,7 @@ const nav = [
   <footer>
     <div class="wrap">
       <p><strong>{s.brand}</strong> serves {s.city}, {s.state} and nearby communities.</p>
-      <p>{s.disclosure}</p>
+      <p style="font-size:12px;opacity:.75">{s.disclosure}</p>
       {photos.length > 0 && <p class="credit" style="color:inherit;opacity:.75">Photos: {photos.map((p, i) => <>{i > 0 && ', '}<a href={`${p.photographerUrl}?utm_source=rank_rent&utm_medium=referral`}>{p.photographer}</a></>)} on <a href="https://unsplash.com/?utm_source=rank_rent&utm_medium=referral">Unsplash</a></p>}
       <p><a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></p>
     </div>

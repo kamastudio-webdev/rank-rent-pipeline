@@ -1,0 +1,6 @@
+{
+  "action": "deploy-sites",
+  "netlifyAccount": "matthew-woodring",
+  "searchConsole": false,
+  "sites": ["pensacola-hurricane-shutters", "foundation-repair-mobile-al", "well-pump-repair-ocala-fl", "storm-shelters-tulsa-ok"]
+}
