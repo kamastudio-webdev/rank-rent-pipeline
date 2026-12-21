@@ -1,0 +1,144 @@
+{
+  "slug": "foundation-repair-mobile-al",
+  "domain": "foundationrepairmobileal.com",
+  "brand": "Foundation Repair Mobile AL",
+  "niche": "Foundation Repair",
+  "city": "Mobile",
+  "state": "AL",
+  "phone": "+12516204565",
+  "phoneDisplay": "(251) 620-4565",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG6zOtGSQYUSQJO2",
+  "analyticsToken": "",
+  "disclosure": "Foundation Repair Mobile AL is a local referral service. We pass your request to an independent, licensed and insured foundation contractor serving Mobile and Baldwin counties. We don't perform repairs ourselves.",
+  "seo": {
+    "homeTitle": "Foundation Repair in Mobile, AL | Free Inspections and Quotes",
+    "homeDescription": "Slab and pier-and-beam foundation repair for Mobile, Daphne, Fairhope and Saraland homes: piering, leveling, crack repair and drainage. Free quotes."
+  },
+  "hero": {
+    "headline": "Foundation repair for Mobile homes, slab or pier-and-beam",
+    "sub": "Sticking doors, cracked brick, sloping floors? Tell us what you're seeing and a licensed local foundation contractor will inspect and quote."
+  },
+  "intro": [
+    "Mobile averages about 66 inches of rain a year, according to the City of Mobile, which puts it among the wettest cities in the country. All that water soaking into the ground and then drying out during hot spells is hard on foundations.",
+    "Most foundation trouble here shows up slowly: a door that starts to stick, a stair-step crack in brick, a floor that slopes toward one corner. Caught early, many of these are fixed with drainage changes or a few piers. Left alone, they get more expensive every year.",
+    "This site explains the common repairs, what they cost, and how to get an honest inspection from a contractor who works on both modern slabs and Mobile's older pier-and-beam homes."
+  ],
+  "services": [
+    {
+      "slug": "slab-foundation-repair",
+      "name": "Slab Foundation Repair",
+      "summary": "Stabilizing and lifting concrete slab homes with steel push piers or helical piers driven to firmer soil.",
+      "body": [
+        "Most homes built in West Mobile, Tillmans Corner and the newer parts of Baldwin County sit on concrete slabs. When part of the soil under a slab compacts or washes out, that section settles, and the house shows it as cracks in drywall and brick and gaps around doors and windows.",
+        "The usual fix is piering: steel piers are driven or screwed down beside or under the footing until they reach load-bearing soil, then the slab is lifted back toward level and held there. The number of piers depends on how much of the house is moving.",
+        "A good contractor also looks at why it settled. Gutters dumping water at the foundation, a downhill yard that holds water, or a leaking plumbing line under the slab all need fixing, or the repair won't last."
+      ],
+      "signs": [
+        "Stair-step cracks in exterior brick",
+        "Doors and windows that stick or won't latch",
+        "Cracks in drywall above doors and at ceiling corners",
+        "Gaps where walls meet the floor or ceiling"
+      ]
+    },
+    {
+      "slug": "pier-and-beam-repair",
+      "name": "Pier-and-Beam and Crawl Space Repair",
+      "summary": "Leveling raised homes: resetting or replacing piers, shimming, and replacing rotted sills and beams.",
+      "body": [
+        "Many older Mobile houses, especially in Midtown and the historic districts like Oakleigh and Old Dauphin Way, sit on brick or block piers over a crawl space. Humid air and wet soil under these homes lead to sinking piers, rotted wood and bouncy or sloping floors.",
+        "Repairs range from re-shimming and adding support jacks under sagging beams to replacing failed piers and rotted sill plates. Because the crawl space is open, these jobs are often less disruptive than slab work.",
+        "Moisture control is half the job here. A vapor barrier, working vents or a sealed crawl space, and drainage away from the house keep the wood dry so the repair holds."
+      ],
+      "signs": [
+        "Bouncy, soft or sloping floors",
+        "Gaps under baseboards or between floor and walls",
+        "Musty smell or standing water under the house",
+        "Visible rot or termite damage on beams and sills"
+      ]
+    },
+    {
+      "slug": "foundation-crack-repair",
+      "name": "Foundation Crack Repair",
+      "summary": "Sealing and monitoring cracks in slabs and stem walls, and telling cosmetic cracks from structural ones.",
+      "body": [
+        "Not every crack is a foundation problem. Thin, hairline cracks in a slab or concrete are common as concrete cures and usually just need sealing. Cracks that are wider at one end, step through brick, or keep growing are signs of movement and need a closer look.",
+        "Small cracks are sealed with epoxy or polyurethane to keep water and insects out. For cracks caused by settlement, sealing alone won't fix anything; the cause has to be addressed first.",
+        "Contractors often recommend marking crack ends with a pencil and date, then checking again in a few months. Growth means movement."
+      ],
+      "signs": [
+        "Cracks wider than about a quarter inch",
+        "Cracks that are wider at one end than the other",
+        "Cracks that have grown since you first noticed them"
+      ]
+    },
+    {
+      "slug": "drainage-and-moisture-control",
+      "name": "Drainage and Moisture Control",
+      "summary": "Gutters, downspout extensions, grading and French drains that keep Mobile's heavy rain away from the foundation.",
+      "body": [
+        "With rain this frequent, where the water goes matters more than almost anything else. Water that pools along the foundation softens the soil under it, and soil that's alternately soaked and dried moves.",
+        "Common fixes are gutter repairs, downspout extensions that carry water several feet from the house, regrading so the yard slopes away, and French drains or catch basins for yards that hold water.",
+        "Drainage work costs far less than structural repair and is often the first thing a contractor recommends when movement is minor."
+      ],
+      "signs": [
+        "Water standing near the house after storms",
+        "Downspouts emptying right at the foundation",
+        "Soil washed out from under slab edges",
+        "Damp crawl space or mildew on lower walls"
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "The contractors we work with serve Mobile County and the Eastern Shore of Baldwin County. Structural repairs inside city limits may need a permit from the City of Mobile; your contractor will tell you if yours does and handle it.",
+      "Older raised homes are concentrated in Midtown and downtown historic districts, while most newer slab homes are in West Mobile and the suburbs."
+    ],
+    "places": ["Mobile", "Midtown", "Spring Hill", "West Mobile", "Tillmans Corner", "Theodore", "Semmes", "Saraland", "Satsuma", "Chickasaw", "Prichard", "Daphne", "Spanish Fort", "Fairhope"]
+  },
+  "localNotes": [
+    {
+      "title": "Rain, then heat",
+      "body": "Mobile's soils go through long wet stretches followed by hot, dry spells. Soil that swells when wet and shrinks when dry moves the foundation a little each cycle, which is why cracks often appear or grow after a dry summer."
+    },
+    {
+      "title": "Historic homes need a careful hand",
+      "body": "Homes in Mobile's historic districts often have original brick piers and old-growth framing. Look for a contractor who has worked on older raised houses, and if your home is in a historic district, ask whether any visible exterior changes need review first."
+    },
+    {
+      "title": "Insurance usually won't pay for settling",
+      "body": "Standard homeowners policies generally exclude gradual foundation damage from soil movement. A sudden covered event, like a burst pipe that washes out soil, can be an exception. Read your policy before assuming either way."
+    },
+    {
+      "title": "Get the cause fixed, not just the crack",
+      "body": "A good inspection explains why the foundation moved: drainage, plumbing leaks, tree roots or poorly compacted fill. Any quote that skips the cause and only patches the symptoms is worth a second opinion."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Nationally, foundation repair averages about $5,165, with most jobs between $2,220 and $8,112, according to Angi's 2025 cost data. Small crack repairs can cost a few hundred dollars, while major lifting jobs can run well over $20,000.",
+      "In Mobile, drainage problems are common, so many repairs combine some structural work with drainage fixes that keep it from happening again."
+    ],
+    "rows": [
+      { "item": "Crack sealing", "range": "$250 to $800" },
+      { "item": "Slab jacking (mudjacking)", "range": "$500 to $1,300" },
+      { "item": "Piering, per pier", "range": "$1,000 to $3,000" },
+      { "item": "Drainage system", "range": "$2,800 to $6,500" },
+      { "item": "Bowing wall repair", "range": "$4,000 to $12,000" },
+      { "item": "Structural report", "range": "$300 to $1,000" }
+    ],
+    "note": "National ranges from Angi's 2025 foundation repair cost guide. Your contractor's written quote after inspection is the only number to rely on."
+  },
+  "faqs": [
+    { "q": "How do I know if my foundation needs repair?", "a": "Watch for doors and windows that start sticking, stair-step cracks in brick, cracks above door frames, sloping or bouncy floors, and gaps between walls and floors or ceilings. One sign alone may be minor; several together usually mean movement worth inspecting." },
+    { "q": "Is a hairline crack in my slab a problem?", "a": "Usually not. Hairline cracks are common as concrete cures. Cracks wider than about a quarter inch, uneven cracks, or cracks that keep growing deserve an inspection." },
+    { "q": "Does homeowners insurance cover foundation repair in Alabama?", "a": "Gradual settling from soil movement is usually excluded. Damage from a sudden covered event, like a burst pipe, may be covered. Check your policy and ask your agent." },
+    { "q": "How long does foundation repair take?", "a": "Many piering jobs take one to three days. Pier-and-beam leveling can be similar. Drainage work is often done in a day or two. Larger jobs, permits or engineering reports add time." },
+    { "q": "Should I get a structural engineer?", "a": "For major movement, or if you're buying or selling, an independent engineer's report gives you an unbiased view of what's needed. For smaller jobs, an experienced contractor's inspection is usually enough to start." },
+    { "q": "Will repairs come with a warranty?", "a": "Most piering systems come with a written warranty, often transferable to a buyer. Ask what it covers, for how long, and whether it transfers before you sign." }
+  ],
+  "about": [
+    "Foundation Repair Mobile AL is a small local referral service for homeowners in Mobile and Baldwin counties. We built this site to explain foundation problems and costs in plain language and to make it easy to reach a qualified contractor.",
+    "When you call or send the form, we pass your request to an independent, licensed and insured local foundation contractor who inspects and quotes. You deal with them directly and never pay us anything."
+  ]
+}

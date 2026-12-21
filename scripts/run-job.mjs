@@ -3,6 +3,7 @@
 // Spending jobs refuse to run unless the job carries "approved": true and a max spend.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { basename } from 'node:path';
+import { execSync } from 'node:child_process';
 import * as porkbun from './lib/porkbun.mjs';
 import * as cf from './lib/cloudflare.mjs';
 import * as netlify from './lib/netlify.mjs';
@@ -22,6 +23,69 @@ async function step(name, fn) {
 }
 
 const handlers = {
+  // Builds and publishes sites: Netlify site + custom domain, Cloudflare DNS, analytics,
+  // Search Console verification and sitemap. Spends nothing.
+  async 'deploy-sites'(job) {
+    const steps = [];
+    const accountSlug = job.netlifyAccount;
+    for (const slug of job.sites) {
+      const path = `sites/${slug}.json`;
+      const s = JSON.parse(await readFile(path, 'utf8'));
+      const d = s.domain;
+      const zone = await cf.findZone(d);
+      if (!zone) { steps.push({ name: `${d}: zone`, ok: false, error: 'no Cloudflare zone' }); continue; }
+
+      steps.push(await step(`${d}: analytics`, async () => {
+        const a = await cf.ensureAnalytics(d);
+        if (a.site_token && s.analyticsToken !== a.site_token) {
+          s.analyticsToken = a.site_token;
+          await writeFile(path, JSON.stringify(s, null, 2) + '\n');
+        }
+        return Boolean(s.analyticsToken);
+      }));
+
+      const built = await step(`${d}: build`, async () => {
+        execSync(`npx astro build --outDir ../build/${slug}`, { cwd: 'site', env: { ...process.env, SITE: slug }, stdio: 'inherit' });
+        execSync(`rm -f ../${slug}.zip && zip -qr ../${slug}.zip .`, { cwd: `build/${slug}` });
+        return 'ok';
+      });
+      steps.push(built);
+      if (!built.ok) continue;
+
+      let site;
+      const made = await step(`${d}: netlify site`, async () => {
+        site = await netlify.ensureSite(`rr-${slug}`, d, accountSlug);
+        return site.name;
+      });
+      steps.push(made);
+      if (!made.ok) continue;
+
+      steps.push(await step(`${d}: dns to netlify`, async () => { await cf.pointToNetlify(zone.id, d, site.name); return 'ok'; }));
+      steps.push(await step(`${d}: deploy`, async () => {
+        const r = await netlify.deployZip(site.id, await readFile(`build/${slug}.zip`));
+        return { state: r.state, url: site.ssl_url || site.url };
+      }));
+      steps.push(await step(`${d}: ssl`, async () => { await netlify.provisionSsl(site.id); return 'requested'; }));
+
+      if (job.searchConsole !== false) {
+        steps.push(await step(`${d}: search console`, async () => {
+          const token = await google.dnsToken(d);
+          await cf.upsertRecord(zone.id, { type: 'TXT', name: d, content: token });
+          let last;
+          for (let i = 0; i < 6; i++) {
+            await new Promise((r) => setTimeout(r, 10000));
+            try { await google.verify(d, process.env.GOOGLE_OWNER_EMAIL); last = null; break; } catch (e) { last = e; }
+          }
+          if (last) throw last;
+          await google.addProperty(d);
+          await google.submitSitemap(d);
+          return 'verified, property added, sitemap submitted';
+        }));
+      }
+    }
+    return steps;
+  },
+
   // Read-only: proves every key works and previews prices/numbers. Spends nothing.
   async dryrun(job) {
     const steps = [];

@@ -3,3 +3,4 @@ dist/
 .astro/
 *.zip
 .env
+build/

@@ -1,0 +1,141 @@
+{
+  "slug": "pensacola-hurricane-shutters",
+  "domain": "pensacolahurricaneshutters.com",
+  "brand": "Pensacola Hurricane Shutters",
+  "niche": "Hurricane Shutters",
+  "city": "Pensacola",
+  "state": "FL",
+  "phone": "+18508053585",
+  "phoneDisplay": "(850) 805-3585",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG6zOtGSQYUSQJO2",
+  "analyticsToken": "",
+  "disclosure": "Pensacola Hurricane Shutters is a local referral service. We pass your request to an independent, licensed and insured shutter contractor who serves Escambia and Santa Rosa counties. We don't do the installation ourselves.",
+  "seo": {
+    "homeTitle": "Hurricane Shutters in Pensacola, FL | Free Quotes",
+    "homeDescription": "Accordion, roll-down, storm panel and Bahama shutters for Pensacola, Gulf Breeze and Perdido Key homes. Code-approved products, permits handled, free quotes."
+  },
+  "hero": {
+    "headline": "Hurricane shutters for Pensacola homes, installed before the next storm",
+    "sub": "Tell us about your windows and doors and a licensed local installer will measure, quote and handle the permit. Quotes are free."
+  },
+  "intro": [
+    "Pensacola has learned the hard way what a major hurricane can do. Ivan in 2004 and Sally in 2020 both tore through Escambia County, and the homes that came through best were the ones with every opening covered before the wind arrived.",
+    "Shutters protect more than glass. Once a window or slider breaks, wind pressure gets inside the house and pushes up on the roof from below, which is how a broken window turns into a lost roof. Covering openings is one of the cheapest ways to keep that from happening.",
+    "This site helps Pensacola-area homeowners compare shutter types, understand what they cost here, and get a quote from an installer who works with Florida-approved products and pulls the right permit."
+  ],
+  "services": [
+    {
+      "slug": "accordion-shutters",
+      "name": "Accordion Shutters",
+      "summary": "Fold-out aluminum shutters that stay mounted beside each window and close in minutes. A common choice for sliders and second-floor windows.",
+      "body": [
+        "Accordion shutters are permanently mounted in tracks on either side of the opening. When a storm is coming you unlock them, pull the two halves together and lock them in the middle. Nothing has to be stored in the garage or carried up a ladder.",
+        "They suit wide openings like sliding glass doors and lanai entries, and second-story windows that would be dangerous to cover with panels. On Pensacola Beach and Perdido Key, where owners are often away when a storm forms, a neighbor or property manager can close them quickly.",
+        "The tradeoff is appearance: the stacked shutter is visible beside the window all year. Most installers offer white, ivory and bronze finishes to blend with trim."
+      ],
+      "signs": [
+        "You have sliding doors or wide openings that panels don't cover well",
+        "You can't safely climb a ladder to install panels on upper windows",
+        "You want shutters that one person can close in under an hour"
+      ]
+    },
+    {
+      "slug": "roll-down-shutters",
+      "name": "Roll-Down Shutters",
+      "summary": "Motorized or manual shutters that roll down from a box above the window. The fastest to deploy, with added security and shade.",
+      "body": [
+        "Roll-down shutters sit in a compact housing above the window or door and roll down along side tracks. Motorized versions close at the push of a button, and many can run off a battery backup or manual crank when the power is already out.",
+        "Because they're so easy to use, many Pensacola owners close them for security when traveling and for heat control on west-facing glass in summer, not just during hurricane season.",
+        "They cost the most of the common shutter types, so they're usually chosen for the openings used most, like a back slider, with less expensive protection elsewhere."
+      ],
+      "signs": [
+        "You want protection you can close in seconds without tools",
+        "You travel or own a second home and want remote or one-button closing",
+        "You'd also like shade and security from the same product"
+      ]
+    },
+    {
+      "slug": "storm-panels",
+      "name": "Storm Panels",
+      "summary": "Removable aluminum or clear polycarbonate panels that bolt or slide into tracks. The lowest-cost code-approved option.",
+      "body": [
+        "Storm panels are corrugated aluminum, steel or clear polycarbonate sheets that attach to permanent headers and sills or to anchors around each opening. They come down after the storm and store flat in a garage or shed.",
+        "They're the least expensive way to protect a whole house with tested, approved products, which makes them popular for full-coverage jobs and rental homes. Clear panels let light in while they're up, which matters when the power is out for days.",
+        "The downside is labor: someone has to carry and fasten every panel before each storm. Labeling panels by window during installation saves a lot of time later."
+      ],
+      "signs": [
+        "You want to cover every opening on a tight budget",
+        "You have garage or shed space to store panels",
+        "You're comfortable putting them up yourself before a storm"
+      ]
+    },
+    {
+      "slug": "bahama-and-colonial-shutters",
+      "name": "Bahama and Colonial Shutters",
+      "summary": "Decorative shutters that also close for storms. Bahama shutters hinge at the top; colonial shutters close from the sides.",
+      "body": [
+        "Bahama shutters are hinged at the top and prop out at an angle, giving shade and privacy every day, then drop down and lock over the window for a storm. Colonial shutters hang beside the window like traditional shutters and swing closed.",
+        "They're a good fit for older homes in East Hill, North Hill and downtown Pensacola where owners want protection that looks like part of the architecture. Only use models with Florida product approval for windborne debris; purely decorative shutters don't count.",
+        "They cost more per window than panels and don't suit very wide openings, so they're often paired with accordion or roll-down shutters on sliders."
+      ],
+      "signs": [
+        "Looks matter and you want shutters that complement the house",
+        "You'd use daily shade on sunny windows",
+        "Your openings are standard window sizes rather than wide sliders"
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "Installers we work with cover Pensacola and the surrounding parts of Escambia and Santa Rosa counties. Permits are handled by Escambia County for unincorporated areas and by the City of Pensacola inside city limits, and the installer pulls whichever applies.",
+      "Beach and barrier island homes on Pensacola Beach and Perdido Key often need higher-rated products and earlier scheduling, so ask early in the year."
+    ],
+    "places": ["Pensacola", "East Hill", "Cordova Park", "Warrington", "Ferry Pass", "Bellview", "Myrtle Grove", "Cantonment", "Gulf Breeze", "Pensacola Beach", "Perdido Key", "Pace", "Milton", "Navarre"]
+  },
+  "localNotes": [
+    {
+      "title": "Use products with Florida approval",
+      "body": "Shutters sold for storm protection in Florida should carry a Florida Product Approval number for windborne debris protection. Ask the installer for the approval number on your quote and keep it with your house records; you'll want it for permits and for a wind mitigation inspection."
+    },
+    {
+      "title": "Permits in Escambia County and Pensacola",
+      "body": "Escambia County Building Services issues permits for unincorporated areas (850-595-3550), and the City of Pensacola handles homes inside city limits. A licensed installer normally pulls the permit as part of the job; if someone suggests skipping it, find another installer."
+    },
+    {
+      "title": "Shutters can lower your insurance",
+      "body": "Florida insurers have to offer wind mitigation discounts, and protected openings are one of the items a wind mitigation inspector records. After installation, a new inspection can show the protection and may reduce the wind portion of your premium."
+    },
+    {
+      "title": "Book before June",
+      "body": "Hurricane season runs June 1 to November 30. Installers fill up once a storm shows up in the forecast, and custom shutters take weeks to fabricate, so winter and spring are the time to order."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Nationally, homeowners spend about $3,659 on hurricane shutters on average, with most jobs between $1,473 and $5,856, according to Angi's 2025 cost data. The total depends mostly on the shutter type and how many square feet of glass you're covering.",
+      "Pensacola homes often have large sliders and lanai openings, which push costs toward the upper end. Most installers quote per opening after measuring."
+    ],
+    "rows": [
+      { "item": "Storm panels (aluminum or polycarbonate)", "range": "$10 to $20 per sq ft" },
+      { "item": "Accordion shutters", "range": "$15 to $30 per sq ft" },
+      { "item": "Bahama shutters", "range": "$20 to $35 per sq ft" },
+      { "item": "Colonial shutters", "range": "$25 to $35 per sq ft" },
+      { "item": "Roll-down shutters", "range": "$25 to $60 per sq ft" },
+      { "item": "Permit, where required", "range": "$50 to $200" }
+    ],
+    "note": "National ranges from Angi's 2025 hurricane shutter cost guide. Your installer's written quote after measuring is the only number to rely on."
+  },
+  "faqs": [
+    { "q": "Do I need a permit for hurricane shutters in Pensacola?", "a": "Permanent shutter installations generally need a building permit, from Escambia County for unincorporated areas or the City of Pensacola inside city limits. Your installer should pull it and include the fee in the quote." },
+    { "q": "Are shutters better than impact windows?", "a": "Impact windows protect all the time with nothing to close, but they cost considerably more per opening. Shutters protect just as well when closed and cost less, which is why many homes use a mix: impact glass on hard-to-reach windows and shutters elsewhere." },
+    { "q": "Is plywood good enough?", "a": "Properly fastened plywood is better than nothing, but it's heavy, has to be cut and stored, and isn't a tested, approved product, so it usually won't count toward insurance discounts. Most homeowners who board up once buy real shutters afterward." },
+    { "q": "How long does installation take?", "a": "Measuring takes about an hour. Custom shutters are then fabricated, which often takes several weeks, and installation of a typical house takes one to two days. Order well before hurricane season." },
+    { "q": "Will shutters lower my homeowners insurance?", "a": "Often, yes. Florida insurers must offer wind mitigation credits, and protected openings are part of that inspection. Get a new wind mitigation inspection after installation and send it to your insurer." },
+    { "q": "Can I get help paying for shutters?", "a": "Florida's My Safe Florida Home program has offered free hurricane inspections and matching grants for qualifying homeowners. Funding and eligibility change from year to year, so check the program's current rules before you sign a contract." }
+  ],
+  "about": [
+    "Pensacola Hurricane Shutters is a small local referral service for homeowners in Escambia and Santa Rosa counties. We built this site to explain shutter options and costs plainly and to make it easy to reach an installer.",
+    "When you call or send the form, we pass your request to an independent, licensed and insured local contractor who measures, quotes and installs. You deal with them directly and never pay us anything."
+  ]
+}
