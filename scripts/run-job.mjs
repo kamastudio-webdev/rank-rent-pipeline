@@ -1,7 +1,7 @@
 // Runs one job file from jobs/ and writes results/<same name>.json.
 // Jobs are committed to the repo; GitHub Actions runs them with the repo secrets.
 // Spending jobs refuse to run unless the job carries "approved": true and a max spend.
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { basename } from 'node:path';
 import { execSync } from 'node:child_process';
 import * as porkbun from './lib/porkbun.mjs';
@@ -9,6 +9,9 @@ import * as cf from './lib/cloudflare.mjs';
 import * as netlify from './lib/netlify.mjs';
 import * as twilio from './lib/twilio.mjs';
 import * as google from './lib/google.mjs';
+import * as bing from './lib/bing.mjs';
+import * as indexnow from './lib/indexnow.mjs';
+import { checkContent, checkBuild } from './check-sites.mjs';
 
 const file = process.argv[2];
 if (!file) throw new Error('usage: node scripts/run-job.mjs jobs/<name>.json');
@@ -25,6 +28,8 @@ async function step(name, fn) {
 const handlers = {
   // Builds and publishes sites: Netlify site + custom domain, Cloudflare DNS, analytics,
   // Search Console verification and sitemap. Spends nothing.
+  // Refuses sites whose local content or built pages fail scripts/check-sites.mjs.
+  // "resubmitSitemaps": true tells Google again; "indexNow": true tells Bing which pages changed.
   async 'deploy-sites'(job) {
     const steps = [];
     const accountSlug = job.netlifyAccount;
@@ -32,11 +37,19 @@ const handlers = {
       const path = `sites/${slug}.json`;
       const s = JSON.parse(await readFile(path, 'utf8'));
       const d = s.domain;
+      const content = await step(`${d}: content check`, async () => {
+        const problems = checkContent([slug]);
+        if (problems.length) throw new Error(problems.join('; '));
+        return 'ok';
+      });
+      steps.push(content);
+      if (!content.ok) continue;
       const zone = await cf.findZone(d);
       if (!zone) { steps.push({ name: `${d}: zone`, ok: false, error: 'no Cloudflare zone' }); continue; }
 
       steps.push(await step(`${d}: analytics`, async () => {
         if (s.analyticsToken) return true;
+        if (job.analytics === false) return 'skipped: Web Analytics allows 10 sites per account';
         const a = await cf.ensureAnalytics(d);
         if (a.site_token && s.analyticsToken !== a.site_token) {
           s.analyticsToken = a.site_token;
@@ -47,6 +60,8 @@ const handlers = {
 
       const built = await step(`${d}: build`, async () => {
         execSync(`npx astro build --outDir ../build/${slug}`, { cwd: 'site', env: { ...process.env, SITE: slug }, stdio: 'inherit' });
+        const problems = checkBuild(slug);
+        if (problems.length) throw new Error(problems.slice(0, 10).join('; '));
         execSync(`rm -f ../${slug}.zip && zip -qr ../${slug}.zip .`, { cwd: `build/${slug}` });
         return 'ok';
       });
@@ -89,7 +104,10 @@ const handlers = {
           await google.submitSitemap(d);
           return 'verified, property added, sitemap submitted';
         }));
+      } else if (job.resubmitSitemaps) {
+        steps.push(await step(`${d}: sitemap to Google`, async () => { await google.submitSitemap(d); return 'submitted'; }));
       }
+      if (job.indexNow) steps.push(await step(`${d}: IndexNow`, () => indexnow.submit(d)));
     }
     return steps;
   },
@@ -161,6 +179,7 @@ handlers['buy-domains'] = async (job) => {
     if (!c.available || c.premium) { steps.push({ name: `skip ${d}`, ok: false, error: 'not available or premium' }); continue; }
     if (c.priceCents > maxEach || spent + c.priceCents > maxTotal) { steps.push({ name: `skip ${d}`, ok: false, error: `price $${c.priceCents / 100} is over the cap` }); continue; }
     const bought = await step(`buy ${d}`, async () => {
+      await new Promise((r) => setTimeout(r, 2000)); // Porkbun allows one create per second
       const r = await porkbun.register(d, c.priceCents);
       return { status: r.status, cost: r.cost / 100, orderId: r.orderId, balanceLeft: r.balance !== undefined ? r.balance / 100 : undefined };
     });
@@ -181,6 +200,72 @@ handlers['buy-domains'] = async (job) => {
 };
 
 // Buy one local number per site and point it at the voicemail hub.
+// Request HTTPS certificates for already-deployed sites, without rebuilding them.
+handlers['ssl-sites'] = async (job) => {
+  const steps = [];
+  for (const slug of job.sites) {
+    const s = JSON.parse(await readFile(`sites/${slug}.json`, 'utf8'));
+    steps.push(await step(`${s.domain}: ssl`, async () => {
+      const site = await netlify.findSite(`rr-${slug}`);
+      if (!site) throw new Error('no Netlify site');
+      try { await netlify.provisionSsl(site.id); return 'requested'; }
+      catch (e) { if (/certificate parameter/.test(e.message)) return 'already has a certificate'; throw e; }
+    }));
+  }
+  return steps;
+};
+
+// Confirm each site is a Search Console property, (re)submit its sitemap, and report what Google has.
+handlers['check-search-console'] = async (job) => {
+  const steps = [];
+  const props = await google.listSites();
+  const slugs = job.sites || (await readdir('sites')).filter((f) => f.endsWith('.json') && !f.startsWith('_')).map((f) => f.slice(0, -5));
+  for (const slug of slugs) {
+    const s = JSON.parse(await readFile(`sites/${slug}.json`, 'utf8'));
+    steps.push(await step(`${s.domain}: search console`, async () => {
+      const p = props.find((x) => x.siteUrl === `sc-domain:${s.domain}`);
+      if (!p) throw new Error('not a Search Console property for the service account');
+      await google.submitSitemap(s.domain);
+      const maps = await google.listSitemaps(s.domain);
+      const m = maps[0] || {};
+      return { permission: p.permissionLevel, sitemap: m.path, lastSubmitted: m.lastSubmitted, lastDownloaded: m.lastDownloaded, pending: m.isPending, errors: m.errors, warnings: m.warnings };
+    }));
+  }
+  return steps;
+};
+
+// Add each site to Bing Webmaster Tools, prove ownership through DNS and submit its sitemap.
+handlers['setup-bing'] = async (job) => {
+  const steps = [];
+  const domains = [];
+  for (const slug of job.sites) domains.push(JSON.parse(await readFile(`sites/${slug}.json`, 'utf8')).domain);
+
+  let known = await bing.listSites();
+  for (const d of domains) {
+    if (!bing.findSite(known, d)) steps.push(await step(`${d}: add to Bing`, async () => { await bing.addSite(d); return 'added'; }));
+  }
+  known = await bing.listSites();
+  const pending = domains.filter((d) => !bing.findSite(known, d)?.IsVerified);
+  for (const d of pending) {
+    steps.push(await step(`${d}: Bing DNS record`, async () => {
+      const site = bing.findSite(known, d);
+      if (!site) throw new Error('not in the Bing account');
+      await bing.addVerificationRecord(d, site);
+      return 'ok';
+    }));
+  }
+  if (pending.length) await new Promise((r) => setTimeout(r, 30000));
+  for (const d of domains) {
+    if (pending.includes(d)) {
+      const v = await step(`${d}: Bing verification`, () => bing.verify(d));
+      steps.push(v);
+      if (!v.ok) continue;
+    }
+    steps.push(await step(`${d}: sitemap to Bing`, async () => { await bing.submitSitemap(d); return 'submitted'; }));
+  }
+  return steps;
+};
+
 handlers['buy-numbers'] = async (job) => {
   if (job.approved !== true) throw new Error('Job not approved');
   if (!job.hubUrl) throw new Error('hubUrl is required');

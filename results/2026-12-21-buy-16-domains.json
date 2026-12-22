@@ -1,0 +1,273 @@
+{
+  "job": "2026-12-21-buy-16-domains.json",
+  "action": "buy-domains",
+  "ranAt": "2026-12-21T19:00:45.250Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "buy crawlspaceencapsulationhuntsvilleal.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspaceencapsulationhuntsvilleal.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of crawlspaceencapsulationhuntsvilleal.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; "
+    },
+    {
+      "name": "buy moldremediationmobile.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/moldremediationmobile.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of moldremediationmobile.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this on"
+    },
+    {
+      "name": "buy moldremediationmobileal.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/moldremediationmobileal.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of moldremediationmobileal.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this "
+    },
+    {
+      "name": "buy hurricaneshuttersmobileal.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/hurricaneshuttersmobileal.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of hurricaneshuttersmobileal.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay thi"
+    },
+    {
+      "name": "buy hurricaneshuttersmobile.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/hurricaneshuttersmobile.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of hurricaneshuttersmobile.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this "
+    },
+    {
+      "name": "buy stormsheltersspringfieldmo.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/stormsheltersspringfieldmo.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of stormsheltersspringfieldmo.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay th"
+    },
+    {
+      "name": "buy springfieldstormshelters.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/springfieldstormshelters.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of springfieldstormshelters.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this"
+    },
+    {
+      "name": "buy crawlspacerepairgreenvillesc.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspacerepairgreenvillesc.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of crawlspacerepairgreenvillesc.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay "
+    },
+    {
+      "name": "skip greenvillecrawlspacerepair.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy crawlspaceencapsulationupstatesc.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspaceencapsulationupstatesc.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of crawlspaceencapsulationupstatesc.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or "
+    },
+    {
+      "name": "skip greenvillesccrawlspace.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy crawlspacepros-greenville.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspacepros-greenville.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of crawlspacepros-greenville.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay thi"
+    },
+    {
+      "name": "buy septicpumpinglakelandflorida.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/septicpumpinglakelandflorida.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of septicpumpinglakelandflorida.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay "
+    },
+    {
+      "name": "skip lakelandseptictankpumping.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "skip septictankpumpinglakelandfl.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy polkcountysepticpumping.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/polkcountysepticpumping.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of polkcountysepticpumping.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this "
+    },
+    {
+      "name": "skip lakelandsepticpros.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy craneservicemidland.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/craneservicemidland.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of craneservicemidland.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this one "
+    },
+    {
+      "name": "buy midlandcraneservice.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/midlandcraneservice.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of midlandcraneservice.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this one "
+    },
+    {
+      "name": "buy mobilehomemoversgreenvillesc.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/mobilehomemoversgreenvillesc.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of mobilehomemoversgreenvillesc.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay "
+    },
+    {
+      "name": "buy greenvillemobilehomemovers.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/greenvillemobilehomemovers.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of greenvillemobilehomemovers.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay th"
+    },
+    {
+      "name": "buy foundationrepairtulsaoklahoma.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/foundationrepairtulsaoklahoma.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of foundationrepairtulsaoklahoma.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay"
+    },
+    {
+      "name": "skip tulsafoundationrepairpros.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "skip tulsafoundationexperts.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "skip foundationrepairbrokenarrow.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "skip greencountryfoundationrepair.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy crawlspacerepairchattanooga.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspacerepairchattanooga.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of crawlspacerepairchattanooga.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay t"
+    },
+    {
+      "name": "skip chattanoogacrawlspacerepair.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy crawlspacechattanoogatn.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspacechattanoogatn.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of crawlspacechattanoogatn.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this "
+    },
+    {
+      "name": "skip chattanoogacrawlspacepros.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy crawlspaceencapsulationchattanoogatennessee.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspaceencapsulationchattanoogatennessee.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of crawlspaceencapsulationchattanoogatennessee.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase "
+    },
+    {
+      "name": "buy crawlspacerepairknoxville.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspacerepairknoxville.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of crawlspacerepairknoxville.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay thi"
+    },
+    {
+      "name": "skip knoxvillecrawlspacerepair.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy crawlspaceknoxvilletn.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspaceknoxvilletn.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of crawlspaceknoxvilletn.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this on"
+    },
+    {
+      "name": "skip knoxvillecrawlspacepros.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy eastenncrawlspace.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/eastenncrawlspace.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of eastenncrawlspace.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this one di"
+    },
+    {
+      "name": "buy foundationrepairhuntsvillealabama.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/foundationrepairhuntsvillealabama.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of foundationrepairhuntsvillealabama.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or"
+    },
+    {
+      "name": "skip huntsvillefoundationrepairpros.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "skip foundationrepairmadisonal.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "skip northalabamafoundationrepair.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "skip huntsvillefoundationexperts.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy septicpumpinggreenvillesouthcarolina.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/septicpumpinggreenvillesouthcarolina.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of septicpumpinggreenvillesouthcarolina.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself;"
+    },
+    {
+      "name": "buy greenvilleseptictankpumping.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/greenvilleseptictankpumping.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of greenvilleseptictankpumping.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay t"
+    },
+    {
+      "name": "buy upstatescsepticpumping.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/upstatescsepticpumping.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of upstatescsepticpumping.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this o"
+    },
+    {
+      "name": "buy septictankpumpinggreenvillesc.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/septictankpumpinggreenvillesc.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of septictankpumpinggreenvillesc.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay"
+    },
+    {
+      "name": "skip greenvillesepticpros.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy sewerlinerepairknoxville.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/sewerlinerepairknoxville.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of sewerlinerepairknoxville.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this"
+    },
+    {
+      "name": "buy knoxvillesewerlinerepair.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/knoxvillesewerlinerepair.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of knoxvillesewerlinerepair.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this"
+    },
+    {
+      "name": "buy septicpumpingboiseid.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/septicpumpingboiseid.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of septicpumpingboiseid.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this one"
+    },
+    {
+      "name": "skip boiseseptictankpumping.com",
+      "ok": false,
+      "error": "not available or premium"
+    },
+    {
+      "name": "buy sewerlinerepairboise.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/sewerlinerepairboise.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of sewerlinerepairboise.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this one"
+    },
+    {
+      "name": "buy boisesewerlinerepair.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/boisesewerlinerepair.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"INSUFFICIENT_FUNDS\",\"message\":\"Registration of boisesewerlinerepair.com costs $11.81 but your Porkbun account credit is $2.76, so you are $9.05 short. API purchases are paid from prepaid account credit, and a saved card is never charged by a purchase itself; or pay this one"
+    },
+    {
+      "name": "total spent",
+      "ok": true,
+      "result": "$0.00"
+    }
+  ]
+}

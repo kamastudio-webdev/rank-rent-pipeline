@@ -1,0 +1,175 @@
+{
+  "slug": "mobile-home-movers-greenville-sc",
+  "domain": "mobilehomemoversgreenvillesc.com",
+  "brand": "Mobile Home Movers Greenville",
+  "niche": "Mobile Home Movers",
+  "city": "Greenville",
+  "state": "SC",
+  "phone": "+18644772458",
+  "phoneDisplay": "(864) 477-2458",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG7AuGFEbXerfRbF",
+  "disclosure": "We connect you with independent local mobile home movers.",
+  "theme": "coastal",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1472224371017-08207f84aaae",
+      "alt": "White single-story home at sunset",
+      "photographer": "Gus Ruballo",
+      "photographerUrl": "https://unsplash.com/@gusruballo"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1692133219792-2cf075603e65",
+      "alt": "Small homes on an open lot",
+      "photographer": "Brian Wangenheim",
+      "photographerUrl": "https://unsplash.com/@brianwangenheim"
+    }
+  },
+  "seo": {
+    "homeTitle": "Mobile Home Movers in Greenville, SC | Mobile and Manufactured Home Moving",
+    "homeDescription": "Mobile and manufactured home moving in Greenville and across the South Carolina Upstate: tear-down, transport, setup and permits. Get a free quote."
+  },
+  "hero": {
+    "headline": "Moving a mobile home in the Greenville area? Get it done right",
+    "sub": "Tell us where the home is, where it's going and its size, and we'll help you reach a licensed local mover who can give you a quote."
+  },
+  "intro": [
+    "Moving a mobile or manufactured home is a specialized job. It means disconnecting utilities, removing skirting and tie-downs, getting the right permits, transporting the home safely and setting it up level at the new site.",
+    "Single-wides and double-wides are handled differently, and longer moves or tight roads can change the price a lot.",
+    "This site helps Greenville-area homeowners understand what a move involves, what it usually costs and how to reach a local mover."
+  ],
+  "services": [
+    {
+      "slug": "single-wide-moving",
+      "name": "Single-Wide Moving",
+      "summary": "Tear-down, transport and setup for single-section homes.",
+      "body": [
+        "Single-wides move in one piece. The mover prepares the home, hitches it to a toter truck and sets it up on piers at the new site.",
+        "Local moves are often done in a day or two."
+      ]
+    },
+    {
+      "slug": "double-wide-moving",
+      "name": "Double-Wide Moving",
+      "summary": "Splitting, transporting and re-joining multi-section homes.",
+      "body": [
+        "Double-wides are separated into sections, sealed for travel, moved separately and joined again at the new site.",
+        "Re-joining, re-roofing the marriage line and leveling take time and skill."
+      ]
+    },
+    {
+      "slug": "setup-and-leveling",
+      "name": "Setup, Blocking and Leveling",
+      "summary": "Piers, tie-downs and leveling to code at the new location.",
+      "body": [
+        "A good setup is what keeps doors closing and floors level for years. It includes piers, anchors and tie-downs to state rules.",
+        "Ask whether skirting, steps and utility hookups are included or handled by others."
+      ]
+    },
+    {
+      "slug": "permits-and-transport",
+      "name": "Permits and Transport",
+      "summary": "Oversize permits, escorts and route planning.",
+      "body": [
+        "Moving a home on public roads needs permits, and wider homes need escort vehicles.",
+        "Your mover should handle the transport permits; you may need site or setup permits from your county."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "This site covers Greenville and nearby communities across Greenville County and the wider Upstate, including parts of Spartanburg, Anderson and Pickens counties. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Greenville",
+      "Greer",
+      "Simpsonville",
+      "Mauldin",
+      "Taylors",
+      "Travelers Rest",
+      "Easley",
+      "Fountain Inn",
+      "Piedmont",
+      "Spartanburg",
+      "Anderson",
+      "Pickens"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Crawl spaces are common",
+      "body": "Many Upstate homes, especially older ones, are built over vented crawl spaces that pull in humid summer air."
+    },
+    {
+      "title": "Septic outside the city",
+      "body": "Plenty of homes in the county, particularly outside city sewer service, rely on septic systems that need regular pumping."
+    },
+    {
+      "title": "Growing fast",
+      "body": "The Greenville area keeps adding new neighborhoods, and lots of families are moving in from out of state."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for mobile home movers depend on the size of the job, access and what the mobile home mover finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Local single-wide move",
+        "range": "$3,000 to $6,000"
+      },
+      {
+        "item": "Local double-wide move",
+        "range": "$6,000 to $12,000"
+      },
+      {
+        "item": "Long-distance moves",
+        "range": "Add per mile"
+      },
+      {
+        "item": "Setup and leveling only",
+        "range": "$1,000 to $3,000"
+      },
+      {
+        "item": "Permits and escorts",
+        "range": "Varies by route and width"
+      },
+      {
+        "item": "Skirting, steps, utilities",
+        "range": "Often extra"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Greenville can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "How much does it cost to move a mobile home?",
+      "a": "Local single-wide moves often run a few thousand dollars, and double-wides cost more. Distance, home size and setup work drive the price."
+    },
+    {
+      "q": "Can an older mobile home be moved?",
+      "a": "Often, but some lots, parks or counties restrict older homes. Check with your destination before booking."
+    },
+    {
+      "q": "Who handles permits?",
+      "a": "Movers usually handle transport permits. Site and setup permits may be on you or your contractor."
+    },
+    {
+      "q": "How long does a move take?",
+      "a": "A local single-wide move can take a day or two; double-wides take longer because of separation and re-joining."
+    },
+    {
+      "q": "Do I need to empty the home?",
+      "a": "Remove loose items and anything fragile. The mover will tell you what can stay."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Asking for a quote through this site is free."
+    }
+  ],
+  "about": [
+    "Mobile Home Movers Greenville is a small local referral service for Greenville-area homeowners and businesses. We built this site to explain mobile home movers options and costs in plain language and make it easy to reach a local mobile home mover.",
+    "We are not a contractor and we don't do the work ourselves. When you call or send the form, we take down what you need and look for an independent mobile home mover who serves your area. If there's a match, they give you the quote, do the work and stand behind it. We can't promise a match for every request, so for an emergency it's wise to call around as well."
+  ]
+}

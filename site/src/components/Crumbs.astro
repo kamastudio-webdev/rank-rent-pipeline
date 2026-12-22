@@ -1,0 +1,4 @@
+---
+const { crumbs } = Astro.props;
+---
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{crumbs.map(([name, path], i) => (<> / {i < crumbs.length - 1 ? <a href={path}>{name}</a> : <span>{name}</span>}</>))}</nav>

@@ -1,0 +1,177 @@
+{
+  "job": "2026-12-21-buy-16-domains-retry.json",
+  "action": "buy-domains",
+  "ranAt": "2026-12-21T19:30:35.999Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "buy crawlspaceencapsulationhuntsvilleal.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140357,
+        "balanceLeft": 190.95
+      }
+    },
+    {
+      "name": "cloudflare zone crawlspaceencapsulationhuntsvilleal.com",
+      "ok": true,
+      "result": {
+        "id": "73ae3c0cf51ce75ff88c511c63e122a0",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers crawlspaceencapsulationhuntsvilleal.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy moldremediationmobile.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140365,
+        "balanceLeft": 179.14
+      }
+    },
+    {
+      "name": "cloudflare zone moldremediationmobile.com",
+      "ok": true,
+      "result": {
+        "id": "a9883eaa2ff282699e527116a74eea27",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers moldremediationmobile.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy hurricaneshuttersmobileal.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140367,
+        "balanceLeft": 167.33
+      }
+    },
+    {
+      "name": "cloudflare zone hurricaneshuttersmobileal.com",
+      "ok": true,
+      "result": {
+        "id": "3f345888eaa443f7c9bedfde307cd078",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers hurricaneshuttersmobileal.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy stormsheltersspringfieldmo.com",
+      "ok": true,
+      "result": {
+        "status": "SUCCESS",
+        "cost": 11.81,
+        "orderId": 13140369,
+        "balanceLeft": 155.52
+      }
+    },
+    {
+      "name": "cloudflare zone stormsheltersspringfieldmo.com",
+      "ok": true,
+      "result": {
+        "id": "6d5855fcedac2175bd08d7fc7121e19b",
+        "name_servers": [
+          "ximena.ns.cloudflare.com",
+          "zahir.ns.cloudflare.com"
+        ]
+      }
+    },
+    {
+      "name": "nameservers stormsheltersspringfieldmo.com -> cloudflare",
+      "ok": true,
+      "result": "SUCCESS"
+    },
+    {
+      "name": "buy crawlspacerepairgreenvillesc.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspacerepairgreenvillesc.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"MONTHLY_SPEND_LIMIT_EXCEEDED\",\"message\":\"This $11.81 order would take this month's API spending past the monthly limit of $100.00 ($94.48 spent so far). Nothing was charged. No limit has been set on this account, so the default of $100.00 a month applies; the account holder"
+    },
+    {
+      "name": "buy septicpumpinglakelandflorida.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/septicpumpinglakelandflorida.com -> HTTP 400: {\"status\":\"ERROR\",\"message\":\"1 out of 1 create attempts within 1 seconds used.\",\"code\":\"1_OUT_OF_1_CREATE_ATTEMPTS_WITHIN_1_SECONDS_USED\",\"requestId\":\"01a29a15-7854-793d-8d9d-41d31af192d2\"}"
+    },
+    {
+      "name": "buy craneservicemidland.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/craneservicemidland.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"MONTHLY_SPEND_LIMIT_EXCEEDED\",\"message\":\"This $11.81 order would take this month's API spending past the monthly limit of $100.00 ($94.48 spent so far). Nothing was charged. No limit has been set on this account, so the default of $100.00 a month applies; the account holder"
+    },
+    {
+      "name": "buy mobilehomemoversgreenvillesc.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/mobilehomemoversgreenvillesc.com -> HTTP 400: {\"status\":\"ERROR\",\"message\":\"1 out of 1 create attempts within 1 seconds used.\",\"code\":\"1_OUT_OF_1_CREATE_ATTEMPTS_WITHIN_1_SECONDS_USED\",\"requestId\":\"01a29a15-7e3d-7b9a-b939-7c5ca11c125d\"}"
+    },
+    {
+      "name": "buy foundationrepairtulsaoklahoma.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/foundationrepairtulsaoklahoma.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"MONTHLY_SPEND_LIMIT_EXCEEDED\",\"message\":\"This $11.81 order would take this month's API spending past the monthly limit of $100.00 ($94.48 spent so far). Nothing was charged. No limit has been set on this account, so the default of $100.00 a month applies; the account holder"
+    },
+    {
+      "name": "buy crawlspacerepairchattanooga.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspacerepairchattanooga.com -> HTTP 400: {\"status\":\"ERROR\",\"message\":\"1 out of 1 create attempts within 1 seconds used.\",\"code\":\"1_OUT_OF_1_CREATE_ATTEMPTS_WITHIN_1_SECONDS_USED\",\"requestId\":\"01a29a15-84b1-7c0d-811c-82f54c6d02c5\"}"
+    },
+    {
+      "name": "buy crawlspacerepairknoxville.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/crawlspacerepairknoxville.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"MONTHLY_SPEND_LIMIT_EXCEEDED\",\"message\":\"This $11.81 order would take this month's API spending past the monthly limit of $100.00 ($94.48 spent so far). Nothing was charged. No limit has been set on this account, so the default of $100.00 a month applies; the account holder"
+    },
+    {
+      "name": "buy foundationrepairhuntsvillealabama.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/foundationrepairhuntsvillealabama.com -> HTTP 400: {\"status\":\"ERROR\",\"message\":\"1 out of 1 create attempts within 1 seconds used.\",\"code\":\"1_OUT_OF_1_CREATE_ATTEMPTS_WITHIN_1_SECONDS_USED\",\"requestId\":\"01a29a15-8a6b-7aac-a685-92b373954eb5\"}"
+    },
+    {
+      "name": "buy septicpumpinggreenvillesouthcarolina.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/septicpumpinggreenvillesouthcarolina.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"MONTHLY_SPEND_LIMIT_EXCEEDED\",\"message\":\"This $11.81 order would take this month's API spending past the monthly limit of $100.00 ($94.48 spent so far). Nothing was charged. No limit has been set on this account, so the default of $100.00 a month applies; the account holder"
+    },
+    {
+      "name": "buy sewerlinerepairknoxville.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/sewerlinerepairknoxville.com -> HTTP 400: {\"status\":\"ERROR\",\"message\":\"1 out of 1 create attempts within 1 seconds used.\",\"code\":\"1_OUT_OF_1_CREATE_ATTEMPTS_WITHIN_1_SECONDS_USED\",\"requestId\":\"01a29a15-908d-756b-9a1f-73a8ed58431b\"}"
+    },
+    {
+      "name": "buy septicpumpingboiseid.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/septicpumpingboiseid.com -> HTTP 400: {\"status\":\"ERROR\",\"code\":\"MONTHLY_SPEND_LIMIT_EXCEEDED\",\"message\":\"This $11.81 order would take this month's API spending past the monthly limit of $100.00 ($94.48 spent so far). Nothing was charged. No limit has been set on this account, so the default of $100.00 a month applies; the account holder"
+    },
+    {
+      "name": "buy sewerlinerepairboise.com",
+      "ok": false,
+      "error": "POST api.porkbun.com/api/json/v3/domain/create/sewerlinerepairboise.com -> HTTP 400: {\"status\":\"ERROR\",\"message\":\"1 out of 1 create attempts within 1 seconds used.\",\"code\":\"1_OUT_OF_1_CREATE_ATTEMPTS_WITHIN_1_SECONDS_USED\",\"requestId\":\"01a29a15-965c-7aed-8836-d987726d575e\"}"
+    },
+    {
+      "name": "total spent",
+      "ok": true,
+      "result": "$47.24"
+    }
+  ]
+}

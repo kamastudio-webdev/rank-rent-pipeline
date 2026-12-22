@@ -1,0 +1,105 @@
+{
+  "action": "buy-numbers",
+  "approved": true,
+  "approvedBy": "Matthew, project chat 'funds added, do as much as you can without my help', 2026-12-21 18:49 UTC",
+  "maxMonthlyUsd": 18.4,
+  "hubUrl": "https://rr-hub.matthewwoodring129.workers.dev",
+  "numbers": [
+    {
+      "site": "crawlspaceencapsulationhuntsvilleal.com",
+      "areaCode": 256,
+      "city": "Huntsville",
+      "state": "AL"
+    },
+    {
+      "site": "moldremediationmobile.com",
+      "areaCode": 251,
+      "city": "Mobile",
+      "state": "AL"
+    },
+    {
+      "site": "hurricaneshuttersmobileal.com",
+      "areaCode": 251,
+      "city": "Mobile",
+      "state": "AL"
+    },
+    {
+      "site": "stormsheltersspringfieldmo.com",
+      "areaCode": 417,
+      "city": "Springfield",
+      "state": "MO"
+    },
+    {
+      "site": "crawlspacerepairgreenvillesc.com",
+      "areaCode": 864,
+      "city": "Greenville",
+      "state": "SC"
+    },
+    {
+      "site": "septicpumpinglakelandflorida.com",
+      "areaCode": 863,
+      "city": "Lakeland",
+      "state": "FL"
+    },
+    {
+      "site": "craneservicemidland.com",
+      "areaCode": 432,
+      "city": "Midland",
+      "state": "TX"
+    },
+    {
+      "site": "mobilehomemoversgreenvillesc.com",
+      "areaCode": 864,
+      "city": "Greenville",
+      "state": "SC"
+    },
+    {
+      "site": "foundationrepairtulsaoklahoma.com",
+      "areaCode": 918,
+      "city": "Tulsa",
+      "state": "OK"
+    },
+    {
+      "site": "crawlspacerepairchattanooga.com",
+      "areaCode": 423,
+      "city": "Chattanooga",
+      "state": "TN"
+    },
+    {
+      "site": "crawlspacerepairknoxville.com",
+      "areaCode": 865,
+      "city": "Knoxville",
+      "state": "TN"
+    },
+    {
+      "site": "foundationrepairhuntsvillealabama.com",
+      "areaCode": 256,
+      "city": "Huntsville",
+      "state": "AL"
+    },
+    {
+      "site": "septicpumpinggreenvillesouthcarolina.com",
+      "areaCode": 864,
+      "city": "Greenville",
+      "state": "SC"
+    },
+    {
+      "site": "sewerlinerepairknoxville.com",
+      "areaCode": 865,
+      "city": "Knoxville",
+      "state": "TN"
+    },
+    {
+      "site": "septicpumpingboiseid.com",
+      "areaCode": 208,
+      "city": "Boise",
+      "state": "ID"
+    },
+    {
+      "site": "sewerlinerepairboise.com",
+      "areaCode": 208,
+      "city": "Boise",
+      "state": "ID"
+    }
+  ]
+}

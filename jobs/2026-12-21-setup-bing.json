@@ -1,0 +1,25 @@
+{
+  "action": "setup-bing",
+  "sites": [
+    "crane-service-midland-tx",
+    "crawl-space-encapsulation-huntsville-al",
+    "crawl-space-repair-chattanooga-tn",
+    "crawl-space-repair-greenville-sc",
+    "crawl-space-repair-knoxville-tn",
+    "foundation-repair-huntsville-al",
+    "foundation-repair-mobile-al",
+    "foundation-repair-tulsa-ok",
+    "hurricane-shutters-mobile-al",
+    "mobile-home-movers-greenville-sc",
+    "mold-remediation-mobile-al",
+    "pensacola-hurricane-shutters",
+    "septic-pumping-boise-id",
+    "septic-pumping-greenville-sc",
+    "septic-pumping-lakeland-fl",
+    "sewer-line-repair-boise-id",
+    "sewer-line-repair-knoxville-tn",
+    "storm-shelters-springfield-mo",
+    "storm-shelters-tulsa-ok",
+    "well-pump-repair-ocala-fl"
+  ]
+}

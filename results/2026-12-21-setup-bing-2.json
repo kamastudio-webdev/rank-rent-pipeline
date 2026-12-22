@@ -1,0 +1,403 @@
+{
+  "job": "2026-12-21-setup-bing-2.json",
+  "action": "setup-bing",
+  "ranAt": "2026-12-21T21:21:16.391Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "craneservicemidland.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "foundationrepairmobileal.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "moldremediationmobile.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "septicpumpingboiseid.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "sewerlinerepairboise.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "stormshelterstulsa.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: add to Bing",
+      "ok": true,
+      "result": "added"
+    },
+    {
+      "name": "craneservicemidland.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairmobileal.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "moldremediationmobile.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpingboiseid.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairboise.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormshelterstulsa.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: Bing DNS record",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "craneservicemidland.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "craneservicemidland.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "foundationrepairmobileal.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "foundationrepairmobileal.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "moldremediationmobile.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "moldremediationmobile.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "septicpumpingboiseid.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "septicpumpingboiseid.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "sewerlinerepairboise.com: Bing verification",
+      "ok": false,
+      "error": "POST ssl.bing.com/webmaster/api.svc/json/VerifySite -> HTTP 503: <!DOCTYPE html PUBLIC '-//W3C//DTD XHTML 1.0 Transitional//EN' 'http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd'><html xmlns='http://www.w3.org/1999/xhtml'><head><meta content='text/html; charset=utf-8' http-equiv='content-type'/><style type='text/css'>body { font-family:Arial; margin-left:4"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "stormshelterstulsa.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "stormshelterstulsa.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: Bing verification",
+      "ok": true,
+      "result": "verified"
+    },
+    {
+      "name": "wellpumprepairocalafl.com: sitemap to Bing",
+      "ok": true,
+      "result": "submitted"
+    }
+  ]
+}

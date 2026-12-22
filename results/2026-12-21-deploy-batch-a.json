@@ -1,0 +1,180 @@
+{
+  "job": "2026-12-21-deploy-batch-a.json",
+  "action": "deploy-sites",
+  "ranAt": "2026-12-21T19:32:36.828Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: netlify site",
+      "ok": true,
+      "result": "rr-crawl-space-encapsulation-huntsville-al"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://crawlspaceencapsulationhuntsvilleal.com"
+      }
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/c3a96e08-fe0a-40c8-a37b-d2174bc0fc76/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "moldremediationmobile.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "moldremediationmobile.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "moldremediationmobile.com: netlify site",
+      "ok": true,
+      "result": "rr-mold-remediation-mobile-al"
+    },
+    {
+      "name": "moldremediationmobile.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "moldremediationmobile.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "moldremediationmobile.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://moldremediationmobile.com"
+      }
+    },
+    {
+      "name": "moldremediationmobile.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/15132d2c-7711-4232-9b64-ec6ca11a29bf/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "moldremediationmobile.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: netlify site",
+      "ok": true,
+      "result": "rr-hurricane-shutters-mobile-al"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://hurricaneshuttersmobileal.com"
+      }
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/b5a17c1d-3c72-4fba-966f-e204e49cd927/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: analytics",
+      "ok": true,
+      "result": true
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: netlify site",
+      "ok": true,
+      "result": "rr-storm-shelters-springfield-mo"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://stormsheltersspringfieldmo.com"
+      }
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/a947a0a1-f562-4592-a582-a1fc6723ba81/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    }
+  ]
+}

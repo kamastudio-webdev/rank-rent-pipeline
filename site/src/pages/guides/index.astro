@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { loadSite, lower } from '../../data.mjs';
+import { graph, crumbNode } from '../../schema.mjs';
+const s = loadSite();
+const crumbs = [['Guides', '/guides/']];
+---
+<Base title={`${s.niche} guides for ${s.city}, ${s.state} | ${s.brand}`} description={`Plain-language ${lower(s.niche)} guides for the ${s.city} area: costs, local rules, permits and how to hire.`} schema={graph(crumbNode(s, crumbs))}>
+  <div class="wrap">
+    <Crumbs crumbs={crumbs} />
+    <h1>{s.niche} guides for {s.city}</h1>
+    <div class="grid">
+      {s.local.guides.map((g) => <div class="card"><h2 class="h3"><a href={`/guides/${g.slug}/`}>{g.title}</a></h2><p>{g.description}</p></div>)}
+      <div class="card"><h2 class="h3"><a href="/cost/">What {lower(s.niche)} costs in {s.city}</a></h2><p>Typical price ranges and what moves a quote up or down.</p></div>
+      <div class="card"><h2 class="h3"><a href="/faq/">Common questions</a></h2><p>Short answers to what {s.city} homeowners ask most.</p></div>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,176 @@
+{
+  "slug": "storm-shelters-springfield-mo",
+  "domain": "stormsheltersspringfieldmo.com",
+  "brand": "Storm Shelters Springfield",
+  "niche": "Storm Shelters",
+  "city": "Springfield",
+  "state": "MO",
+  "phone": "+14179224806",
+  "phoneDisplay": "(417) 922-4806",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG6zOtGSQYUSQJO2",
+  "disclosure": "We connect you with independent local storm shelter installers.",
+  "theme": "meadow",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1595810033299-5a6fcda2aa71",
+      "alt": "Storm rolling over an open field",
+      "photographer": "Dave Hoefler",
+      "photographerUrl": "https://unsplash.com/@iamthedave"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1792716543476-0758eee6f6b8",
+      "alt": "Light grey house with an American flag",
+      "photographer": "Roger Starnes Sr",
+      "photographerUrl": "https://unsplash.com/@rstar50"
+    }
+  },
+  "seo": {
+    "homeTitle": "Storm Shelters in Springfield, MO | Free Installation Quotes",
+    "homeDescription": "Garage floor shelters, above-ground safe rooms and in-ground storm shelters for Springfield-area homes. Compare options and costs and get a free quote."
+  },
+  "hero": {
+    "headline": "A storm shelter for your Springfield home, installed before spring",
+    "sub": "Tell us about your home and garage and we'll help you reach a local installer who can help you choose a shelter, quote it and handle the install. Quotes are free."
+  },
+  "intro": [
+    "Severe storm season peaks every spring, and tornado warnings can give only minutes of notice. A shelter you can reach in seconds is the surest way to protect your family.",
+    "Options range from steel shelters set into the garage floor to above-ground safe rooms anchored to your slab, each with its own trade-offs.",
+    "This site helps Springfield-area homeowners compare shelter types, understand typical costs and reach a local installer."
+  ],
+  "services": [
+    {
+      "slug": "garage-floor-shelters",
+      "name": "Garage Floor Shelters",
+      "summary": "Steel shelters set into your garage slab with a sliding lid you can park over.",
+      "body": [
+        "The installer cuts the slab, sets a steel shelter below the floor and pours concrete around it. You can park over the lid.",
+        "Because it's in the garage, you can reach it without going outside."
+      ]
+    },
+    {
+      "slug": "above-ground-safe-rooms",
+      "name": "Above-Ground Safe Rooms",
+      "summary": "Steel safe rooms anchored to your slab, with no stairs.",
+      "body": [
+        "Above-ground safe rooms are easier to enter for older family members or anyone with mobility needs.",
+        "Look for units built to FEMA P-361 and ICC 500 guidance."
+      ]
+    },
+    {
+      "slug": "in-ground-shelters",
+      "name": "In-Ground Yard Shelters",
+      "summary": "Buried shelters in the yard, reached through a door at ground level.",
+      "body": [
+        "Outdoor shelters can be larger than garage units, but you have to go outside to reach them.",
+        "Rocky or wet ground can affect the install, so a site check matters."
+      ]
+    },
+    {
+      "slug": "shelter-registration",
+      "name": "Registration and Rebates",
+      "summary": "Registering your shelter and checking for rebate programs.",
+      "body": [
+        "Registering your shelter helps first responders find you after a storm.",
+        "Rebate or grant programs open in some years; ask your installer whether any are available."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "This site covers Springfield and nearby communities across Greene and Christian counties and nearby towns in the Ozarks. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Springfield",
+      "Nixa",
+      "Ozark",
+      "Republic",
+      "Battlefield",
+      "Willard",
+      "Strafford",
+      "Rogersville",
+      "Fair Grove",
+      "Clever",
+      "Marshfield",
+      "Bolivar"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Rocky ground",
+      "body": "The Ozarks are known for shallow, rocky soil over limestone. Below-ground shelter installs may need extra excavation work, which is one reason above-ground safe rooms are popular here."
+    },
+    {
+      "title": "Spring storms",
+      "body": "Severe weather peaks in spring, and southwest Missouri sees tornado warnings most years."
+    },
+    {
+      "title": "Garage installs",
+      "body": "Many homeowners choose an in-garage floor shelter or a garage safe room so they can reach it in seconds."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for storm shelters depend on the size of the job, access and what the storm shelter installer finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Garage floor shelter (4 to 6 people)",
+        "range": "$3,500 to $6,000"
+      },
+      {
+        "item": "Larger garage floor shelter",
+        "range": "$5,000 to $8,000"
+      },
+      {
+        "item": "Above-ground safe room",
+        "range": "$5,000 to $12,000"
+      },
+      {
+        "item": "Outdoor in-ground shelter",
+        "range": "$4,000 to $10,000"
+      },
+      {
+        "item": "Rock excavation",
+        "range": "Can add cost"
+      },
+      {
+        "item": "Permit and registration",
+        "range": "Often included"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Springfield can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "What type of shelter is best?",
+      "a": "With a concrete garage floor, a garage floor shelter is the most common choice. For anyone who can't manage stairs, an above-ground safe room is better."
+    },
+    {
+      "q": "How long does installation take?",
+      "a": "Most garage floor shelters go in within a day, plus concrete cure time."
+    },
+    {
+      "q": "What if my ground is rocky?",
+      "a": "Rocky ground can make in-ground installs harder and more expensive. Above-ground safe rooms avoid digging entirely."
+    },
+    {
+      "q": "Are there rebates?",
+      "a": "Programs open in some years through state or federal hazard mitigation funds. Ask before you sign."
+    },
+    {
+      "q": "Do I need a permit?",
+      "a": "Many cities require one. Your installer should handle it."
+    },
+    {
+      "q": "Is the quote free?",
+      "a": "Yes. Asking for a quote through this site is free."
+    }
+  ],
+  "about": [
+    "Storm Shelters Springfield is a small local referral service for Springfield-area homeowners and businesses. We built this site to explain storm shelters options and costs in plain language and make it easy to reach a local storm shelter installer.",
+    "We are not a contractor and we don't do the work ourselves. When you call or send the form, we take down what you need and look for an independent storm shelter installer who serves your area. If there's a match, they give you the quote, do the work and stand behind it. We can't promise a match for every request, so for an emergency it's wise to call around as well."
+  ],
+  "analyticsToken": "ac3ec360bd594f20aff702d4d87f41eb"
+}

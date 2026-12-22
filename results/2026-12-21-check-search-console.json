@@ -1,0 +1,267 @@
+{
+  "job": "2026-12-21-check-search-console.json",
+  "action": "check-search-console",
+  "ranAt": "2026-12-21T20:37:23.259Z",
+  "ok": true,
+  "steps": [
+    {
+      "name": "craneservicemidland.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://craneservicemidland.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:13.491Z",
+        "lastDownloaded": "2026-12-21T20:01:22.651Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://crawlspaceencapsulationhuntsvilleal.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:13.921Z",
+        "lastDownloaded": "2026-12-21T19:31:41.225Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://crawlspacerepairchattanooga.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:14.459Z",
+        "lastDownloaded": "2026-12-21T20:02:22.550Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://crawlspacerepairgreenvillesc.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:14.851Z",
+        "lastDownloaded": "2026-12-21T20:00:47.695Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://crawlspacerepairknoxville.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:15.228Z",
+        "lastDownloaded": "2026-12-21T20:02:39.360Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://foundationrepairhuntsvillealabama.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:15.622Z",
+        "lastDownloaded": "2026-12-21T20:02:56.775Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "foundationrepairmobileal.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://foundationrepairmobileal.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:16.013Z",
+        "lastDownloaded": "2026-12-21T16:43:34.846Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://foundationrepairtulsaoklahoma.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:16.371Z",
+        "lastDownloaded": "2026-12-21T20:02:03.509Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://hurricaneshuttersmobileal.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:16.736Z",
+        "lastDownloaded": "2026-12-21T19:32:20.597Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://mobilehomemoversgreenvillesc.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:17.165Z",
+        "lastDownloaded": "2026-12-21T20:01:42.846Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "moldremediationmobile.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://moldremediationmobile.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:17.795Z",
+        "lastDownloaded": "2026-12-21T19:32:01.071Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "pensacolahurricaneshutters.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://pensacolahurricaneshutters.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:18.227Z",
+        "lastDownloaded": "2026-12-21T16:43:01.251Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "septicpumpingboiseid.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://septicpumpingboiseid.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:18.598Z",
+        "lastDownloaded": "2026-12-21T20:03:23.720Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://septicpumpinggreenvillesouthcarolina.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:18.947Z",
+        "lastDownloaded": "2026-12-21T20:09:06.663Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://septicpumpinglakelandflorida.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:19.614Z",
+        "lastDownloaded": "2026-12-21T20:01:03.748Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "sewerlinerepairboise.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://sewerlinerepairboise.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:20.220Z",
+        "lastDownloaded": "2026-12-21T20:03:36.591Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://sewerlinerepairknoxville.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:20.670Z",
+        "lastDownloaded": "2026-12-21T20:09:23.168Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://stormsheltersspringfieldmo.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:21.057Z",
+        "pending": true,
+        "errors": "1",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "stormshelterstulsa.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://stormshelterstulsa.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:22.249Z",
+        "lastDownloaded": "2026-12-21T17:50:46.874Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    },
+    {
+      "name": "wellpumprepairocalafl.com: search console",
+      "ok": true,
+      "result": {
+        "permission": "siteOwner",
+        "sitemap": "https://wellpumprepairocalafl.com/sitemap-index.xml",
+        "lastSubmitted": "2026-12-21T20:37:22.842Z",
+        "lastDownloaded": "2026-12-21T17:50:30.881Z",
+        "pending": true,
+        "errors": "0",
+        "warnings": "0"
+      }
+    }
+  ]
+}

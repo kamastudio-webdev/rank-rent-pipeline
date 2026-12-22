@@ -1,0 +1,88 @@
+{
+  "job": "2026-12-21-ssl-16-a.json",
+  "action": "ssl-sites",
+  "ranAt": "2026-12-21T20:10:30.991Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "crawlspaceencapsulationhuntsvilleal.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "moldremediationmobile.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "hurricaneshuttersmobileal.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "stormsheltersspringfieldmo.com: ssl",
+      "ok": true,
+      "result": "already has a certificate"
+    },
+    {
+      "name": "crawlspacerepairgreenvillesc.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "septicpumpinglakelandflorida.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "craneservicemidland.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "mobilehomemoversgreenvillesc.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "foundationrepairtulsaoklahoma.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "crawlspacerepairchattanooga.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "crawlspacerepairknoxville.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "foundationrepairhuntsvillealabama.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/e7d01b22-5488-41f5-98fd-d33d1556e15a/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "septicpumpingboiseid.com: ssl",
+      "ok": true,
+      "result": "requested"
+    },
+    {
+      "name": "sewerlinerepairboise.com: ssl",
+      "ok": true,
+      "result": "requested"
+    }
+  ]
+}

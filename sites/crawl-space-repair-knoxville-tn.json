@@ -1,0 +1,175 @@
+{
+  "slug": "crawl-space-repair-knoxville-tn",
+  "domain": "crawlspacerepairknoxville.com",
+  "brand": "Crawl Space Encapsulation Knoxville",
+  "niche": "Crawl Space Encapsulation",
+  "city": "Knoxville",
+  "state": "TN",
+  "phone": "+18656068551",
+  "phoneDisplay": "(865) 606-8551",
+  "formEndpoint": "https://rr-hub.matthewwoodring129.workers.dev/lead",
+  "turnstileSiteKey": "0x4AAAAAAG7AuGFEbXerfRbF",
+  "disclosure": "We connect you with independent local crawl space contractors.",
+  "theme": "steel",
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1787974333310-b235aa6f3b87",
+      "alt": "Brick home beside a pond",
+      "photographer": "Alonso Angulo",
+      "photographerUrl": "https://unsplash.com/@alonsoangulo"
+    },
+    "second": {
+      "url": "https://images.unsplash.com/photo-1623955277601-2aa7bb3fb240",
+      "alt": "Unfinished basement with exposed floor joists",
+      "photographer": "Real Twin Photos",
+      "photographerUrl": "https://unsplash.com/@realtwinphotos"
+    }
+  },
+  "seo": {
+    "homeTitle": "Crawl Space Encapsulation in Knoxville, TN | Free Inspections",
+    "homeDescription": "Crawl space encapsulation, vapor barriers, dehumidifiers and moisture repair for Knoxville homes. Get a free inspection from a local crawl space contractor."
+  },
+  "hero": {
+    "headline": "Damp, musty crawl space in Knoxville? Seal it up for good",
+    "sub": "Tell us what you're seeing under the house and we'll help you reach a local crawl space contractor who can inspect it, explain the options and give you a written quote."
+  },
+  "intro": [
+    "A vented crawl space pulls in outside air. In a humid summer that air hits the cooler ground and ductwork under the house, and the moisture it leaves behind feeds mold, wood rot, sagging insulation and musty smells that drift up into the living space.",
+    "Encapsulation closes that space off: a heavy vapor barrier over the ground and up the walls, sealed vents, and usually a dehumidifier to keep the air dry. Done right, it makes floors warmer, the house smell fresher and the framing last longer.",
+    "This site helps Knoxville-area homeowners understand what encapsulation involves, what it usually costs and how to reach a local contractor for an inspection."
+  ],
+  "services": [
+    {
+      "slug": "crawl-space-encapsulation",
+      "name": "Crawl Space Encapsulation",
+      "summary": "Full vapor barrier, sealed vents and walls, and conditioned or dehumidified air under the house.",
+      "body": [
+        "A full encapsulation lines the ground and foundation walls with a thick reinforced liner, seals the seams and vents, and closes off the space from outside air.",
+        "Most contractors pair it with a crawl space dehumidifier sized for the square footage, so humidity stays below the level where mold grows."
+      ]
+    },
+    {
+      "slug": "vapor-barriers",
+      "name": "Vapor Barriers",
+      "summary": "Ground liners that stop moisture rising from the soil, a lower-cost first step.",
+      "body": [
+        "If a full encapsulation isn't in the budget, a quality ground vapor barrier stops much of the moisture coming up from the dirt.",
+        "Thickness matters. Thin plastic tears and shifts; most contractors recommend a reinforced liner of 10 mil or more."
+      ]
+    },
+    {
+      "slug": "crawl-space-dehumidifiers",
+      "name": "Crawl Space Dehumidifiers",
+      "summary": "Commercial-grade dehumidifiers built to run in a sealed crawl space.",
+      "body": [
+        "Household dehumidifiers aren't built for crawl spaces. Crawl space units are made to run continuously, drain automatically and handle cooler temperatures.",
+        "A contractor will size the unit to the space and set it up to drain to a pump or outside."
+      ]
+    },
+    {
+      "slug": "moisture-and-wood-repair",
+      "name": "Moisture and Wood Repair",
+      "summary": "Drying out wet framing, replacing rotted joists and fixing the water source first.",
+      "body": [
+        "Encapsulation only works if the water source is handled: gutters, grading, plumbing leaks or standing water.",
+        "Where joists, sill plates or subfloor have rotted, the contractor can sister or replace them before sealing the space."
+      ]
+    }
+  ],
+  "serviceArea": {
+    "intro": [
+      "This site covers Knoxville and nearby communities across Knox County and nearby Blount, Anderson and Loudon counties. Ask about your exact address when you call."
+    ],
+    "places": [
+      "Knoxville",
+      "Farragut",
+      "Powell",
+      "Halls",
+      "Fountain City",
+      "Karns",
+      "Maryville",
+      "Alcoa",
+      "Oak Ridge",
+      "Seymour",
+      "Lenoir City",
+      "Clinton"
+    ]
+  },
+  "localNotes": [
+    {
+      "title": "Older neighborhoods",
+      "body": "Areas like Fourth and Gill, Old North Knoxville and Fountain City have many older homes with aging sewer lines and crawl spaces."
+    },
+    {
+      "title": "Tree roots",
+      "body": "Mature trees are part of Knoxville's charm, but their roots are one of the most common causes of sewer line blockages."
+    },
+    {
+      "title": "Clay soil",
+      "body": "Clay soils hold water and move with the seasons, which stresses foundations and buried pipes."
+    }
+  ],
+  "costGuide": {
+    "intro": [
+      "Prices for crawl space encapsulation depend on the size of the job, access and what the crawl space contractor finds on site.",
+      "These are typical U.S. price ranges to help you plan. Your contractor's written quote is the only number that counts."
+    ],
+    "rows": [
+      {
+        "item": "Inspection",
+        "range": "Often free"
+      },
+      {
+        "item": "Vapor barrier only",
+        "range": "$1,500 to $4,000"
+      },
+      {
+        "item": "Full encapsulation",
+        "range": "$5,000 to $15,000"
+      },
+      {
+        "item": "Crawl space dehumidifier, installed",
+        "range": "$1,200 to $2,500"
+      },
+      {
+        "item": "Vent sealing and insulation",
+        "range": "$500 to $2,500"
+      },
+      {
+        "item": "Wood or joist repair",
+        "range": "Varies with damage"
+      }
+    ],
+    "note": "Ranges are general planning figures, not quotes. Local prices in Knoxville can be higher or lower."
+  },
+  "faqs": [
+    {
+      "q": "How do I know my crawl space has a moisture problem?",
+      "a": "Musty smells inside the house, cupping hardwood floors, visible mold on joists, sagging insulation, standing water or high humidity under the house are the usual signs."
+    },
+    {
+      "q": "Is encapsulation worth it?",
+      "a": "For homes with real moisture problems, most owners find it makes the house smell better, feel more comfortable and protects the framing. A good contractor will tell you if a simpler fix is enough."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "Most encapsulations take one to three days, depending on size and any repairs needed first."
+    },
+    {
+      "q": "Will it lower my energy bills?",
+      "a": "Many homeowners notice warmer floors and steadier temperatures. Savings vary by house, so treat any big promise with caution."
+    },
+    {
+      "q": "Do I need a sump pump?",
+      "a": "Only if water collects in the crawl space. The contractor will check during the inspection."
+    },
+    {
+      "q": "Is the inspection free?",
+      "a": "Many local contractors offer free inspections. They'll tell you before they come if there's a fee."
+    }
+  ],
+  "about": [
+    "Crawl Space Encapsulation Knoxville is a small local referral service for Knoxville-area homeowners and businesses. We built this site to explain crawl space encapsulation options and costs in plain language and make it easy to reach a local crawl space contractor.",
+    "We are not a contractor and we don't do the work ourselves. When you call or send the form, we take down what you need and look for an independent crawl space contractor who serves your area. If there's a match, they give you the quote, do the work and stand behind it. We can't promise a match for every request, so for an emergency it's wise to call around as well."
+  ]
+}

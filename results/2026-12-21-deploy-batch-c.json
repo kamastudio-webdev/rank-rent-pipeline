@@ -1,0 +1,94 @@
+{
+  "job": "2026-12-21-deploy-batch-c.json",
+  "action": "deploy-sites",
+  "ranAt": "2026-12-21T20:09:22.039Z",
+  "ok": false,
+  "steps": [
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: netlify site",
+      "ok": true,
+      "result": "rr-septic-pumping-greenville-sc"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://septicpumpinggreenvillesouthcarolina.com"
+      }
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/e7d01b22-5488-41f5-98fd-d33d1556e15a/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "septicpumpinggreenvillesouthcarolina.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: analytics",
+      "ok": true,
+      "result": "skipped: Web Analytics allows 10 sites per account"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: build",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: netlify site",
+      "ok": true,
+      "result": "rr-sewer-line-repair-knoxville-tn"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: public access",
+      "ok": true,
+      "result": "non_production"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: dns to netlify",
+      "ok": true,
+      "result": "ok"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: deploy",
+      "ok": true,
+      "result": {
+        "state": "uploaded",
+        "url": "https://sewerlinerepairknoxville.com"
+      }
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: ssl",
+      "ok": false,
+      "error": "POST api.netlify.com/api/v1/sites/2d0bbbaf-a504-464d-a8b5-b5d821e403c5/ssl -> HTTP 422: {\"error\":\"bad dns for custom domain\"}"
+    },
+    {
+      "name": "sewerlinerepairknoxville.com: search console",
+      "ok": true,
+      "result": "verified, property added, sitemap submitted"
+    }
+  ]
+}
