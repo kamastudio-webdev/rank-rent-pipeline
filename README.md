@@ -29,3 +29,9 @@ Write about that town only: real permit offices, soils, housing, programs, with 
 `node scripts/check-sites.mjs [slug ...]` flags thin pages, text shared between sites, broken links and invalid structured data. `deploy-sites` runs the same checks and skips a site that fails.
 
 Search engines: `deploy-sites` takes `"resubmitSitemaps": true` (Google) and `"indexNow": true` (Bing and others). `setup-bing` adds and verifies sites in Bing Webmaster Tools and needs the `BING_WEBMASTER_API_KEY` secret.
+
+## Sites dashboard
+
+- `.github/workflows/stats.yml` runs `scripts/collect-stats.mjs` every 6 hours and whenever a site file changes on main. It reads Search Console (clicks, impressions, top queries and positions, sitemap and home page index status) and Twilio call logs for every file in `sites/`, and sends the snapshot to the `rr-stats` Worker (`stats/worker.js`), which stores it in D1 (`rr-leads`, table `stats_snapshots`). The Action proves itself with a GitHub OIDC token, so there is no shared secret.
+- The dashboard artifact reads that snapshot, live Cloudflare Web Analytics and form/voicemail leads through the Cloudflare connector, and keyword volumes through the Supermetrics Keyword Planner connector. New site files show up on their own after the next run.
+- Optional per-site fields: `rent: {status: "rented", renter, monthlyUsd, since}` and `costs: {domainYearUsd}`. Rent can also be edited on the dashboard itself.
