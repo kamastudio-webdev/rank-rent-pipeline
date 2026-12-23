@@ -41,3 +41,4 @@ Search engines: `deploy-sites` takes `"resubmitSitemaps": true` (Google) and `"i
 - `hub/worker.js` is the `rr-hub` Worker: voicemail for every number and the quote form endpoint. It stores each lead in D1 (`rr-leads`, table `leads`) and emails it.
 - `hub/junk.mjs` spots marketing pitches. Those are stored with `junk = 1` and a reason, not emailed, and listed on the dashboard under "Set aside as junk". Check changes with `node --test hub/junk.test.mjs`.
 - The job action `test-voicemail` (`site`, `callFromSite`, `approved: true`) leaves a spoken test message on a site's number to prove the whole path works.
+- Voicemail emails carry the recording as an MP3. The hub downloads it with the Twilio key, which the job action `connect-voicemail` hands over (`hubUrl`, optional `resendSite`). Run it again if the Twilio key changes.

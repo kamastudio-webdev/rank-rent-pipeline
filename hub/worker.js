@@ -2,11 +2,13 @@
 // Routes:
 //   POST /voice?site=<domain>      Twilio voice webhook -> greeting + record voicemail
 //   POST /voice-done               after the message -> thank the caller and hang up
-//   POST /recording?site=<domain>&from=<caller>  Twilio recording callback -> store lead, email it
+//   POST /recording?site=<domain>&from=<caller>  Twilio recording callback -> store lead, email it with the audio attached
+//   POST /twilio-key               the repo's Action hands over the Twilio key (see recordings.mjs)
 //   POST /lead                     site quote form -> Turnstile check, store lead, email it (junk is stored but not emailed)
-// Bindings: DB (D1 rr-leads), TURNSTILE_SECRET + TURNSTILE_SECRET_2 (secrets, one per Turnstile widget), optional MAILER (send_email) + LEAD_FROM/LEAD_TO vars.
+// Bindings: DB (D1 rr-leads), TURNSTILE_SECRET + TURNSTILE_SECRET_2 (secrets, one per Turnstile widget), HUB_KEY (secret, encrypts the Twilio key), optional MAILER (send_email) + LEAD_FROM/LEAD_TO vars.
 
 import { junkReason } from './junk.mjs';
+import { recordingMp3, recordingSid, saveTwilioKey } from './recordings.mjs';
 
 const SITES = {
   'pensacolahurricaneshutters.com': { brand: 'Pensacola Hurricane Shutters', service: 'hurricane shutters' },
@@ -34,10 +36,18 @@ const SITES = {
 const xml = (s) => new Response(s, { headers: { 'Content-Type': 'text/xml' } });
 const esc = (s) => String(s ?? '').replace(/[<>&"']/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' })[c]);
 
-async function emailLead(env, subject, lines) {
+async function emailLead(env, subject, lines, mp3) {
   if (!env.MAILER || !env.LEAD_FROM || !env.LEAD_TO) return false;
   const { EmailMessage } = await import('cloudflare:email');
-  const body = lines.join('\r\n');
+  const text = ['Content-Type: text/plain; charset=utf-8', '', lines.join('\r\n')];
+  const edge = `edge-${crypto.randomUUID()}`;
+  const content = !mp3 ? text : [
+    `Content-Type: multipart/mixed; boundary="${edge}"`, '',
+    `--${edge}`, ...text,
+    `--${edge}`, 'Content-Type: audio/mpeg; name="voicemail.mp3"', 'Content-Disposition: attachment; filename="voicemail.mp3"', 'Content-Transfer-Encoding: base64', '',
+    mp3.replace(/.{76}/g, '$&\r\n'),
+    `--${edge}--`,
+  ];
   const raw = [
     `From: Lead Hub <${env.LEAD_FROM}>`,
     `To: ${env.LEAD_TO}`,
@@ -45,16 +55,14 @@ async function emailLead(env, subject, lines) {
     `Message-ID: <${crypto.randomUUID()}@${env.LEAD_FROM.split('@')[1]}>`,
     `Date: ${new Date().toUTCString()}`,
     'MIME-Version: 1.0',
-    'Content-Type: text/plain; charset=utf-8',
-    '',
-    body,
+    ...content,
   ].join('\r\n');
   await env.MAILER.send(new EmailMessage(env.LEAD_FROM, env.LEAD_TO, raw));
   return true;
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const site = url.searchParams.get('site');
 
@@ -81,14 +89,24 @@ export default {
       const caller = url.searchParams.get('from') || f.get('From') || '';
       const rec = f.get('RecordingUrl') ? `${f.get('RecordingUrl')}.mp3` : '';
       const duration = Number(f.get('RecordingDuration') || 0);
-      const r = await env.DB.prepare('INSERT INTO leads (kind, site, caller, recording_url, duration) VALUES (?,?,?,?,?) RETURNING id')
+      const sid = recordingSid(f.get('RecordingSid') || rec);
+      // The same recording twice is a repeat or a resend: email it again, but don't count a second lead.
+      const known = sid && await env.DB.prepare('SELECT id, caller FROM leads WHERE recording_url LIKE ?').bind(`%${sid}.mp3`).first();
+      const r = known || await env.DB.prepare('INSERT INTO leads (kind, site, caller, recording_url, duration) VALUES (?,?,?,?,?) RETURNING id')
         .bind('voicemail', site, caller, rec, duration).first();
-      const sent = await emailLead(env, `Voicemail lead: ${site} (${duration}s)`, [
-        `New voicemail on ${site}`, `Caller: ${caller || 'see call log'}`, `Length: ${duration} seconds`, `Listen: ${rec}`,
-      ]).catch(() => false);
-      if (sent) await env.DB.prepare('UPDATE leads SET emailed=1 WHERE id=?').bind(r.id).run();
+      // Answer Twilio now and fetch the audio after, so a slow download can't time out the callback.
+      ctx.waitUntil((async () => {
+        const mp3 = await recordingMp3(env, sid);
+        const sent = await emailLead(env, `Voicemail lead: ${site} (${duration}s)`, [
+          `New voicemail on ${site}`, `Caller: ${caller || known?.caller || 'see call log'}`, `Length: ${duration} seconds`,
+          mp3 ? 'The recording is attached to this email.' : `The recording could not be attached. Listen here (Twilio sign-in needed): ${rec}`,
+        ], mp3).catch(() => false);
+        if (sent) await env.DB.prepare('UPDATE leads SET emailed=1 WHERE id=?').bind(r.id).run();
+      })());
       return new Response('ok');
     }
+
+    if (url.pathname === '/twilio-key' && request.method === 'POST') return saveTwilioKey(request, env);
 
     if (url.pathname === '/lead' && request.method === 'POST') {
       const f = await request.formData();

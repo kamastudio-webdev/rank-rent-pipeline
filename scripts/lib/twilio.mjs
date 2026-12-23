@@ -51,3 +51,13 @@ export async function callRecordings(callSid) {
   const r = await req(`${BASE()}/Calls/${callSid}/Recordings.json`, { headers: auth() });
   return r.recordings || [];
 }
+
+// Newest finished recording left on a number, or null.
+export async function latestRecording(to) {
+  const r = await req(`${BASE()}/Calls.json?${new URLSearchParams({ To: to, PageSize: '20' })}`, { headers: auth() });
+  for (const c of (r.calls || []).filter((x) => x.direction === 'inbound')) {
+    const rec = (await callRecordings(c.sid)).find((x) => x.status === 'completed');
+    if (rec) return rec;
+  }
+  return null;
+}
