@@ -4,6 +4,7 @@
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { basename } from 'node:path';
 import { execSync } from 'node:child_process';
+import { req, need } from './lib/http.mjs';
 import * as porkbun from './lib/porkbun.mjs';
 import * as cf from './lib/cloudflare.mjs';
 import * as netlify from './lib/netlify.mjs';
@@ -283,6 +284,76 @@ handlers['buy-numbers'] = async (job) => {
       return { number: r.phone_number, locality: found[0].locality };
     }));
   }
+  return steps;
+};
+
+// Give the voicemail hub the Twilio key it needs to attach recordings to lead emails, then
+// re-send the newest voicemail on "resendSite" to prove it works. Places no calls.
+handlers['connect-voicemail'] = async (job) => {
+  const { ACTIONS_ID_TOKEN_REQUEST_URL: tokUrl, ACTIONS_ID_TOKEN_REQUEST_TOKEN: tokTok } = process.env;
+  const steps = [];
+  const post = async (path, opts) => {
+    const res = await fetch(`${job.hubUrl}${path}`, { method: 'POST', ...opts });
+    const text = await res.text();
+    if (!res.ok) throw new Error(`HTTP ${res.status} ${text.slice(0, 200)}`);
+    return text;
+  };
+  const saved = await step('hub: store Twilio key', async () => {
+    const { value: oidc } = await req(`${tokUrl}&audience=rr-hub`, { headers: { Authorization: `bearer ${tokTok}` } });
+    return post('/twilio-key', {
+      headers: { Authorization: `Bearer ${oidc}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ account: need('TWILIO_ACCOUNT_SID'), key: need('TWILIO_API_KEY_SID'), secret: need('TWILIO_API_KEY_SECRET') }),
+    });
+  });
+  steps.push(saved);
+  if (saved.ok && job.resendSite) steps.push(await step(`${job.resendSite}: resend newest voicemail`, async () => {
+    const to = (await twilio.listOwned()).find((o) => o.friendly_name === job.resendSite)?.phone_number;
+    const rec = to && (await twilio.latestRecording(to));
+    if (!rec) throw new Error('no recording found');
+    return post(`/recording?site=${encodeURIComponent(job.resendSite)}`, {
+      body: new URLSearchParams({ RecordingSid: rec.sid, RecordingUrl: `https://api.twilio.com${rec.uri.replace(/\.json$/, '')}`, RecordingDuration: rec.duration }),
+    });
+  }));
+  return steps;
+};
+
+// Leave a spoken test message on one site's voicemail, calling from another of our own numbers.
+// Costs a few cents of call time, so it needs "approved": true.
+handlers['test-voicemail'] = async (job) => {
+  if (job.approved !== true) throw new Error('Job not approved');
+  const owned = await twilio.listOwned();
+  const find = (site) => owned.find((o) => o.friendly_name === site)?.phone_number;
+  const to = find(job.site), from = find(job.callFromSite);
+  if (!to || !from || to === from) throw new Error('site and callFromSite must be two different sites with numbers');
+  const started = Date.now();
+  // The pause covers the greeting, so the message starts after the tone.
+  const twiml = `<Response><Pause length="${job.greetingSeconds || 16}"/><Say>This is a test message from the site owner. Please ignore it.</Say><Pause length="2"/><Hangup/></Response>`;
+  const steps = [];
+  let placed;
+  steps.push(await step(`${job.site}: place test call`, async () => { placed = await twilio.call({ from, to, twiml }); return placed.status; }));
+  if (!placed) return steps;
+  steps.push(await step(`${job.site}: call finishes`, async () => {
+    for (let i = 0; i < 24; i++) {
+      await new Promise((r) => setTimeout(r, 5000));
+      const c = await twilio.getCall(placed.sid);
+      if (['completed', 'failed', 'busy', 'no-answer', 'canceled'].includes(c.status)) {
+        if (c.status !== 'completed') throw new Error(c.status);
+        return `${c.duration}s`;
+      }
+    }
+    throw new Error('still running after 2 minutes');
+  }));
+  steps.push(await step(`${job.site}: message recorded`, async () => {
+    for (let i = 0; i < 12; i++) {
+      const inbound = await twilio.latestInbound(to, started);
+      const rec = inbound && (await twilio.callRecordings(inbound.sid)).find((x) => x.status === 'completed');
+      if (rec) {
+        return { seconds: Number(rec.duration) };
+      }
+      await new Promise((r) => setTimeout(r, 5000));
+    }
+    throw new Error('no recording found');
+  }));
   return steps;
 };
 

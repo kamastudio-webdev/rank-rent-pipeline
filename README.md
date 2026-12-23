@@ -35,3 +35,10 @@ Search engines: `deploy-sites` takes `"resubmitSitemaps": true` (Google) and `"i
 - `.github/workflows/stats.yml` runs `scripts/collect-stats.mjs` every 6 hours and whenever a site file changes on main. It reads Search Console (clicks, impressions, top queries and positions, sitemap and home page index status) and Twilio call logs for every file in `sites/`, and sends the snapshot to the `rr-stats` Worker (`stats/worker.js`), which stores it in D1 (`rr-leads`, table `stats_snapshots`). The Action proves itself with a GitHub OIDC token, so there is no shared secret.
 - The dashboard artifact reads that snapshot, live Cloudflare Web Analytics and form/voicemail leads through the Cloudflare connector, and keyword volumes through the Supermetrics Keyword Planner connector. New site files show up on their own after the next run.
 - Optional per-site fields: `rent: {status: "rented", renter, monthlyUsd, since}` and `costs: {domainYearUsd}`. Rent can also be edited on the dashboard itself.
+
+## Leads
+
+- `hub/worker.js` is the `rr-hub` Worker: voicemail for every number and the quote form endpoint. It stores each lead in D1 (`rr-leads`, table `leads`) and emails it.
+- `hub/junk.mjs` spots marketing pitches. Those are stored with `junk = 1` and a reason, not emailed, and listed on the dashboard under "Set aside as junk". Check changes with `node --test hub/junk.test.mjs`.
+- The job action `test-voicemail` (`site`, `callFromSite`, `approved: true`) leaves a spoken test message on a site's number to prove the whole path works.
+- Voicemail emails carry the recording as an MP3. The hub downloads it with the Twilio key, which the job action `connect-voicemail` hands over (`hubUrl`, optional `resendSite`). Run it again if the Twilio key changes.

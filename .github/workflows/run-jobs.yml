@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write # proves to the voicemail hub that this is the repo's own Action
 
 concurrency:
   group: pipeline-jobs
