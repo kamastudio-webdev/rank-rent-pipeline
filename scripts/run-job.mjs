@@ -286,6 +286,48 @@ handlers['buy-numbers'] = async (job) => {
   return steps;
 };
 
+// Leave a spoken test message on one site's voicemail, calling from another of our own numbers.
+// Costs a few cents of call time, so it needs "approved": true.
+handlers['test-voicemail'] = async (job) => {
+  if (job.approved !== true) throw new Error('Job not approved');
+  const owned = await twilio.listOwned();
+  const find = (site) => owned.find((o) => o.friendly_name === site)?.phone_number;
+  const to = find(job.site), from = find(job.callFromSite);
+  if (!to || !from || to === from) throw new Error('site and callFromSite must be two different sites with numbers');
+  const started = Date.now();
+  // The pause covers the greeting, so the message starts after the tone.
+  const twiml = `<Response><Pause length="${job.greetingSeconds || 16}"/><Say>This is a test message from the site owner. Please ignore it.</Say><Pause length="2"/><Hangup/></Response>`;
+  const steps = [];
+  let placed;
+  steps.push(await step(`${job.site}: place test call`, async () => { placed = await twilio.call({ from, to, twiml }); return placed.status; }));
+  if (!placed) return steps;
+  steps.push(await step(`${job.site}: call finishes`, async () => {
+    for (let i = 0; i < 24; i++) {
+      await new Promise((r) => setTimeout(r, 5000));
+      const c = await twilio.getCall(placed.sid);
+      if (['completed', 'failed', 'busy', 'no-answer', 'canceled'].includes(c.status)) {
+        if (c.status !== 'completed') throw new Error(c.status);
+        return `${c.duration}s`;
+      }
+    }
+    throw new Error('still running after 2 minutes');
+  }));
+  steps.push(await step(`${job.site}: message recorded`, async () => {
+    for (let i = 0; i < 12; i++) {
+      const inbound = await twilio.latestInbound(to, started);
+      const rec = inbound && (await twilio.callRecordings(inbound.sid)).find((x) => x.status === 'completed');
+      if (rec) {
+        // The lead email links to this file, so check it opens without a Twilio sign-in.
+        const open = await fetch(`https://api.twilio.com${rec.uri.replace(/\.json$/, '.mp3')}`);
+        return { seconds: Number(rec.duration), listenLinkStatus: open.status };
+      }
+      await new Promise((r) => setTimeout(r, 5000));
+    }
+    throw new Error('no recording found');
+  }));
+  return steps;
+};
+
 // Strip anything that looks like an ID, key or email before results are committed.
 function scrub(text) {
   return text

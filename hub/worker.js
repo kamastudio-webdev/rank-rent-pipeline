@@ -1,9 +1,12 @@
 // rr-hub: voicemail + lead form endpoint for every rank-and-rent site.
 // Routes:
 //   POST /voice?site=<domain>      Twilio voice webhook -> greeting + record voicemail
-//   POST /recording?site=<domain>  Twilio recording callback -> store lead, email it
-//   POST /lead                     site quote form -> Turnstile check, store lead, email it
+//   POST /voice-done               after the message -> thank the caller and hang up
+//   POST /recording?site=<domain>&from=<caller>  Twilio recording callback -> store lead, email it
+//   POST /lead                     site quote form -> Turnstile check, store lead, email it (junk is stored but not emailed)
 // Bindings: DB (D1 rr-leads), TURNSTILE_SECRET + TURNSTILE_SECRET_2 (secrets, one per Turnstile widget), optional MAILER (send_email) + LEAD_FROM/LEAD_TO vars.
+
+import { junkReason } from './junk.mjs';
 
 const SITES = {
   'pensacolahurricaneshutters.com': { brand: 'Pensacola Hurricane Shutters', service: 'hurricane shutters' },
@@ -58,20 +61,26 @@ export default {
     if (url.pathname === '/voice' && request.method === 'POST') {
       const s = SITES[site];
       const brand = s ? s.brand : 'our office';
-      const cb = `${url.origin}/recording?site=${encodeURIComponent(site || '')}`;
+      // Twilio's recording callback doesn't say who called, so pass the caller along.
+      const from = String((await request.formData().catch(() => null))?.get('From') || '');
+      const cb = `${url.origin}/recording?site=${encodeURIComponent(site || '')}&from=${encodeURIComponent(from)}`;
       return xml(`<?xml version="1.0" encoding="UTF-8"?><Response>
 <Say voice="Polly.Joanna">Thanks for calling ${esc(brand)}. We're with other customers right now. Please leave your name, your number, and what you need help with after the tone, and we'll call you back.</Say>
-<Record maxLength="180" playBeep="true" trim="trim-silence" recordingStatusCallback="${esc(cb)}" recordingStatusCallbackMethod="POST"/>
+<Record action="${esc(`${url.origin}/voice-done`)}" maxLength="180" playBeep="true" trim="trim-silence" recordingStatusCallback="${esc(cb)}" recordingStatusCallbackMethod="POST"/>
 <Say voice="Polly.Joanna">We didn't get a message. Please call back anytime. Goodbye.</Say>
 </Response>`);
     }
 
+    // Without this, Twilio would replay the greeting after a message ends.
+    if (url.pathname === '/voice-done' && request.method === 'POST') {
+      return xml('<?xml version="1.0" encoding="UTF-8"?><Response><Say voice="Polly.Joanna">Thank you. We will call you back soon. Goodbye.</Say><Hangup/></Response>');
+    }
+
     if (url.pathname === '/recording' && request.method === 'POST') {
       const f = await request.formData();
-      const caller = f.get('From') || f.get('Caller') || '';
+      const caller = url.searchParams.get('from') || f.get('From') || '';
       const rec = f.get('RecordingUrl') ? `${f.get('RecordingUrl')}.mp3` : '';
       const duration = Number(f.get('RecordingDuration') || 0);
-      // Twilio's recording callback doesn't always include From; look it up from the call if missing.
       const r = await env.DB.prepare('INSERT INTO leads (kind, site, caller, recording_url, duration) VALUES (?,?,?,?,?) RETURNING id')
         .bind('voicemail', site, caller, rec, duration).first();
       const sent = await emailLead(env, `Voicemail lead: ${site} (${duration}s)`, [
@@ -99,8 +108,10 @@ export default {
       }
       if (!v.success) return new Response('Please go back and complete the check before sending.', { status: 400 });
       const lead = ['name', 'phone', 'email', 'service', 'details'].map((k) => String(f.get(k) || '').slice(0, 2000));
-      const r = await env.DB.prepare('INSERT INTO leads (kind, site, name, phone, email, service, details) VALUES (?,?,?,?,?,?,?) RETURNING id')
-        .bind('form', s, ...lead).first();
+      const reason = junkReason({ phone: lead[1], details: lead[4] });
+      const r = await env.DB.prepare('INSERT INTO leads (kind, site, name, phone, email, service, details, junk, junk_reason) VALUES (?,?,?,?,?,?,?,?,?) RETURNING id')
+        .bind('form', s, ...lead, reason ? 1 : 0, reason || null).first();
+      if (reason) return Response.redirect(back, 303); // stored and shown on the dashboard, not emailed
       const sent = await emailLead(env, `Form lead: ${s} - ${lead[3]}`, [
         `New quote request on ${s}`, `Name: ${lead[0]}`, `Phone: ${lead[1]}`, `Email: ${lead[2]}`, `Service: ${lead[3]}`, '', lead[4],
       ]).catch(() => false);

@@ -33,3 +33,21 @@ export const buy = (phoneNumber, { friendlyName, voiceUrl }) =>
 
 export const setVoiceUrl = (numberSid, voiceUrl) =>
   req(`${BASE()}/IncomingPhoneNumbers/${numberSid}.json`, { method: 'POST', headers: auth(), form: { VoiceUrl: voiceUrl, VoiceMethod: 'POST' } });
+
+// Place a call that follows the given TwiML once answered.
+export const call = ({ from, to, twiml }) =>
+  req(`${BASE()}/Calls.json`, { method: 'POST', headers: auth(), form: { From: from, To: to, Twiml: twiml } });
+
+export const getCall = (callSid) => req(`${BASE()}/Calls/${callSid}.json`, { headers: auth() });
+
+// Newest call received by a number since the given time.
+export async function latestInbound(to, sinceMs) {
+  const q = new URLSearchParams({ To: to, PageSize: '20' });
+  const r = await req(`${BASE()}/Calls.json?${q}`, { headers: auth() });
+  return (r.calls || []).find((c) => c.direction === 'inbound' && Date.parse(c.date_created) >= sinceMs - 5000) || null;
+}
+
+export async function callRecordings(callSid) {
+  const r = await req(`${BASE()}/Calls/${callSid}/Recordings.json`, { headers: auth() });
+  return r.recordings || [];
+}
