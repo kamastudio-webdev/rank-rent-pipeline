@@ -67,13 +67,11 @@ export default {
     const site = url.searchParams.get('site');
 
     if (url.pathname === '/voice' && request.method === 'POST') {
-      const s = SITES[site];
-      const brand = s ? s.brand : 'our office';
       // Twilio's recording callback doesn't say who called, so pass the caller along.
       const from = String((await request.formData().catch(() => null))?.get('From') || '');
       const cb = `${url.origin}/recording?site=${encodeURIComponent(site || '')}&from=${encodeURIComponent(from)}`;
       return xml(`<?xml version="1.0" encoding="UTF-8"?><Response>
-<Say voice="Polly.Joanna">Thanks for calling ${esc(brand)}. We're with other customers right now. Please leave your name, your number, and what you need help with after the tone, and we'll call you back.</Say>
+<Say voice="Polly.Joanna">Thanks for calling. We can't answer right now. Please leave your name, number and what you need after the beep.</Say>
 <Record action="${esc(`${url.origin}/voice-done`)}" maxLength="180" playBeep="true" trim="trim-silence" recordingStatusCallback="${esc(cb)}" recordingStatusCallbackMethod="POST"/>
 <Say voice="Polly.Joanna">We didn't get a message. Please call back anytime. Goodbye.</Say>
 </Response>`);
