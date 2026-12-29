@@ -48,27 +48,63 @@ export async function saveTwilioKey(request, env) {
 
 export const recordingSid = (s) => (String(s || '').match(/\bRE[0-9a-f]{32}\b/) || [''])[0];
 
-// Returns the MP3 as base64, or '' when it can't be fetched. The address is built here, never taken
+// Returns the audio bytes, or null when they can't be fetched. The address is built here, never taken
 // from the request, so the key only ever goes to Twilio.
-export async function recordingMp3(env, sid) {
-  if (!sid || !env.HUB_KEY) return '';
+async function fetchRecording(env, sid, ext, tries = 4) {
+  if (!sid || !env.HUB_KEY) return null;
   try {
     const row = await env.DB.prepare("SELECT iv, data FROM hub_secrets WHERE name='twilio'").first();
-    if (!row) return '';
+    if (!row) return null;
     const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64(row.iv) }, await aesKey(env), fromB64(row.data));
     const { account, key, secret } = JSON.parse(new TextDecoder().decode(plain));
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < tries; i++) {
       if (i) await new Promise((r) => setTimeout(r, 2000)); // the file can lag the callback by a moment
-      const res = await fetch(`https://api.twilio.com/2010-04-01/Accounts/${account}/Recordings/${sid}.mp3`, {
+      const res = await fetch(`https://api.twilio.com/2010-04-01/Accounts/${account}/Recordings/${sid}.${ext}`, {
         headers: { Authorization: `Basic ${btoa(`${key}:${secret}`)}` },
         signal: AbortSignal.timeout(5000),
       }).catch(() => null);
       if (!res?.ok) continue;
       const bytes = new Uint8Array(await res.arrayBuffer());
-      if (bytes.length && bytes.length < MAX_BYTES) return toB64(bytes);
+      if (bytes.length && bytes.length < MAX_BYTES) return bytes;
     }
   } catch (e) {
     console.error('recording fetch failed', e.message);
   }
-  return '';
+  return null;
+}
+
+// The MP3 as base64, or ''.
+export async function recordingMp3(env, sid) {
+  const bytes = await fetchRecording(env, sid, 'mp3');
+  return bytes ? toB64(bytes) : '';
+}
+
+// Robocallers leave a few seconds of pure silence (loudest sample around -60 dB). Speech, even quiet
+// speech, peaks far above -50 dB. Anything that isn't a readable 16-bit WAV counts as not silent.
+const SILENT_PEAK = 32768 * 10 ** (-50 / 20);
+export function isSilentWav(bytes) {
+  const v = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+  const tag = (o) => String.fromCharCode(...bytes.subarray(o, o + 4));
+  if (bytes.length < 44 || tag(0) !== 'RIFF' || tag(8) !== 'WAVE') return false;
+  let pcm16 = false;
+  for (let o = 12; o + 8 <= bytes.length;) {
+    const size = v.getUint32(o + 4, true);
+    if (tag(o) === 'fmt ') pcm16 = v.getUint16(o + 8, true) === 1 && v.getUint16(o + 22, true) === 16;
+    if (tag(o) === 'data') {
+      const end = Math.min(o + 8 + size, bytes.length);
+      if (!pcm16 || end - o < 8 + 8000) return false;
+      for (let i = o + 8; i + 1 < end; i += 2) if (Math.abs(v.getInt16(i, true)) > SILENT_PEAK) return false;
+      return true;
+    }
+    o += 8 + size + (size % 2);
+  }
+  return false;
+}
+
+// Call this once the MP3 has arrived, so the file is known to be ready and one try is enough.
+// Only short recordings are checked. If the check can't run, the voicemail is emailed as usual.
+export async function isSilentRecording(env, sid, duration) {
+  if (duration > 10) return false;
+  const bytes = await fetchRecording(env, sid, 'wav', 1);
+  return !!bytes && isSilentWav(bytes);
 }

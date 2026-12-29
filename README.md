@@ -42,3 +42,4 @@ Search engines: `deploy-sites` takes `"resubmitSitemaps": true` (Google) and `"i
 - `hub/junk.mjs` spots marketing pitches. Those are stored with `junk = 1` and a reason, not emailed, and listed on the dashboard under "Set aside as junk". Check changes with `node --test hub/junk.test.mjs`.
 - The job action `test-voicemail` (`site`, `callFromSite`, `approved: true`) leaves a spoken test message on a site's number to prove the whole path works.
 - Voicemail emails carry the recording as an MP3. The hub downloads it with the Twilio key, which the job action `connect-voicemail` hands over (`hubUrl`, optional `resendSite`). Run it again if the Twilio key changes.
+- Voicemails of 10 seconds or less that are pure silence (robocallers) are stored with `junk = 1` and not emailed. Check with `node --test hub/recordings.test.mjs`.
