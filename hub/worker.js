@@ -2,13 +2,13 @@
 // Routes:
 //   POST /voice?site=<domain>      Twilio voice webhook -> greeting + record voicemail
 //   POST /voice-done               after the message -> thank the caller and hang up
-//   POST /recording?site=<domain>&from=<caller>  Twilio recording callback -> store lead, email it with the audio attached
+//   POST /recording?site=<domain>&from=<caller>  Twilio recording callback -> store lead, email it with the audio attached (silent ones are stored but not emailed)
 //   POST /twilio-key               the repo's Action hands over the Twilio key (see recordings.mjs)
 //   POST /lead                     site quote form -> Turnstile check, store lead, email it (junk is stored but not emailed)
 // Bindings: DB (D1 rr-leads), TURNSTILE_SECRET + TURNSTILE_SECRET_2 (secrets, one per Turnstile widget), HUB_KEY (secret, encrypts the Twilio key), optional MAILER (send_email) + LEAD_FROM/LEAD_TO vars.
 
 import { junkReason } from './junk.mjs';
-import { recordingMp3, recordingSid, saveTwilioKey } from './recordings.mjs';
+import { isSilentRecording, recordingMp3, recordingSid, saveTwilioKey } from './recordings.mjs';
 
 const SITES = {
   'pensacolahurricaneshutters.com': { brand: 'Pensacola Hurricane Shutters', service: 'hurricane shutters' },
@@ -67,13 +67,11 @@ export default {
     const site = url.searchParams.get('site');
 
     if (url.pathname === '/voice' && request.method === 'POST') {
-      const s = SITES[site];
-      const brand = s ? s.brand : 'our office';
       // Twilio's recording callback doesn't say who called, so pass the caller along.
       const from = String((await request.formData().catch(() => null))?.get('From') || '');
       const cb = `${url.origin}/recording?site=${encodeURIComponent(site || '')}&from=${encodeURIComponent(from)}`;
       return xml(`<?xml version="1.0" encoding="UTF-8"?><Response>
-<Say voice="Polly.Joanna">Thanks for calling ${esc(brand)}. We're with other customers right now. Please leave your name, your number, and what you need help with after the tone, and we'll call you back.</Say>
+<Say voice="Polly.Joanna">Thanks for calling. We can't answer right now. Please leave your name, number and what you need after the beep.</Say>
 <Record action="${esc(`${url.origin}/voice-done`)}" maxLength="180" playBeep="true" trim="trim-silence" recordingStatusCallback="${esc(cb)}" recordingStatusCallbackMethod="POST"/>
 <Say voice="Polly.Joanna">We didn't get a message. Please call back anytime. Goodbye.</Say>
 </Response>`);
@@ -97,6 +95,10 @@ export default {
       // Answer Twilio now and fetch the audio after, so a slow download can't time out the callback.
       ctx.waitUntil((async () => {
         const mp3 = await recordingMp3(env, sid);
+        if (mp3 && !known && await isSilentRecording(env, sid, duration).catch(() => false)) {
+          await env.DB.prepare('UPDATE leads SET junk=1, junk_reason=? WHERE id=?').bind('silent voicemail', r.id).run();
+          return; // stored and shown on the dashboard, not emailed
+        }
         const sent = await emailLead(env, `Voicemail lead: ${site} (${duration}s)`, [
           `New voicemail on ${site}`, `Caller: ${caller || known?.caller || 'see call log'}`, `Length: ${duration} seconds`,
           mp3 ? 'The recording is attached to this email.' : `The recording could not be attached. Listen here (Twilio sign-in needed): ${rec}`,
